@@ -1,0 +1,1477 @@
+lot_id,arrival_date,cargo_flow,wagon_risk,booking,containers,intake_docs_h,wagon_ready_h,crane_ready_h,transfer_h,dispatch_h
+DST-001-1,2024-01-01,import,normal,standard,55,8.6169 h,14.2890 h,16.4408 h,7.9713 h,19.1678 h
+DST-001-2,2024-01-01,transit, shortage ,prebooked,18,11.9794 h,19.0081 h,11.4675 h,3.1479 h,30.1354 h
+DST-001-3,01.01.2024,IMPORT,normal,prebooked,20,4.0534 h,12.7190 h,9.8583 h,4.4493 h,1455.04 min
+DST-001-4,2024-01-01,transit, shortage ,standard,52,8.0677 h,29.5890 h,17.9938 h,308.98 min,25.0996 h
+DST-002-1,2024-01-02,import,normal,standard,22,1.1402 h,2.6060 h,6.7932 h,3.5339 h,21.7789 h
+DST-002-2,2024-01-02,transit, shortage ,standard,38,9.7771 h,59.5888 h,7.7640 h,2.0431 h,1064.71 min
+DST-002-3,02.01.2024,IMPORT,normal,prebooked,52,10.5102 h,16.8707 h,9.5151 h,142.09 min,12.9293 h
+DST-002-4,2024-01-02,import, shortage ,prebooked,30,3.6031 h,31.6084 h,841.63 min,7.5169 h,41.7416 h
+DST-003-1,2024-01-03,import,shortage,prebooked,49,13.1090 h,51.8498 h,16.3243 h,2.7459 h,1806.76 min
+DST-003-2,2024-01-03,import, normal ,standard,18,19.0209 h,1.8841 h,8.3500 h,129.33 min,21.4712 h
+DST-003-3,03.01.2024,IMPORT,normal,prebooked,29,18.8196 h,6.7988 h,520.1 min,6.2200 h,12.5926 h
+DST-003-4,2024-01-03,import, shortage ,standard,52,7.3536 h,4205.63 min,25.2110 h,2.0916 h,17.0239 h
+DST-004-1,2024-01-04,import,normal,prebooked,28,35.2881 h,12.7211 h,7.2025 h,254.38 min,28.8081 h
+DST-004-2,2024-01-04,transit, shortage ,standard,45,39.8255 h,28.8686 h,375.1 min,5.2511 h,21.2893 h
+DST-004-3,04.01.2024,IMPORT,normal,standard,47,11.3751 h,243.57 min,11.8623 h,3.6248 h,32.2460 h
+DST-004-4,2024-01-04,transit, shortage ,prebooked,44,439.82 min,87.1128 h,3.7924 h,4.9465 h,51.5383 h
+DST-005-1,2024-01-05,transit,shortage,standard,50,9.3370 h,18.9487 h,517.44 min,7.8467 h,9.7142 h
+DST-005-2,2024-01-05,import, shortage ,prebooked,47,8.2380 h,768.14 min,2.9799 h,7.4095 h,14.9767 h
+DST-005-3,05.01.2024,TRANSIT,normal,prebooked,46,297.6 min,1.2363 h,3.3410 h,2.8261 h,7.7796 h
+DST-005-4,2024-01-05,transit, normal ,standard,32,5.4831 h,1.5229 h,7.5155 h,5.4352 h,6.8947 h
+DST-006-1,2024-01-06,import,normal,standard,39,15.6994 h,90.82 min,11.3549 h,4.4443 h,39.3912 h
+DST-006-2,2024-01-06,transit, normal ,prebooked,43,419.53 min,0.3635 h,6.0956 h,6.6835 h,20.5262 h
+DST-006-3,06.01.2024,IMPORT,shortage,standard,44,8.7014 h,42.3422 h,20.5460 h,4.7800 h,7.4097 h
+DST-006-4,2024-01-06,transit, shortage ,prebooked,33,10.2572 h,52.6119 h,14.0464 h,5.1244 h,15.6007 h
+DST-007-1,2024-01-07,import,shortage,standard,40,413.62 min,24.9717 h,10.4038 h,4.6457 h,15.0546 h
+DST-007-2,2024-01-07,transit, normal ,standard,54,8.9445 h,3.3305 h,3.1647 h,4.3215 h,17.4358 h
+DST-007-3,07.01.2024,IMPORT,shortage,prebooked,49,3.9510 h,34.8622 h,n/a,4.6806 h,19.8039 h
+DST-007-4,2024-01-07,import, normal ,prebooked,29,4.7374 h,4.1691 h,6.7574 h,3.9571 h,949.95 min
+DST-008-1,2024-01-08,transit,shortage,standard,12,5.7164 h,5.3970 h,4.6298 h,4.4334 h,6.6064 h
+DST-008-2,2024-01-08,import, normal ,prebooked,13,5.5976 h,3.3811 h,1.1151 h,5.8146 h,5.2320 h
+DST-008-3,08.01.2024,TRANSIT,shortage,prebooked,51,4.3640 h,10.4791 h,4.3358 h,7.5212 h,1147.35 min
+DST-008-4,2024-01-08,transit, normal ,standard,29,8.3785 h,2.4324 h,1.0123 h,223.82 min,20.1851 h
+DST-009-1,2024-01-09,import,shortage,prebooked,55,8.6822 h,21.8615 h,2.9043 h,5.9236 h,34.2521 h
+DST-009-2,2024-01-09,import, normal ,standard,50,8.3667 h,4.8864 h,13.8090 h,4.4867 h,1047.13 min
+DST-009-3,09.01.2024,IMPORT,normal,prebooked,20,6.3993 h,15.5687 h,13.1696 h,267.92 min,28.4400 h
+DST-009-4,2024-01-09,import, shortage ,standard,44,4.7441 h,17.0136 h,513.01 min,5.4389 h,25.7434 h
+DST-010-1,2024-01-10,import,shortage,standard,54,9.1593 h,15.0950 h,10.3808 h,3.8712 h,2758.4 min
+DST-010-2,2024-01-10,transit, normal ,prebooked,49,22.9003 h,5.4700 h,2.2851 h,250.82 min,35.1554 h
+DST-010-3,10.01.2024,TRANSIT,shortage,prebooked,48,12.2401 h,20.0954 h,279.45 min,4.6026 h,18.1080 h
+DST-010-4,2024-01-10,import, normal ,standard,50,15.9700 h,690.4 min,8.0115 h,3.6987 h,26.7313 h
+DST-011-1,2024-01-11,transit,shortage,standard,35,13.0857 h,18.1096 h,3.8656 h,265.75 min,5.1863 h
+DST-011-2,2024-01-11,transit, shortage ,prebooked,40,11.2549 h,12.8953 h,316.38 min,5.1773 h,41.1970 h
+DST-011-3,11.01.2024,IMPORT,normal,standard,26,5.3694 h,260.31 min,7.0207 h,3.4633 h,14.2281 h
+DST-011-4,2024-01-11,import, normal ,prebooked,48,278.74 min,4.6560 h,3.6848 h,5.6035 h,12.1667 h
+DST-012-1,2024-01-12,import,normal,standard,30,13.2053 h,17.9813 h,211.03 min,6.2107 h,9.0792 h
+DST-012-2,2024-01-12,import, normal ,prebooked,40,2.9759 h,226.57 min,9.0078 h,5.1546 h,17.1875 h
+DST-012-3,12.01.2024,TRANSIT,shortage,prebooked,45,408.97 min,9.3705 h,4.5305 h,5.0979 h,38.1612 h
+DST-012-4,2024-01-12,transit, shortage ,standard,38,12.3616 h,66.0682 h,25.4789 h,6.9630 h,36.2576 h
+DST-013-1,2024-01-13,import,shortage,standard,46,2.6578 h,452.33 min,4.4410 h,7.2207 h,19.4704 h
+DST-013-2,2024-01-13,transit, shortage ,prebooked,22,480.76 min,13.6554 h,1.7312 h,5.0608 h,21.5634 h
+DST-013-3,13.01.2024,IMPORT,normal,prebooked,33,4.8149 h,3.2658 h,5.9482 h,4.4663 h,6.9833 h
+DST-013-4,2024-01-13,import, normal ,standard,30,11.3755 h,1.4930 h,13.8712 h,4.0261 h,6.1471 h
+DST-014-1,2024-01-14,import,normal,standard,22,182.33 min,3.6563 h,6.5370 h,4.0323 h,22.2738 h
+DST-014-2,2024-01-14,transit, shortage ,prebooked,36,14.9459 h,32.2518 h,2.7136 h,3.6558 h,44.3428 h
+DST-014-3,14.01.2024,IMPORT,normal,prebooked,34,9.1432 h,4.9839 h,4.0550 h,4.5648 h,15.2654 h
+DST-014-4,2024-01-14,import, shortage ,standard,14,3.9555 h,12.0984 h,12.7490 h,4.0607 h,1439.98 min
+DST-015-1,2024-01-15,import,shortage,prebooked,20,9.3405 h,11.0297 h,14.2619 h,5.2131 h,20.6404 h
+DST-015-2,2024-01-15,import, normal ,standard,16,4.4879 h,1.3826 h,21.1889 h,2.8835 h,19.8277 h
+DST-015-3,15.01.2024,TRANSIT,normal,prebooked,44,8.6170 h,7.0964 h,6.5382 h,5.2556 h,517.85 min
+DST-015-4,2024-01-15,import, shortage ,standard,23,10.5371 h,29.6716 h,16.0424 h,223.96 min,4.6517 h
+DST-016-1,2024-01-16,import,normal,standard,16,4.0060 h,4.7799 h,10.7573 h,5.5355 h,9.4929 h
+DST-016-2,2024-01-16,import, shortage ,standard,53,10.4110 h,17.2766 h,4.3096 h,5.8710 h,534.1 min
+DST-016-3,16.01.2024,TRANSIT,normal,prebooked,19,11.8642 h,5.7249 h,13.0058 h,138.67 min,31.0754 h
+DST-016-4,2024-01-16,transit, shortage ,prebooked,18,6.3840 h,40.2509 h,443.6 min,5.1174 h,24.9275 h
+DST-017-1,2024-01-17,transit,shortage,prebooked,48,3.9244 h,14.4876 h,4.5076 h,4.0333 h,321.88 min
+DST-017-2,2024-01-17,transit, shortage ,standard,26,3.5367 h,12.1758 h,9.2330 h,236.63 min,6.7801 h
+DST-017-3,17.01.2024,IMPORT,normal,standard,53,2.1420 h,3.8425 h,253.16 min,6.1108 h,3.2264 h
+DST-017-4,2024-01-17,transit, normal ,prebooked,49,2.9676 h,67.36 min,3.9646 h,5.7331 h,5.3892 h
+DST-018-1,2024-01-18,transit,shortage,standard,52,3.0685 h,52.2909 h,5.0442 h,323.82 min,6.3601 h
+DST-018-2,2024-01-18,import, normal ,prebooked,32,3.9658 h,6.1605 h,1097.89 min,4.1016 h,35.4465 h
+DST-018-3,18.01.2024,TRANSIT,shortage,prebooked,25,9.6154 h,453.69 min,12.4205 h,4.3879 h,18.5385 h
+DST-018-4,2024-01-18,import, normal ,standard,23,280.13 min,6.6391 h,2.8837 h,3.2995 h,6.1665 h
+DST-019-1,2024-01-19,import,normal,prebooked,42,6.6060 h,12.9665 h,913.36 min,5.4282 h,50.4578 h
+DST-019-2,2024-01-19,transit, shortage ,prebooked,45,9.5373 h,1833.7 min,5.3088 h,5.3579 h,72.7022 h
+DST-019-3,19.01.2024,IMPORT,normal,standard,14,685.33 min,11.7861 h,22.6335 h,4.8596 h,28.8743 h
+DST-019-4,2024-01-19,transit, shortage ,standard,42,4.6194 h,65.2020 h,18.0543 h,3.6568 h,52.8835 h
+DST-020-1,2024-01-20,transit,shortage,standard,19,8.4537 h,700.7 min,10.9453 h,4.7109 h,11.3918 h
+DST-020-2,2024-01-20,import, shortage ,prebooked,32,524.04 min,11.4409 h,6.2959 h,4.8570 h,35.1433 h
+DST-020-3,20.01.2024,TRANSIT,normal,prebooked,49,6.5644 h,0.8492 h,9.7150 h,4.2145 h,10.4267 h
+DST-020-4,2024-01-20,import, normal ,standard,24,17.3091 h,3.5956 h,16.4147 h,5.3901 h,14.3820 h
+DST-021-1,2024-01-21,import,normal,prebooked,32,525.48 min,4.6634 h,7.4596 h,4.0606 h,35.7539 h
+DST-021-2,2024-01-21,transit, shortage ,standard,54,26.3534 h,30.3730 h,12.9905 h,4.4707 h,22.4735 h
+DST-021-3,21.01.2024,TRANSIT,normal,standard,44,3.9213 h,3.8897 h,9.4571 h,2.7176 h,43.0623 h
+DST-021-4,2024-01-21,import, shortage ,prebooked,38,15.1722 h,30.6772 h,8.5759 h,1.5712 h,1967.15 min
+DST-022-1,2024-01-22,import,normal,standard,23,3.3400 h,0.4781 h,2.7676 h,5.1350 h,7.1347 h
+DST-022-2,2024-01-22,import, normal ,prebooked,37,2.8721 h,0.7841 h,4.2826 h,3.6095 h,3.0993 h
+DST-022-3,22.01.2024,IMPORT,shortage,standard,52,0.8620 h,13.3996 h,1.9841 h,4.8636 h,248.9 min
+DST-022-4,2024-01-22,import, shortage ,prebooked,53,3.2587 h,7.5634 h,0.6513 h,127.5 min,6.3308 h
+DST-023-1,2024-01-23,transit,shortage,prebooked,33,4.5713 h,13.0267 h,12.8029 h,6.7072 h,69.5085 h
+DST-023-2,2024-01-23,import, normal ,prebooked,41,2.7614 h,8.2084 h,5.3082 h,4.6394 h,2738.36 min
+DST-023-3,23.01.2024,TRANSIT,shortage,standard,29,10.2469 h,8.3801 h,22.5355 h,333.88 min,21.6866 h
+DST-023-4,2024-01-23,import, normal ,standard,46,12.3489 h,4.5679 h,985.75 min,7.5620 h,53.8986 h
+DST-024-1,2024-01-24,import,shortage,prebooked,50,9.8322 h,7.4706 h,6.5116 h,3.0313 h,1780.97 min
+DST-024-2,2024-01-24,transit, normal ,standard,48,8.0412 h,12.1676 h,6.1833 h,179.02 min,51.1900 h
+DST-024-3,24.01.2024,IMPORT,normal,prebooked,33,10.8493 h,6.0352 h,473.24 min,5.0605 h,30.8938 h
+DST-024-4,2024-01-24,import, shortage ,standard,52,10.0508 h,2323.53 min,18.9601 h,3.1553 h,22.8698 h
+DST-025-1,2024-01-25,import,shortage,standard,23,17.0136 h,106.4101 h,17.5507 h,221.74 min,23.7580 h
+DST-025-2,2024-01-25,transit, normal ,prebooked,41,14.2083 h,3.5748 h,1233.34 min,2.0509 h,42.1929 h
+DST-025-3,25.01.2024,IMPORT,shortage,prebooked,15,13.4479 h,760.84 min,19.7657 h,6.0490 h,24.7110 h
+DST-025-4,2024-01-25,import, normal ,standard,55,1267.19 min,10.1644 h,6.0186 h,3.6971 h,27.1248 h
+DST-026-1,2024-01-26,transit,shortage,standard,53,17.2244 h,30.8773 h,1137.81 min,3.2879 h,34.8367 h
+DST-026-2,2024-01-26,transit, shortage ,prebooked,42,7.0220 h,1882.39 min,65.6852 h,2.2963 h,39.0350 h
+DST-026-3,26.01.2024,TRANSIT,normal,prebooked,45,387.8 min,4.0338 h,21.8790 h,1.6862 h,44.8539 h
+DST-026-4,2024-01-26,import, normal ,standard,21,6.3976 h,14.7949 h,11.6537 h,4.4921 h,76.3921 h
+DST-027-1,2024-01-27,import,normal,standard,41,15.2625 h,757.74 min,8.2502 h,3.1093 h,9.1504 h
+DST-027-2,2024-01-27,import, normal ,prebooked,48,849.68 min,7.0736 h,11.4460 h,5.6720 h,30.5480 h
+DST-027-3,27.01.2024,IMPORT,shortage,standard,46,4.0525 h,35.8479 h,33.8599 h,5.4594 h,8.4343 h
+DST-027-4,2024-01-27,transit, shortage ,prebooked,45,9.7596 h,30.7375 h,20.3639 h,7.3840 h,29.7803 h
+DST-028-1,2024-01-28,import,shortage,prebooked,26,365.85 min,24.9066 h,0.9925 h,4.1372 h,15.4770 h
+DST-028-2,2024-01-28,import, normal ,standard,23,3.6433 h,2.2224 h,5.8561 h,5.5631 h,5.8654 h
+DST-028-3,28.01.2024,IMPORT,shortage,standard,41,2.6614 h,42.2869 h,7.2012 h,5.3584 h,13.9861 h
+DST-028-4,2024-01-28,import, normal ,prebooked,22,9.8900 h,5.5086 h,19.4149 h,3.4757 h,1122.12 min
+DST-029-1,2024-01-29,import,shortage,standard,n/a,13.9929 h,15.7014 h,14.7081 h,3.0151 h,31.5771 h
+DST-029-2,2024-01-29,import, shortage ,prebooked,15,11.1553 h,28.2031 h,22.6986 h,2.7026 h,16.2612 h
+DST-029-3,29.01.2024,IMPORT,normal,standard,50,7.0653 h,4.3244 h,4.8751 h,4.1606 h,846.45 min
+DST-029-4,2024-01-29,transit, normal ,prebooked,44,10.5791 h,4.7338 h,37.9581 h,275.71 min,21.4531 h
+DST-030-1,2024-01-30,import,shortage,prebooked,42,3.1605 h,5.9961 h,1.2637 h,5.2692 h,15.7729 h
+DST-030-2,2024-01-30,transit, shortage ,standard,48,7.4250 h,18.8697 h,2.6399 h,4.1223 h,178.11 min
+DST-030-3,30.01.2024,IMPORT,normal,prebooked,20,5.9560 h,1.0284 h,5.2528 h,197.94 min,8.7068 h
+DST-030-4,2024-01-30,import, normal ,standard,12,1.6084 h,3.2134 h,279.47 min,3.8398 h,17.4185 h
+DST-031-1,2024-01-31,transit,normal,standard,26,18.9804 h,4.8749 h,5.9820 h,3.3742 h,799.55 min
+DST-031-2,2024-01-31,import, shortage ,standard,17,6.0401 h,15.9437 h,7.2197 h,310.47 min,12.9009 h
+DST-031-3,31.01.2024,TRANSIT,normal,prebooked,33,6.7978 h,0.9052 h,1415.14 min,3.7199 h,11.4229 h
+DST-031-4,2024-01-31,import, shortage ,prebooked,34,6.5355 h,370.44 min,12.0753 h,3.4423 h,19.4627 h
+DST-032-1,2024-02-01,import,normal,standard,40,4.5021 h,9.8257 h,30.3058 h,161.64 min,29.2617 h
+DST-032-2,2024-02-01,import, normal ,prebooked,42,2.4997 h,4.1376 h,283.48 min,2.1117 h,24.4042 h
+DST-032-3,01.02.2024,IMPORT,shortage,prebooked,50,7.1471 h,747.71 min,11.6265 h,5.7064 h,38.4646 h
+DST-032-4,2024-02-01,transit, shortage ,standard,20,326.63 min,22.3364 h,5.7434 h,4.8666 h,15.3023 h
+DST-033-1,2024-02-02,transit,normal,standard,34,8.6212 h,4.3673 h,323.89 min,2.7607 h,24.8350 h
+DST-033-2,2024-02-02,transit, normal ,prebooked,47,8.6833 h,190.62 min,15.7150 h,3.4948 h,29.4330 h
+DST-033-3,02.02.2024,IMPORT,shortage,prebooked,47,57.71 min,26.4077 h,10.2628 h,4.3463 h,12.8967 h
+DST-033-4,2024-02-02,import, shortage ,standard,39,3.1212 h,18.4258 h,7.8769 h,6.0204 h,12.2555 h
+DST-034-1,2024-02-03,transit,normal,prebooked,28,6.4949 h,81.55 min,8.9092 h,3.1642 h,11.7224 h
+DST-034-2,2024-02-03,transit, shortage ,prebooked,46,72.58 min,3.8594 h,8.9149 h,5.1073 h,14.1182 h
+DST-034-3,03.02.2024,TRANSIT,shortage,standard,38,8.6163 h,10.1259 h,16.3210 h,2.6678 h,15.2838 h
+DST-034-4,2024-02-03,transit, normal ,standard,32,5.0783 h,1.8815 h,6.4712 h,4.5340 h,23.9092 h
+DST-035-1,2024-02-04,import,shortage,prebooked,20,330.31 min,14.0399 h,11.5445 h,5.3395 h,30.6768 h
+DST-035-2,2024-02-04,transit, shortage ,standard,40,2.5803 h,17.0769 h,13.1963 h,6.0074 h,3.7799 h
+DST-035-3,04.02.2024,TRANSIT,normal,standard,46,2.0414 h,1.8137 h,13.8318 h,4.4921 h,22.2816 h
+DST-035-4,2024-02-04,import, normal ,prebooked,47,2.3562 h,4.3382 h,9.9942 h,5.7339 h,721.11 min
+DST-036-1,2024-02-05,transit,shortage,standard,52,8.7050 h,28.6166 h,12.0770 h,5.9487 h,22.0685 h
+DST-036-2,2024-02-05,import, shortage ,prebooked,13,6.9093 h,61.5360 h,19.2123 h,6.3174 h,14.0442 h
+DST-036-3,05.02.2024,IMPORT,normal,standard,24,2.4709 h,6.5495 h,8.2437 h,2.7916 h,1056.71 min
+DST-036-4,2024-02-05,import, normal ,prebooked,15,6.7752 h,5.2471 h,9.8096 h,331.78 min,29.0194 h
+DST-037-1,2024-02-06,import,normal,standard,55,18.4806 h,8.0253 h,14.3165 h,6.2794 h,47.7185 h
+DST-037-2,2024-02-06,import, shortage ,standard,37,13.7646 h,32.2398 h,13.9016 h,5.8135 h,902.79 min
+DST-037-3,06.02.2024,IMPORT,shortage,prebooked,28,29.1290 h,23.5572 h,29.5694 h,150.67 min,41.7287 h
+DST-037-4,2024-02-06,import, normal ,prebooked,35,6.3996 h,2.0157 h,854.41 min,5.1694 h,13.7121 h
+DST-038-1,2024-02-07,transit,normal,standard,40,10.0606 h,2.3930 h,9.2845 h,4.4504 h,1775.1 min
+DST-038-2,2024-02-07,transit, shortage ,prebooked,29,21.3064 h,8.3622 h,3.2093 h,244.19 min,18.3610 h
+DST-038-3,07.02.2024,TRANSIT,shortage,standard,12,2.8493 h,8.5229 h,541.13 min,4.7049 h,23.7931 h
+DST-038-4,2024-02-07,transit, normal ,prebooked,29,2.1319 h,313.33 min,9.7092 h,2.2233 h,11.2520 h
+DST-039-1,2024-02-08,transit,shortage,standard,14,2.3242 h,22.1906 h,4.4872 h,199.45 min,11.9781 h
+DST-039-2,2024-02-08,transit, normal ,prebooked,49,1.5548 h,1.3004 h,227.99 min,5.5736 h,8.2972 h
+DST-039-3,08.02.2024,IMPORT,normal,standard,21,2.8565 h,35.67 min,3.0348 h,3.9452 h,9.5379 h
+DST-039-4,2024-02-08,transit, shortage ,prebooked,24,113.89 min,22.7917 h,4.0299 h,3.4240 h,12.8580 h
+DST-040-1,2024-02-09,transit,normal,prebooked,20,2.8847 h,1.3997 h,241.89 min,3.5460 h,15.3722 h
+DST-040-2,2024-02-09,transit, normal ,standard,23,7.3481 h,294.6 min,13.4519 h,4.3150 h,5.9007 h
+DST-040-3,09.02.2024,IMPORT,shortage,standard,18,580.14 min,12.7351 h,2.6208 h,8.7682 h,23.4993 h
+DST-040-4,2024-02-09,import, shortage ,prebooked,39,11.9588 h,15.3412 h,7.0753 h,4.5984 h,7.0750 h
+DST-041-1,2024-02-10,transit,normal,standard,22,3.0229 h,197.73 min,15.0888 h,5.2790 h,13.6344 h
+DST-041-2,2024-02-10,import, normal ,prebooked,27,884.05 min,2.7712 h,5.1797 h,1.4993 h,22.2872 h
+DST-041-3,10.02.2024,IMPORT,shortage,standard,40,5.7868 h,25.9183 h,0.9257 h,4.2090 h,25.8543 h
+DST-041-4,2024-02-10,transit, shortage ,prebooked,16,12.1074 h,23.5833 h,15.9952 h,2.0923 h,12.6043 h
+DST-042-1,2024-02-11,transit,normal,prebooked,34,431.12 min,7.5630 h,14.1338 h,4.3518 h,18.4769 h
+DST-042-2,2024-02-11,transit, normal ,standard,15,0.7855 h,6.4583 h,4.8923 h,7.3355 h,28.9336 h
+DST-042-3,11.02.2024,IMPORT,shortage,standard,17,15.5419 h,22.6398 h,11.5424 h,8.2113 h,6.6984 h
+DST-042-4,2024-02-11,import, shortage ,prebooked,37,17.4319 h,14.5214 h,1.1908 h,5.6293 h,1078.54 min
+DST-043-1,2024-02-12,import,shortage,standard,32,7.7075 h,24.7803 h,14.3366 h,4.1780 h,15.5648 h
+DST-043-2,2024-02-12,transit, normal ,prebooked,37,3.0371 h,3.7095 h,20.5002 h,3.8547 h,51.1009 h
+DST-043-3,12.02.2024,IMPORT,shortage,prebooked,41,12.5628 h,82.2151 h,6.0834 h,2.8587 h,1691.37 min
+DST-043-4,2024-02-12,import, normal ,standard,50,20.8478 h,9.8448 h,5.8928 h,341.01 min,19.9865 h
+DST-044-1,2024-02-13,import,normal,prebooked,17,13.8590 h,2.6767 h,4.6945 h,2.6611 h,14.3983 h
+DST-044-2,2024-02-13,transit, shortage ,prebooked,18,6.1781 h,18.8639 h,5.9409 h,7.6843 h,1137.38 min
+DST-044-3,13.02.2024,TRANSIT,shortage,standard,34,3.3175 h,39.8386 h,8.7401 h,421.78 min,12.4373 h
+DST-044-4,2024-02-13,transit, normal ,standard,42,16.2687 h,2.4238 h,341.03 min,7.4457 h,11.4230 h
+DST-045-1,2024-02-14,transit,shortage,prebooked,41,2.2887 h,9.7279 h,10.7274 h,4.0081 h,993.56 min
+DST-045-2,2024-02-14,import, normal ,standard,47,5.4328 h,2.4455 h,8.0578 h,273.34 min,12.9033 h
+DST-045-3,14.02.2024,TRANSIT,normal,prebooked,12,1.1945 h,3.8474 h,247.31 min,5.0513 h,22.5462 h
+DST-045-4,2024-02-14,import, shortage ,standard,34,2.1815 h,1403.43 min,7.0242 h,3.2244 h,10.4532 h
+DST-046-1,2024-02-15,import,shortage,standard,36,9.8849 h,60.0550 h,7.3044 h,401.47 min,71.6878 h
+DST-046-2,2024-02-15,import, normal ,prebooked,34,12.2277 h,1.7064 h,803.15 min,4.1100 h,23.0275 h
+DST-046-3,15.02.2024,TRANSIT,shortage,prebooked,25,19.9508 h,2849.35 min,17.9110 h,5.2341 h,65.7501 h
+DST-046-4,2024-02-15,transit, normal ,standard,20,626.72 min,3.9331 h,16.9411 h,4.8682 h,88.2161 h
+DST-047-1,2024-02-16,transit,shortage,prebooked,38,12.5183 h,33.8572 h,806.09 min,4.1262 h,11.2064 h
+DST-047-2,2024-02-16,transit, shortage ,standard,23,7.8532 h,2406.23 min,21.3834 h,4.2047 h,29.8327 h
+DST-047-3,16.02.2024,IMPORT,normal,standard,12,821.51 min,3.9343 h,6.5293 h,4.4801 h,30.8941 h
+DST-047-4,2024-02-16,transit, normal ,prebooked,16,5.2628 h,9.8380 h,18.5228 h,3.8919 h,53.0205 h
+DST-048-1,2024-02-17,transit,normal,standard,51,12.5368 h,195.89 min,18.1390 h,7.2252 h,47.6508 h
+DST-048-2,2024-02-17,import, shortage ,standard,41,331.43 min,7.1277 h,3.6994 h,2.9259 h,43.7040 h
+DST-048-3,17.02.2024,IMPORT,shortage,prebooked,21,19.3066 h,29.7229 h,18.8413 h,6.8758 h,26.0300 h
+DST-048-4,2024-02-17,import, normal ,prebooked,43,3.4277 h,5.7751 h,43.8516 h,5.2694 h,28.1979 h
+DST-049-1,2024-02-18,import,shortage,prebooked,33,163.5 min,16.3281 h,6.3921 h,5.2543 h,18.4280 h
+DST-049-2,2024-02-18,import, normal ,prebooked,54,8.2594 h,1.5163 h,11.8746 h,4.7687 h,8.6598 h
+DST-049-3,18.02.2024,IMPORT,normal,standard,52,13.0001 h,5.4864 h,13.6051 h,3.6299 h,28.6716 h
+DST-049-4,2024-02-18,import, shortage ,standard,50,13.9119 h,2.7500 h,3.1384 h,5.8536 h,1403.06 min
+DST-050-1,2024-02-19,import,shortage,prebooked,30,5.7549 h,59.6667 h,3.3357 h,2.5558 h,11.8533 h
+DST-050-2,2024-02-19,import, normal ,prebooked,42,10.9087 h,3.2768 h,5.8226 h,3.1234 h,48.5197 h
+DST-050-3,19.02.2024,TRANSIT,normal,standard,48,0.9947 h,1.3307 h,12.4265 h,4.2817 h,1075.59 min
+DST-050-4,2024-02-19,transit, shortage ,standard,29,3.0074 h,30.8246 h,25.0804 h,170.06 min,28.6673 h
+DST-051-1,2024-02-20,import,shortage,prebooked,54,5.6914 h,21.4324 h,21.4154 h,1.3393 h,22.1316 h
+DST-051-2,2024-02-20,import, normal ,standard,54,11.0462 h,3.0866 h,14.5893 h,6.3370 h,1296.58 min
+DST-051-3,20.02.2024,IMPORT,normal,prebooked,36,8.6973 h,5.6296 h,13.7474 h,170.34 min,25.3601 h
+DST-051-4,2024-02-20,import, shortage ,standard,35,7.4631 h,32.9007 h,868.39 min,7.7918 h,28.2025 h
+DST-052-1,2024-02-21,transit,normal,standard,52,9.0518 h,4.2211 h,13.4184 h,4.9136 h,1878.91 min
+DST-052-2,2024-02-21,import, shortage ,standard,43,8.3142 h,18.8533 h,14.1031 h,247.39 min,24.6234 h
+DST-052-3,21.02.2024,IMPORT,shortage,prebooked,43,3.9713 h,14.0296 h,1084.9 min,7.2935 h,29.6367 h
+DST-052-4,2024-02-21,import, normal ,prebooked,46,13.8045 h,111.82 min,23.3062 h,2.7135 h,28.1002 h
+DST-053-1,2024-02-22,import,shortage,prebooked,43,18.9930 h,21.1417 h,5.3157 h,225.99 min,28.1729 h
+DST-053-2,2024-02-22,import, normal ,standard,55,14.3482 h,10.6182 h,547.63 min,3.5512 h,15.8838 h
+DST-053-3,22.02.2024,IMPORT,normal,prebooked,55,30.2806 h,437.5 min,15.4978 h,1.8671 h,48.9868 h
+DST-053-4,2024-02-22,import, shortage ,standard,40,500.86 min,58.1939 h,9.1038 h,6.4885 h,33.5130 h
+DST-054-1,2024-02-23,transit,shortage,prebooked,49,9.6113 h,6.3909 h,157.42 min,4.9357 h,25.4295 h
+DST-054-2,2024-02-23,transit, normal ,standard,16,11.5410 h,306.78 min,5.5927 h,4.8349 h,44.0826 h
+DST-054-3,23.02.2024,IMPORT,normal,prebooked,20,714.68 min,8.0703 h,10.4655 h,6.5066 h,22.2495 h
+DST-054-4,2024-02-23,transit, shortage ,standard,38,14.8625 h,32.6891 h,4.7320 h,5.3290 h,17.3857 h
+DST-055-1,2024-02-24,import,shortage,standard,23,7.9640 h,2500.88 min,8.9407 h,3.1403 h,17.9069 h
+DST-055-2,2024-02-24,import, normal ,prebooked,40,1343.19 min,6.2304 h,5.7759 h,6.3507 h,30.1509 h
+DST-055-3,24.02.2024,IMPORT,shortage,prebooked,28,7.6423 h,3.2328 h,10.0928 h,2.9276 h,34.0403 h
+DST-055-4,2024-02-24,import, normal ,standard,18,12.7511 h,11.3376 h,7.4885 h,4.6377 h,26.8994 h
+DST-056-1,2024-02-25,import,shortage,standard,50,163.9 min,33.2620 h,6.0330 h,5.6112 h,75.0002 h
+DST-056-2,2024-02-25,transit, shortage ,prebooked,53,15.8701 h,31.2991 h,16.1561 h,2.1456 h,21.0349 h
+DST-056-3,25.02.2024,IMPORT,normal,prebooked,51,20.9327 h,3.8917 h,29.5122 h,4.7254 h,55.1832 h
+DST-056-4,2024-02-25,import, normal ,standard,22,10.3228 h,13.8633 h,12.4990 h,3.9807 h,2269.19 min
+DST-057-1,2024-02-26,import,normal,standard,31,8.1246 h,10.2970 h,8.2286 h,6.3507 h,13.4140 h
+DST-057-2,2024-02-26,import, normal ,prebooked,n/a,14.2463 h,2.5830 h,19.7506 h,5.2169 h,5.6709 h
+DST-057-3,26.02.2024,IMPORT,shortage,standard,35,24.6466 h,34.6180 h,4.5373 h,2.8356 h,1421.52 min
+DST-057-4,2024-02-26,import, shortage ,prebooked,51,2.4503 h,18.6087 h,7.3660 h,314.9 min,14.0978 h
+DST-058-1,2024-02-27,transit,normal,prebooked,22,2.1404 h,2.6706 h,4.3236 h,6.7539 h,4.8772 h
+DST-058-2,2024-02-27,import, shortage ,prebooked,29,2.6295 h,8.9923 h,3.1371 h,3.4925 h,953.62 min
+DST-058-3,27.02.2024,IMPORT,shortage,standard,40,6.3110 h,16.1738 h,2.1657 h,346.07 min,16.5281 h
+DST-058-4,2024-02-27,import, normal ,standard,31,3.9665 h,5.5975 h,975.59 min,7.3081 h,9.0283 h
+DST-059-1,2024-02-28,import,normal,prebooked,43,12.1996 h,3.1694 h,7.2752 h,4.4734 h,347.61 min
+DST-059-2,2024-02-28,import, shortage ,standard,53,10.7328 h,1.8545 h,20.9825 h,385.03 min,30.5848 h
+DST-059-3,28.02.2024,IMPORT,shortage,prebooked,25,12.5043 h,7.4396 h,1067.15 min,2.3447 h,18.2542 h
+DST-059-4,2024-02-28,transit, normal ,standard,37,4.0630 h,84.64 min,8.8092 h,6.6752 h,19.0420 h
+DST-060-1,2024-02-29,transit,normal,prebooked,45,7.4304 h,3.2133 h,10.5947 h,214.98 min,17.0007 h
+DST-060-2,2024-02-29,import, shortage ,prebooked,46,4.7421 h,35.7433 h,254.73 min,5.8477 h,26.8510 h
+DST-060-3,29.02.2024,TRANSIT,shortage,standard,26,12.4053 h,999.74 min,13.2650 h,2.7210 h,44.7850 h
+DST-060-4,2024-02-29,import, normal ,standard,45,757.28 min,3.4962 h,6.7671 h,2.1620 h,18.3531 h
+DST-061-1,2024-03-01,import,shortage,prebooked,47,5.8997 h,23.0662 h,598.58 min,5.8827 h,59.9448 h
+DST-061-2,2024-03-01,transit, normal ,standard,37,5.1647 h,420.5 min,10.0175 h,6.5343 h,12.3341 h
+DST-061-3,01.03.2024,TRANSIT,normal,prebooked,23,861.43 min,3.5719 h,5.4313 h,3.7524 h,34.4623 h
+DST-061-4,2024-03-01,import, shortage ,standard,46,25.6699 h,21.3766 h,27.1269 h,4.9934 h,38.2065 h
+DST-062-1,2024-03-02,import,normal,standard,16,11.2680 h,590.76 min,35.9399 h,4.9895 h,20.9306 h
+DST-062-2,2024-03-02,import, normal ,prebooked,30,1128.44 min,5.7078 h,6.3389 h,4.1754 h,26.5064 h
+DST-062-3,02.03.2024,TRANSIT,shortage,prebooked,18,19.2818 h,2.7069 h,11.0268 h,4.1986 h,36.5210 h
+DST-062-4,2024-03-02,transit, shortage ,standard,45,30.1085 h,45.2421 h,28.8369 h,4.0194 h,42.1640 h
+DST-063-1,2024-03-03,import,shortage,prebooked,33,643.19 min,23.0865 h,25.7057 h,5.0905 h,8.5434 h
+DST-063-2,2024-03-03,transit, normal ,prebooked,51,19.7549 h,1.3990 h,5.2533 h,3.9878 h,36.3045 h
+DST-063-3,03.03.2024,IMPORT,shortage,standard,12,5.1802 h,30.1971 h,13.2906 h,5.4418 h,19.2211 h
+DST-063-4,2024-03-03,import, normal ,standard,17,7.4252 h,8.0507 h,32.0580 h,4.6308 h,628.43 min
+DST-064-1,2024-03-04,import,shortage,standard,25,4.4279 h,25.2638 h,14.1662 h,4.6367 h,45.1453 h
+DST-064-2,2024-03-04,import, normal ,standard,27,10.5350 h,10.0943 h,17.4018 h,3.5148 h,9.2240 h
+DST-064-3,04.03.2024,TRANSIT,normal,prebooked,36,7.2768 h,-4 h,10.7383 h,3.5763 h,2519.1 min
+DST-064-4,2024-03-04,transit, shortage ,prebooked,46,6.2286 h,5.8447 h,15.6579 h,378.78 min,6.6461 h
+DST-065-1,2024-03-05,transit,shortage,prebooked,55,12.8739 h,28.9868 h,11.1877 h,2.6459 h,22.7425 h
+DST-065-2,2024-03-05,import, normal ,prebooked,22,6.5617 h,0.2837 h,18.6125 h,4.2758 h,2075.57 min
+DST-065-3,05.03.2024,IMPORT,normal,standard,17,6.4090 h,14.1204 h,12.2132 h,308.13 min,28.3412 h
+DST-065-4,2024-03-05,import, shortage ,standard,16,8.8974 h,46.5945 h,541.6 min,2.1151 h,16.6462 h
+DST-066-1,2024-03-06,import,normal,prebooked,48,8.2278 h,2.3576 h,2.8738 h,2.4091 h,1287.97 min
+DST-066-2,2024-03-06,import, normal ,standard,29,6.1920 h,4.5411 h,13.6007 h,291.68 min,33.9361 h
+DST-066-3,06.03.2024,IMPORT,shortage,standard,30,9.9013 h,60.0760 h,198.35 min,3.4445 h,32.1824 h
+DST-066-4,2024-03-06,import, shortage ,prebooked,29,7.0319 h,1887.81 min,14.5826 h,2.5005 h,21.0295 h
+DST-067-1,2024-03-07,import,shortage,standard,30,7.1783 h,9.2251 h,3.1594 h,107.64 min,26.0491 h
+DST-067-2,2024-03-07,import, normal ,standard,24,9.9457 h,7.6367 h,1629.0 min,2.3234 h,23.1953 h
+DST-067-3,07.03.2024,TRANSIT,shortage,prebooked,16,3.3618 h,1434.3 min,5.6800 h,5.1031 h,15.5643 h
+DST-067-4,2024-03-07,transit, normal ,prebooked,18,1252.05 min,7.8030 h,10.8344 h,7.2804 h,16.9013 h
+DST-068-1,2024-03-08,transit,normal,prebooked,39,18.8572 h,2.2760 h,452.27 min,4.7519 h,17.7539 h
+DST-068-2,2024-03-08,import, shortage ,standard,12,12.1087 h,1024.97 min,13.1159 h,2.7418 h,24.0791 h
+DST-068-3,08.03.2024,IMPORT,normal,standard,44,318.83 min,5.0473 h,8.3950 h,5.0052 h,17.4669 h
+DST-068-4,2024-03-08,transit, shortage ,prebooked,39,11.2078 h,19.6448 h,21.4482 h,5.0929 h,24.6789 h
+DST-069-1,2024-03-09,import,normal,standard,46,1.5064 h,119.29 min,6.3238 h,4.4840 h,20.4209 h
+DST-069-2,2024-03-09,import, shortage ,standard,39,156.64 min,24.5033 h,7.5114 h,5.1815 h,11.5938 h
+DST-069-3,09.03.2024,IMPORT,normal,prebooked,46,9.0087 h,1.8827 h,3.6617 h,2.6177 h,5.1937 h
+DST-069-4,2024-03-09,transit, shortage ,prebooked,48,5.1194 h,27.2027 h,11.2740 h,3.7040 h,6.1602 h
+DST-070-1,2024-03-10,transit,shortage,standard,49,549.35 min,37.5300 h,4.4582 h,6.3885 h,24.3290 h
+DST-070-2,2024-03-10,transit, shortage ,prebooked,21,4.4698 h,4.8312 h,7.7737 h,5.9834 h,21.2454 h
+DST-070-3,10.03.2024,IMPORT,normal,standard,22,7.3910 h,6.0763 h,14.0479 h,6.0608 h,15.3985 h
+DST-070-4,2024-03-10,transit, normal ,prebooked,21,7.6822 h,6.1305 h,5.2916 h,6.4018 h,1206.99 min
+DST-071-1,2024-03-11,import,normal,standard,19,19.2457 h,3.5880 h,3.7578 h,4.5846 h,11.2831 h
+DST-071-2,2024-03-11,import, shortage ,prebooked,25,19.9534 h,16.1494 h,14.6117 h,3.7116 h,25.4133 h
+DST-071-3,11.03.2024,TRANSIT,normal,prebooked,45,8.8147 h,11.0352 h,5.2276 h,5.0251 h,848.98 min
+DST-071-4,2024-03-11,transit, shortage ,standard,45,12.5230 h,21.0685 h,13.5295 h,300.37 min,50.0697 h
+DST-072-1,2024-03-12,import,shortage,prebooked,44,9.8392 h,45.5387 h,16.0167 h,6.3175 h,37.8903 h
+DST-072-2,2024-03-12,transit, normal ,prebooked,18,20.6800 h,2.5484 h,8.2094 h,5.5249 h,1203.35 min
+DST-072-3,12.03.2024,IMPORT,normal,standard,52,7.0935 h,5.6997 h,9.3840 h,357.66 min,44.2491 h
+DST-072-4,2024-03-12,import, shortage ,standard,48,3.7721 h,33.6332 h,564.54 min,5.5712 h,47.6257 h
+DST-073-1,2024-03-13,transit,shortage,prebooked,50,28.4949 h,30.8984 h,33.1435 h,4.2760 h,2218.02 min
+DST-073-2,2024-03-13,transit, normal ,prebooked,53,3.4066 h,18.1606 h,8.4106 h,413.53 min,23.8242 h
+DST-073-3,13.03.2024,IMPORT,shortage,standard,17,1.7523 h,12.3840 h,1230.48 min,6.0180 h,27.6983 h
+DST-073-4,2024-03-13,transit, normal ,standard,14,9.2330 h,728.56 min,15.5595 h,5.6171 h,63.1389 h
+DST-074-1,2024-03-14,transit,normal,prebooked,14,6.2659 h,2.0571 h,5.3787 h,141.48 min,10.3139 h
+DST-074-2,2024-03-14,transit, normal ,standard,55,6.2984 h,3.4858 h,143.68 min,1.8408 h,4.2249 h
+DST-074-3,14.03.2024,TRANSIT,shortage,standard,23,3.6390 h,980.7 min,4.7555 h,3.2110 h,10.6047 h
+DST-074-4,2024-03-14,import, shortage ,prebooked,33,159.22 min,4.0875 h,5.7606 h,4.3169 h,10.6316 h
+DST-075-1,2024-03-15,transit,shortage,prebooked,18,7.4572 h,9.5277 h,792.08 min,5.4550 h,8.3930 h
+DST-075-2,2024-03-15,import, normal ,standard,51,4.4453 h,126.26 min,22.7526 h,3.2232 h,14.3286 h
+DST-075-3,15.03.2024,TRANSIT,shortage,standard,55,500.09 min,19.8642 h,6.8885 h,3.7055 h,45.8047 h
+DST-075-4,2024-03-15,import, normal ,prebooked,53,6.2765 h,1.7481 h,2.5871 h,3.6941 h,33.3971 h
+DST-076-1,2024-03-16,import,normal,standard,37,5.2088 h,59.19 min,9.9293 h,3.5850 h,36.9852 h
+DST-076-2,2024-03-16,transit, shortage ,prebooked,13,381.6 min,16.5312 h,6.8232 h,4.1942 h,22.6857 h
+DST-076-3,16.03.2024,TRANSIT,shortage,standard,54,8.9034 h,59.3848 h,12.1734 h,7.2616 h,24.0174 h
+DST-076-4,2024-03-16,transit, normal ,prebooked,53,3.3258 h,3.3989 h,7.8331 h,4.7649 h,16.7395 h
+DST-077-1,2024-03-17,transit,shortage,standard,22,234.76 min,31.5442 h,14.0599 h,2.2573 h,18.2520 h
+DST-077-2,2024-03-17,transit, shortage ,prebooked,22,15.0469 h,12.7139 h,8.9067 h,5.2301 h,26.2692 h
+DST-077-3,17.03.2024,IMPORT,normal,standard,29,13.5686 h,1.4327 h,15.4551 h,2.8912 h,39.3601 h
+DST-077-4,2024-03-17,import, normal ,prebooked,38,9.8659 h,8.6945 h,12.2845 h,2.9484 h,579.24 min
+DST-078-1,2024-03-18,import,shortage,prebooked,50,8.9535 h,27.6416 h,9.0264 h,5.4380 h,15.9660 h
+DST-078-2,2024-03-18,import, shortage ,standard,22,2.5000 h,21.0238 h,5.4294 h,5.2151 h,4.7910 h
+DST-078-3,18.03.2024,IMPORT,normal,standard,35,11.7434 h,2.2369 h,10.4456 h,6.1135 h,709.82 min
+DST-078-4,2024-03-18,import, normal ,prebooked,42,10.6035 h,9.4618 h,15.4884 h,332.74 min,41.6493 h
+DST-079-1,2024-03-19,import,shortage,prebooked,42,16.3238 h,22.5393 h,4.4376 h,4.8878 h,28.1717 h
+DST-079-2,2024-03-19,import, normal ,standard,22,5.5976 h,3.5511 h,31.3897 h,3.6176 h,1008.87 min
+DST-079-3,19.03.2024,IMPORT,normal,prebooked,37,3.2051 h,3.5909 h,20.9505 h,241.88 min,7.9071 h
+DST-079-4,2024-03-19,transit, shortage ,standard,31,17.8944 h,15.7577 h,827.39 min,4.4903 h,25.1089 h
+DST-080-1,2024-03-20,transit,shortage,standard,23,9.6468 h,22.6879 h,6.3216 h,4.2286 h,3816.63 min
+DST-080-2,2024-03-20,transit, normal ,prebooked,30,5.9055 h,2.7658 h,9.9302 h,205.49 min,19.5349 h
+DST-080-3,20.03.2024,IMPORT,normal,standard,14,2.6903 h,6.8860 h,602.73 min,5.8532 h,26.8254 h
+DST-080-4,2024-03-20,transit, shortage ,prebooked,47,11.5933 h,938.1 min,7.7871 h,3.3278 h,24.8481 h
+DST-081-1,2024-03-21,transit,shortage,standard,52,10.7841 h,26.8232 h,14.4586 h,255.26 min,32.7082 h
+DST-081-2,2024-03-21,import, normal ,prebooked,49,12.7350 h,2.8938 h,500.71 min,5.8336 h,15.6157 h
+DST-081-3,21.03.2024,IMPORT,shortage,prebooked,49,2.7906 h,877.26 min,15.1039 h,2.6933 h,36.0445 h
+DST-081-4,2024-03-21,transit, normal ,standard,23,1302.3 min,4.2779 h,26.4187 h,4.0370 h,31.1965 h
+DST-082-1,2024-03-22,transit,normal,standard,21,4.7981 h,2.1917 h,571.67 min,6.2906 h,28.6150 h
+DST-082-2,2024-03-22,transit, normal ,prebooked,15,1.9587 h,333.08 min,14.4973 h,3.7345 h,22.4445 h
+DST-082-3,22.03.2024,TRANSIT,shortage,standard,48,1064.49 min,70.7319 h,7.1080 h,7.0687 h,9.3215 h
+DST-082-4,2024-03-22,import, shortage ,prebooked,42,7.6163 h,4.6149 h,8.7863 h,5.1137 h,15.0938 h
+DST-083-1,2024-03-23,import,normal,prebooked,36,6.7616 h,112.51 min,4.0837 h,3.5568 h,13.8992 h
+DST-083-2,2024-03-23,import, normal ,standard,24,1352.86 min,7.5603 h,16.6428 h,6.5168 h,32.0645 h
+DST-083-3,23.03.2024,TRANSIT,shortage,prebooked,38,6.8152 h,6.7007 h,4.5526 h,3.6315 h,32.1760 h
+DST-083-4,2024-03-23,import, shortage ,standard,16,10.7232 h,23.6129 h,8.8741 h,4.4249 h,22.1103 h
+DST-084-1,2024-03-24,import,normal,standard,14,1366.57 min,1.2147 h,16.9627 h,2.4903 h,26.3716 h
+DST-084-2,2024-03-24,transit, normal ,prebooked,37,10.9490 h,7.3393 h,10.6535 h,3.1599 h,36.1535 h
+DST-084-3,24.03.2024,TRANSIT,shortage,prebooked,31,5.3889 h,28.2360 h,9.8657 h,5.5835 h,14.2040 h
+DST-084-4,2024-03-24,import, shortage ,standard,17,16.4835 h,28.0984 h,10.7103 h,3.5417 h,920.19 min
+DST-085-1,2024-03-25,import,normal,standard,52,3.7128 h,2.8169 h,3.5867 h,2.9183 h,13.2608 h
+DST-085-2,2024-03-25,import, shortage ,prebooked,46,7.2408 h,9.3318 h,10.0132 h,10.3892 h,19.4774 h
+DST-085-3,25.03.2024,TRANSIT,shortage,standard,n/a,8.9017 h,12.6197 h,4.5004 h,3.0151 h,995.33 min
+DST-085-4,2024-03-25,transit, normal ,prebooked,43,6.3865 h,6.1121 h,3.5442 h,305.59 min,16.8034 h
+DST-086-1,2024-03-26,transit,shortage,prebooked,16,17.4964 h,25.7337 h,9.2470 h,4.4229 h,16.8078 h
+DST-086-2,2024-03-26,transit, normal ,prebooked,20,10.4776 h,5.9909 h,10.8619 h,4.0298 h,789.49 min
+DST-086-3,26.03.2024,TRANSIT,normal,standard,54,11.6361 h,2.7526 h,4.7625 h,152.43 min,80.5670 h
+DST-086-4,2024-03-26,import, shortage ,standard,17,5.8062 h,29.3539 h,1208.04 min,2.4259 h,16.2291 h
+DST-087-1,2024-03-27,transit,shortage,prebooked,26,22.2155 h,36.1914 h,5.0788 h,5.0992 h,912.26 min
+DST-087-2,2024-03-27,import, normal ,standard,24,11.0784 h,3.0653 h,4.9056 h,288.36 min,54.5124 h
+DST-087-3,27.03.2024,IMPORT,shortage,standard,49,5.9274 h,27.1828 h,1349.01 min,4.3848 h,25.2698 h
+DST-087-4,2024-03-27,import, normal ,prebooked,24,9.6561 h,101.44 min,10.2772 h,3.7177 h,40.5397 h
+DST-088-1,2024-03-28,transit,normal,prebooked,31,4.9295 h,2.8332 h,13.5997 h,543.99 min,10.3528 h
+DST-088-2,2024-03-28,import, shortage ,prebooked,13,16.9140 h,23.2979 h,337.98 min,3.4539 h,18.8035 h
+DST-088-3,28.03.2024,TRANSIT,normal,standard,44,3.2985 h,106.37 min,10.7349 h,7.5989 h,7.8498 h
+DST-088-4,2024-03-28,transit, shortage ,standard,39,1184.27 min,21.3992 h,11.8632 h,4.2059 h,13.2830 h
+DST-089-1,2024-03-29,import,normal,standard,49,2.3279 h,7.6480 h,353.56 min,4.0622 h,21.1124 h
+DST-089-2,2024-03-29,import, shortage ,prebooked,28,8.7368 h,1695.49 min,14.4931 h,4.2537 h,13.1553 h
+DST-089-3,29.03.2024,TRANSIT,shortage,standard,18,568.49 min,11.7768 h,9.9658 h,5.7255 h,11.5211 h
+DST-089-4,2024-03-29,import, normal ,prebooked,20,1.9481 h,7.0700 h,30.6589 h,6.2447 h,28.1333 h
+DST-090-1,2024-03-30,import,normal,prebooked,37,5.2232 h,373.92 min,5.5949 h,3.4827 h,21.0375 h
+DST-090-2,2024-03-30,transit, normal ,standard,21,1206.07 min,4.7930 h,10.2215 h,3.9839 h,13.1851 h
+DST-090-3,30.03.2024,IMPORT,shortage,standard,18,5.8066 h,30.8737 h,6.5173 h,4.1742 h,31.8678 h
+DST-090-4,2024-03-30,transit, shortage ,prebooked,31,11.1820 h,22.2487 h,15.4285 h,5.0778 h,6.6242 h
+DST-091-1,2024-03-31,import,shortage,prebooked,15,780.59 min,45.0270 h,5.8038 h,4.1172 h,45.8812 h
+DST-091-2,2024-03-31,import, shortage ,standard,39,3.2061 h,55.3925 h,8.9106 h,5.1410 h,53.4791 h
+DST-091-3,31.03.2024,IMPORT,normal,standard,34,15.1599 h,15.8816 h,1.4696 h,1.4577 h,62.6695 h
+DST-091-4,2024-03-31,import, normal ,prebooked,51,10.8484 h,3.7203 h,23.4995 h,2.9077 h,974.44 min
+DST-092-1,2024-04-01,import,normal,standard,53,19.6337 h,6.9194 h,10.7290 h,2.4234 h,17.3549 h
+DST-092-2,2024-04-01,import, shortage ,standard,20,18.0680 h,25.7344 h,9.0639 h,5.4546 h,31.5272 h
+DST-092-3,01.04.2024,IMPORT,shortage,prebooked,12,10.9732 h,15.8823 h,10.8551 h,3.9005 h,1760.88 min
+DST-092-4,2024-04-01,import, normal ,prebooked,26,6.5002 h,3.4082 h,12.0148 h,273.13 min,27.6697 h
+DST-093-1,2024-04-02,import,shortage,standard,51,8.2362 h,12.3481 h,15.3161 h,5.9504 h,9.1836 h
+DST-093-2,2024-04-02,transit, shortage ,prebooked,40,7.2320 h,3.0581 h,8.3312 h,3.5972 h,722.44 min
+DST-093-3,02.04.2024,IMPORT,normal,prebooked,37,7.3475 h,1.5374 h,6.9572 h,386.91 min,17.4487 h
+DST-093-4,2024-04-02,import, normal ,standard,47,9.9058 h,7.6313 h,613.83 min,3.0839 h,13.5061 h
+DST-094-1,2024-04-03,transit,normal,prebooked,18,13.4947 h,2.3607 h,11.1785 h,5.1067 h,1411.74 min
+DST-094-2,2024-04-03,transit, shortage ,prebooked,37,5.3080 h,21.1316 h,5.8365 h,258.38 min,16.7734 h
+DST-094-3,03.04.2024,IMPORT,shortage,standard,50,3.9344 h,45.3822 h,340.87 min,4.3509 h,17.8122 h
+DST-094-4,2024-04-03,transit, normal ,standard,32,10.5439 h,123.91 min,23.1565 h,3.3419 h,26.8828 h
+DST-095-1,2024-04-04,transit,normal,prebooked,52,19.0038 h,3.4291 h,19.1753 h,229.8 min,33.4540 h
+DST-095-2,2024-04-04,transit, shortage ,prebooked,48,15.3067 h,36.0686 h,1283.73 min,5.1255 h,14.1487 h
+DST-095-3,04.04.2024,IMPORT,shortage,standard,23,3.7868 h,425.15 min,14.5296 h,4.2679 h,22.9261 h
+DST-095-4,2024-04-04,import, normal ,standard,45,1007.46 min,8.8518 h,36.7954 h,7.2289 h,9.6729 h
+DST-096-1,2024-04-05,import,shortage,prebooked,33,9.3781 h,51.2471 h,470.48 min,4.0136 h,15.5996 h
+DST-096-2,2024-04-05,transit, normal ,standard,39,4.1501 h,81.7 min,32.4264 h,2.5341 h,29.9687 h
+DST-096-3,05.04.2024,TRANSIT,shortage,standard,48,488.76 min,6.9231 h,22.5302 h,4.6484 h,29.8716 h
+DST-096-4,2024-04-05,transit, normal ,prebooked,42,8.9026 h,4.5618 h,9.7624 h,3.7191 h,22.4478 h
+DST-097-1,2024-04-06,transit,shortage,prebooked,32,12.4196 h,1776.98 min,5.9887 h,2.9542 h,10.2669 h
+DST-097-2,2024-04-06,import, normal ,standard,35,600.93 min,1.9431 h,7.3698 h,3.5607 h,17.8904 h
+DST-097-3,06.04.2024,IMPORT,shortage,standard,49,10.0563 h,52.0207 h,17.8982 h,5.2242 h,33.6336 h
+DST-097-4,2024-04-06,transit, normal ,prebooked,50,13.2930 h,3.2086 h,18.7540 h,5.7403 h,7.3499 h
+DST-098-1,2024-04-07,import,normal,standard,27,241.41 min,2.7323 h,10.5933 h,4.9133 h,34.4769 h
+DST-098-2,2024-04-07,transit, shortage ,prebooked,47,2.2088 h,17.5535 h,2.0127 h,5.1187 h,18.7563 h
+DST-098-3,07.04.2024,TRANSIT,shortage,standard,18,6.1795 h,42.1020 h,11.0797 h,1.9223 h,17.8667 h
+DST-098-4,2024-04-07,import, normal ,prebooked,21,15.9130 h,3.8712 h,5.6331 h,2.8760 h,1327.42 min
+DST-099-1,2024-04-08,import,normal,standard,37,5.2414 h,5.7554 h,7.4353 h,2.5090 h,28.8101 h
+DST-099-2,2024-04-08,import, normal ,prebooked,22,3.9002 h,3.3527 h,17.7343 h,3.4487 h,8.4820 h
+DST-099-3,08.04.2024,IMPORT,shortage,standard,32,4.8408 h,37.3234 h,5.6155 h,3.9919 h,1409.31 min
+DST-099-4,2024-04-08,import, shortage ,prebooked,13,5.7276 h,13.1388 h,5.9758 h,275.76 min,32.0364 h
+DST-100-1,2024-04-09,transit,shortage,prebooked,22,3.1510 h,5.9861 h,5.7321 h,2.0052 h,23.8838 h
+DST-100-2,2024-04-09,transit, normal ,standard,30,4.3423 h,9.9329 h,5.9899 h,4.2041 h,883.72 min
+DST-100-3,09.04.2024,IMPORT,normal,prebooked,39,5.0873 h,4.0336 h,14.7732 h,162.83 min,10.6599 h
+DST-100-4,2024-04-09,import, shortage ,standard,39,3.2312 h,65.3019 h,205.34 min,5.3851 h,44.1586 h
+DST-101-1,2024-04-10,import,normal,prebooked,48,6.6386 h,2.2135 h,3.7910 h,2.6812 h,564.86 min
+DST-101-2,2024-04-10,transit, shortage ,standard,15,6.4569 h,3.7717 h,3.9818 h,274.1 min,8.5724 h
+DST-101-3,10.04.2024,IMPORT,shortage,prebooked,13,6.4055 h,0.7319 h,553.43 min,3.7989 h,14.7528 h
+DST-101-4,2024-04-10,import, normal ,standard,24,3.6756 h,129.6 min,4.6107 h,2.6937 h,17.5582 h
+DST-102-1,2024-04-11,import,normal,standard,34,5.6713 h,4.2416 h,6.8469 h,245.84 min,22.7540 h
+DST-102-2,2024-04-11,import, normal ,prebooked,25,10.1216 h,7.3740 h,204.31 min,7.4076 h,4.5717 h
+DST-102-3,11.04.2024,IMPORT,shortage,prebooked,33,12.7260 h,1091.44 min,6.1565 h,4.1080 h,15.4771 h
+DST-102-4,2024-04-11,transit, shortage ,standard,40,428.75 min,37.7586 h,11.5271 h,4.7099 h,42.0650 h
+DST-103-1,2024-04-12,import,normal,standard,30,11.2458 h,4.5382 h,698.52 min,4.8468 h,18.4577 h
+DST-103-2,2024-04-12,import, normal ,prebooked,33,4.4531 h,207.95 min,3.9423 h,6.1080 h,26.5021 h
+DST-103-3,12.04.2024,IMPORT,shortage,standard,16,702.04 min,54.2332 h,5.4009 h,2.6214 h,23.3816 h
+DST-103-4,2024-04-12,import, shortage ,prebooked,35,4.0416 h,31.2616 h,12.0786 h,4.9160 h,21.4915 h
+DST-104-1,2024-04-13,import,shortage,standard,16,4.4682 h,5124.0 min,10.2007 h,4.4722 h,17.9926 h
+DST-104-2,2024-04-13,import, shortage ,prebooked,47,519.1 min,10.5860 h,6.7100 h,3.2588 h,16.8876 h
+DST-104-3,13.04.2024,TRANSIT,normal,standard,45,11.9093 h,6.9392 h,13.7507 h,5.8069 h,50.2776 h
+DST-104-4,2024-04-13,import, normal ,prebooked,15,19.1062 h,6.3346 h,8.5411 h,2.5023 h,28.0541 h
+DST-105-1,2024-04-14,import,normal,prebooked,53,498.53 min,14.0497 h,12.6108 h,5.5049 h,14.2522 h
+DST-105-2,2024-04-14,transit, normal ,standard,52,9.9740 h,5.6206 h,1.4750 h,5.9726 h,11.7111 h
+DST-105-3,14.04.2024,IMPORT,shortage,standard,41,3.6939 h,56.3687 h,18.4314 h,5.1012 h,42.7505 h
+DST-105-4,2024-04-14,import, shortage ,prebooked,44,9.0542 h,60.0314 h,9.1169 h,3.4423 h,930.98 min
+DST-106-1,2024-04-15,transit,normal,standard,31,5.9675 h,3.6922 h,4.1362 h,5.7908 h,13.2405 h
+DST-106-2,2024-04-15,import, shortage ,standard,23,4.9836 h,10.4169 h,13.3108 h,5.7398 h,29.9112 h
+DST-106-3,15.04.2024,IMPORT,normal,prebooked,40,3.3649 h,4.6465 h,15.1099 h,2.6574 h,528.44 min
+DST-106-4,2024-04-15,import, shortage ,prebooked,53,3.7368 h,18.2303 h,17.9405 h,196.89 min,25.6079 h
+DST-107-1,2024-04-16,import,shortage,standard,21,13.6999 h,86.1912 h,13.3008 h,2.6241 h,29.4106 h
+DST-107-2,2024-04-16,import, normal ,prebooked,21,14.7980 h,9.5020 h,39.3593 h,4.2862 h,1934.75 min
+DST-107-3,16.04.2024,TRANSIT,normal,standard,13,3.7738 h,2.7721 h,4.8891 h,272.93 min,34.0562 h
+DST-107-4,2024-04-16,import, shortage ,prebooked,55,8.0557 h,20.8640 h,890.88 min,6.0161 h,11.5673 h
+DST-108-1,2024-04-17,transit,shortage,prebooked,37,12.6290 h,8.2457 h,5.2296 h,3.1471 h,2451.24 min
+DST-108-2,2024-04-17,import, normal ,prebooked,31,3.9929 h,4.2247 h,10.8852 h,162.26 min,19.9241 h
+DST-108-3,17.04.2024,IMPORT,shortage,standard,22,3.5316 h,107.7697 h,498.91 min,6.7191 h,7.2437 h
+DST-108-4,2024-04-17,import, normal ,standard,48,12.5931 h,162.59 min,8.8541 h,3.8543 h,14.3379 h
+DST-109-1,2024-04-18,import,normal,standard,34,9.6211 h,4.8059 h,5.9760 h,223.38 min,10.4351 h
+DST-109-2,2024-04-18,import, normal ,prebooked,31,8.2534 h,4.4247 h,642.38 min,2.3521 h,34.0180 h
+DST-109-3,18.04.2024,IMPORT,shortage,prebooked,54,10.2588 h,1977.61 min,19.2543 h,2.9653 h,11.3392 h
+DST-109-4,2024-04-18,transit, shortage ,standard,26,773.59 min,56.0635 h,20.7684 h,3.3369 h,52.4380 h
+DST-110-1,2024-04-19,import,shortage,standard,15,35.8626 h,0.6709 h,442.67 min,3.1874 h,36.4446 h
+DST-110-2,2024-04-19,import, normal ,standard,55,24.5876 h,169.14 min,9.3537 h,3.9174 h,19.2555 h
+DST-110-3,19.04.2024,TRANSIT,shortage,prebooked,44,632.29 min,53.7926 h,10.6398 h,4.2458 h,10.9758 h
+DST-110-4,2024-04-19,import, normal ,prebooked,38,8.3563 h,1.4155 h,6.7437 h,3.5500 h,7.0654 h
+DST-111-1,2024-04-20,transit,shortage,standard,40,8.1383 h,1374.11 min,5.2055 h,6.8980 h,26.1728 h
+DST-111-2,2024-04-20,import, normal ,standard,17,721.88 min,1.5632 h,3.6179 h,4.6730 h,16.6885 h
+DST-111-3,20.04.2024,IMPORT,shortage,prebooked,19,7.6329 h,5.5845 h,14.3756 h,2.8311 h,33.6287 h
+DST-111-4,2024-04-20,transit, normal ,prebooked,43,5.8030 h,0.8812 h,8.7785 h,4.1930 h,21.7444 h
+DST-112-1,2024-04-21,import,shortage,standard,28,487.98 min,14.9215 h,14.2349 h,3.3836 h,21.3240 h
+DST-112-2,2024-04-21,transit, shortage ,prebooked,43,7.2520 h,40.1577 h,10.5629 h,7.0835 h,14.5136 h
+DST-112-3,21.04.2024,IMPORT,normal,standard,43,4.8391 h,5.1342 h,10.0157 h,3.8638 h,39.4360 h
+DST-112-4,2024-04-21,transit, normal ,prebooked,36,6.8858 h,3.0745 h,8.2138 h,4.6765 h,799.55 min
+DST-113-1,2024-04-22,import,normal,standard,52,9.8038 h,0.6770 h,5.0317 h,3.7034 h,19.2793 h
+DST-113-2,2024-04-22,import, shortage ,prebooked,12,2.5447 h,10.1729 h,2.8838 h,6.0312 h,22.4443 h
+DST-113-3,22.04.2024,IMPORT,normal,prebooked,50,5.0668 h,8.6106 h,4.4243 h,6.1931 h,229.17 min
+DST-113-4,2024-04-22,transit, shortage ,standard,n/a,2.6991 h,36.3324 h,12.3909 h,122.95 min,12.6464 h
+DST-114-1,2024-04-23,import,normal,prebooked,47,4.1708 h,3.6018 h,14.6389 h,3.6855 h,8.5224 h
+DST-114-2,2024-04-23,import, shortage ,standard,22,13.6310 h,19.3432 h,6.4481 h,6.0906 h,2027.57 min
+DST-114-3,23.04.2024,IMPORT,normal,standard,12,2.9906 h,1.1846 h,4.7201 h,293.56 min,30.5138 h
+DST-114-4,2024-04-23,transit, shortage ,prebooked,42,9.1704 h,4.0951 h,249.85 min,3.2670 h,22.3881 h
+DST-115-1,2024-04-24,import,normal,standard,55,9.7396 h,7.3711 h,1.2028 h,4.6261 h,2398.75 min
+DST-115-2,2024-04-24,import, shortage ,standard,20,1.0732 h,8.4497 h,13.2854 h,359.48 min,17.1356 h
+DST-115-3,24.04.2024,IMPORT,normal,prebooked,19,10.7158 h,5.8044 h,971.03 min,4.8226 h,25.3977 h
+DST-115-4,2024-04-24,import, shortage ,prebooked,47,12.3084 h,3225.9 min,1.8522 h,4.1694 h,30.3706 h
+DST-116-1,2024-04-25,import,shortage,prebooked,38,4.3200 h,23.9247 h,8.4174 h,299.95 min,12.9052 h
+DST-116-2,2024-04-25,import, normal ,prebooked,14,7.3343 h,3.9362 h,238.39 min,2.9931 h,14.4386 h
+DST-116-3,25.04.2024,IMPORT,normal,standard,19,1.8979 h,100.17 min,3.3576 h,2.6221 h,13.5984 h
+DST-116-4,2024-04-25,transit, shortage ,standard,16,98.98 min,24.4936 h,1.9553 h,7.3457 h,17.7752 h
+DST-117-1,2024-04-26,transit,shortage,standard,47,6.0471 h,30.3040 h,288.86 min,7.3391 h,16.2901 h
+DST-117-2,2024-04-26,import, shortage ,prebooked,38,10.9399 h,984.53 min,6.9915 h,4.5763 h,41.9584 h
+DST-117-3,26.04.2024,TRANSIT,normal,standard,46,154.02 min,3.1545 h,7.3107 h,1.9959 h,36.0340 h
+DST-117-4,2024-04-26,transit, normal ,prebooked,43,7.6255 h,7.4214 h,10.0755 h,5.3271 h,17.7260 h
+DST-118-1,2024-04-27,import,normal,prebooked,36,29.5414 h,313.1 min,7.7772 h,4.7725 h,55.1429 h
+DST-118-2,2024-04-27,import, shortage ,prebooked,55,637.49 min,41.4923 h,10.9389 h,4.8112 h,22.2164 h
+DST-118-3,27.04.2024,IMPORT,normal,standard,24,3.4394 h,8.2363 h,7.7499 h,6.3409 h,34.1165 h
+DST-118-4,2024-04-27,import, shortage ,standard,20,25.7594 h,11.5571 h,7.1320 h,5.7997 h,53.3738 h
+DST-119-1,2024-04-28,import,shortage,prebooked,14,1680.72 min,21.7861 h,7.5872 h,4.4919 h,7.8664 h
+DST-119-2,2024-04-28,import, normal ,standard,47,8.9973 h,1.7476 h,3.8593 h,6.4621 h,38.4919 h
+DST-119-3,28.04.2024,IMPORT,normal,prebooked,47,4.2608 h,3.0065 h,18.8479 h,6.6224 h,29.7092 h
+DST-119-4,2024-04-28,import, shortage ,standard,19,8.2489 h,9.8615 h,16.0999 h,5.3805 h,361.84 min
+DST-120-1,2024-04-29,import,normal,prebooked,41,8.8648 h,3.4870 h,11.8842 h,3.3655 h,19.8483 h
+DST-120-2,2024-04-29,transit, normal ,standard,54,6.2803 h,3.1120 h,8.9029 h,2.6503 h,18.7985 h
+DST-120-3,29.04.2024,IMPORT,shortage,standard,47,18.3669 h,62.4435 h,7.2713 h,2.1573 h,282.06 min
+DST-120-4,2024-04-29,import, shortage ,prebooked,35,14.7700 h,19.2620 h,15.2186 h,255.38 min,42.4900 h
+DST-121-1,2024-04-30,transit,normal,standard,49,5.8352 h,6.0089 h,4.0307 h,4.2441 h,3.4599 h
+DST-121-2,2024-04-30,transit, shortage ,prebooked,46,8.5977 h,24.1694 h,8.3810 h,3.2638 h,380.59 min
+DST-121-3,30.04.2024,TRANSIT,normal,prebooked,41,5.8279 h,1.4965 h,3.0979 h,157.29 min,19.3518 h
+DST-121-4,2024-04-30,import, shortage ,standard,17,5.6902 h,13.4762 h,276.19 min,5.6180 h,14.2014 h
+DST-122-1,2024-05-01,import,normal,standard,12,24.5647 h,11.4547 h,5.4624 h,2.1931 h,572.41 min
+DST-122-2,2024-05-01,import, shortage ,standard,21,9.4248 h,6.4863 h,2.6297 h,343.51 min,12.1651 h
+DST-122-3,01.05.2024,TRANSIT,shortage,prebooked,29,5.8376 h,39.1718 h,592.23 min,7.2958 h,14.7612 h
+DST-122-4,2024-05-01,transit, normal ,prebooked,32,6.5634 h,88.77 min,9.1170 h,3.2700 h,11.7824 h
+DST-123-1,2024-05-02,import,shortage,standard,32,4.0901 h,8.1494 h,4.6908 h,331.15 min,13.2114 h
+DST-123-2,2024-05-02,import, normal ,prebooked,49,3.2004 h,6.9899 h,380.39 min,2.7471 h,20.7936 h
+DST-123-3,02.05.2024,TRANSIT,shortage,prebooked,47,4.4025 h,1091.27 min,4.3986 h,3.0196 h,21.3731 h
+DST-123-4,2024-05-02,import, normal ,standard,14,208.71 min,7.2035 h,7.9943 h,6.7259 h,8.4958 h
+DST-124-1,2024-05-03,import,normal,standard,45,4.3262 h,3.6566 h,250.95 min,4.9443 h,22.0240 h
+DST-124-2,2024-05-03,import, shortage ,standard,29,7.0409 h,1296.53 min,3.0871 h,2.6598 h,26.1699 h
+DST-124-3,03.05.2024,IMPORT,shortage,prebooked,37,376.58 min,16.2299 h,4.0850 h,5.8671 h,5.0222 h
+DST-124-4,2024-05-03,transit, normal ,prebooked,27,4.3954 h,6.0994 h,12.2880 h,4.9447 h,29.6634 h
+DST-125-1,2024-05-04,import,normal,standard,45,4.4759 h,347.93 min,24.6262 h,4.4048 h,71.2837 h
+DST-125-2,2024-05-04,import, shortage ,prebooked,26,420.69 min,8.8208 h,13.6454 h,3.8568 h,34.2188 h
+DST-125-3,04.05.2024,IMPORT,shortage,standard,49,17.0835 h,47.3571 h,18.7080 h,3.3983 h,43.3152 h
+DST-125-4,2024-05-04,import, normal ,prebooked,12,24.4125 h,5.1019 h,10.1297 h,7.5565 h,59.2210 h
+DST-126-1,2024-05-05,import,normal,standard,52,579.72 min,10.1659 h,4.6147 h,8.0087 h,41.5643 h
+DST-126-2,2024-05-05,import, shortage ,standard,17,5.8570 h,34.4620 h,15.1287 h,3.9860 h,16.6985 h
+DST-126-3,05.05.2024,IMPORT,normal,prebooked,28,5.4119 h,1.0640 h,3.5575 h,3.7545 h,75.5480 h
+DST-126-4,2024-05-05,transit, shortage ,prebooked,44,16.3472 h,48.6531 h,25.7559 h,5.8391 h,2795.94 min
+DST-127-1,2024-05-06,import,shortage,prebooked,44,3.9736 h,16.6192 h,26.4974 h,4.1127 h,9.6231 h
+DST-127-2,2024-05-06,import, normal ,prebooked,15,18.1454 h,11.6015 h,11.9988 h,3.8849 h,37.4741 h
+DST-127-3,06.05.2024,IMPORT,normal,standard,19,10.0767 h,7.8954 h,15.7787 h,3.4455 h,2647.49 min
+DST-127-4,2024-05-06,import, shortage ,standard,32,18.3434 h,44.4902 h,7.8631 h,169.77 min,50.5055 h
+DST-128-1,2024-05-07,transit,shortage,prebooked,41,1.3452 h,4.7208 h,10.9725 h,3.4843 h,11.5035 h
+DST-128-2,2024-05-07,transit, shortage ,standard,39,6.4147 h,16.8355 h,11.8151 h,3.1989 h,1277.99 min
+DST-128-3,07.05.2024,IMPORT,normal,standard,50,1.6462 h,3.8134 h,3.1652 h,187.2 min,17.0122 h
+DST-128-4,2024-05-07,transit, normal ,prebooked,48,4.0221 h,3.1291 h,95.01 min,2.9602 h,20.0694 h
+DST-129-1,2024-05-08,import,normal,prebooked,23,3.9876 h,2.8960 h,3.5262 h,3.4005 h,829.9 min
+DST-129-2,2024-05-08,import, normal ,standard,55,20.2320 h,1.0651 h,11.3539 h,276.29 min,10.5128 h
+DST-129-3,08.05.2024,TRANSIT,shortage,standard,36,4.0872 h,27.8484 h,1993.89 min,4.3438 h,54.5498 h
+DST-129-4,2024-05-08,transit, shortage ,prebooked,21,6.3591 h,125.65 min,36.1253 h,3.6658 h,20.4950 h
+DST-130-1,2024-05-09,transit,shortage,prebooked,41,12.1293 h,27.3470 h,4.4642 h,308.82 min,38.8505 h
+DST-130-2,2024-05-09,import, shortage ,standard,41,18.6813 h,33.7710 h,908.45 min,3.2194 h,20.4161 h
+DST-130-3,09.05.2024,TRANSIT,normal,standard,22,2.7026 h,70.65 min,5.2748 h,4.8940 h,20.6568 h
+DST-130-4,2024-05-09,transit, normal ,prebooked,52,377.76 min,2.1457 h,2.6620 h,3.6522 h,14.4845 h
+DST-131-1,2024-05-10,import,normal,standard,19,5.2865 h,6.3785 h,567.69 min,3.8932 h,29.0322 h
+DST-131-2,2024-05-10,transit, shortage ,prebooked,26,22.5378 h,2930.62 min,30.5933 h,5.5108 h,36.7460 h
+DST-131-3,10.05.2024,IMPORT,normal,prebooked,26,622.33 min,3.8848 h,14.4713 h,3.8126 h,11.9770 h
+DST-131-4,2024-05-10,import, shortage ,standard,33,9.0310 h,19.8704 h,10.5454 h,4.8541 h,14.1078 h
+DST-132-1,2024-05-11,import,shortage,standard,50,5.4211 h,440.62 min,2.9270 h,3.4627 h,5.5820 h
+DST-132-2,2024-05-11,import, normal ,prebooked,34,703.56 min,5.3295 h,8.2039 h,6.1809 h,16.7967 h
+DST-132-3,11.05.2024,TRANSIT,shortage,prebooked,29,6.5068 h,23.3725 h,7.1635 h,4.1525 h,16.3316 h
+DST-132-4,2024-05-11,import, normal ,standard,46,11.3595 h,0.5935 h,11.2317 h,4.0674 h,16.7328 h
+DST-133-1,2024-05-12,import,shortage,standard,14,1254.9 min,34.2503 h,12.4074 h,5.2013 h,71.6773 h
+DST-133-2,2024-05-12,import, shortage ,prebooked,46,7.3770 h,13.8021 h,7.7631 h,2.5187 h,20.0272 h
+DST-133-3,12.05.2024,IMPORT,normal,standard,48,11.0473 h,4.7428 h,14.7821 h,3.9170 h,23.1378 h
+DST-133-4,2024-05-12,import, normal ,prebooked,23,8.2372 h,1.1391 h,24.4655 h,3.9213 h,2497.13 min
+DST-134-1,2024-05-13,import,shortage,standard,50,5.9379 h,38.9375 h,6.0503 h,3.2301 h,28.7444 h
+DST-134-2,2024-05-13,import, shortage ,prebooked,31,2.4148 h,16.8068 h,8.7348 h,2.4125 h,30.0313 h
+DST-134-3,13.05.2024,TRANSIT,normal,prebooked,42,8.1420 h,1.4042 h,19.3970 h,6.0409 h,866.13 min
+DST-134-4,2024-05-13,import, normal ,standard,52,7.1460 h,5.0445 h,9.3939 h,184.19 min,7.5003 h
+DST-135-1,2024-05-14,transit,shortage,prebooked,28,5.8286 h,14.2014 h,16.5092 h,2.9892 h,9.5159 h
+DST-135-2,2024-05-14,transit, normal ,standard,12,3.1278 h,4.0448 h,20.0297 h,2.4762 h,1146.76 min
+DST-135-3,14.05.2024,IMPORT,normal,prebooked,19,9.0836 h,3.0436 h,9.9710 h,286.68 min,20.1246 h
+DST-135-4,2024-05-14,import, shortage ,standard,51,2.8568 h,29.8778 h,687.25 min,4.0805 h,14.4142 h
+DST-136-1,2024-05-15,transit,shortage,standard,39,10.5031 h,6.9195 h,10.2845 h,4.2376 h,1326.62 min
+DST-136-2,2024-05-15,import, shortage ,prebooked,23,7.8286 h,7.7763 h,25.3220 h,286.67 min,15.6541 h
+DST-136-3,15.05.2024,TRANSIT,normal,standard,21,23.4504 h,1.4957 h,383.78 min,4.3127 h,38.9543 h
+DST-136-4,2024-05-15,import, normal ,prebooked,21,8.3946 h,409.82 min,13.4005 h,4.3148 h,12.3180 h
+DST-137-1,2024-05-16,import,shortage,standard,27,4.1242 h,28.8135 h,4.7537 h,241.9 min,12.0393 h
+DST-137-2,2024-05-16,transit, normal ,prebooked,22,9.4756 h,1.2520 h,508.11 min,5.8485 h,11.4817 h
+DST-137-3,16.05.2024,IMPORT,normal,standard,38,7.9529 h,129.98 min,5.7675 h,4.8407 h,5.2236 h
+DST-137-4,2024-05-16,import, shortage ,prebooked,32,286.37 min,7.6041 h,8.4101 h,3.6103 h,7.3075 h
+DST-138-1,2024-05-17,import,shortage,standard,42,6.8331 h,42.8514 h,366.55 min,3.5674 h,16.2815 h
+DST-138-2,2024-05-17,transit, shortage ,prebooked,46,4.2101 h,1830.46 min,20.9469 h,5.9677 h,18.1179 h
+DST-138-3,17.05.2024,TRANSIT,normal,standard,41,220.71 min,5.6578 h,5.6973 h,2.2243 h,20.1746 h
+DST-138-4,2024-05-17,import, normal ,prebooked,19,13.7569 h,3.3293 h,13.8963 h,2.0087 h,30.7371 h
+DST-139-1,2024-05-18,import,shortage,standard,15,7.4412 h,2423.93 min,8.6402 h,4.1143 h,17.1156 h
+DST-139-2,2024-05-18,import, normal ,prebooked,48,574.2 min,3.2298 h,7.4746 h,3.6299 h,14.1557 h
+DST-139-3,18.05.2024,TRANSIT,shortage,prebooked,37,10.5695 h,46.1849 h,2.8012 h,3.3274 h,37.1094 h
+DST-139-4,2024-05-18,transit, normal ,standard,17,10.3835 h,3.8920 h,7.9828 h,4.7146 h,16.1946 h
+DST-140-1,2024-05-19,import,normal,prebooked,40,552.23 min,5.3532 h,4.6772 h,4.5662 h,19.2821 h
+DST-140-2,2024-05-19,transit, shortage ,prebooked,16,4.0944 h,26.9344 h,3.0804 h,3.8612 h,22.6841 h
+DST-140-3,19.05.2024,IMPORT,normal,standard,20,9.3005 h,5.2531 h,5.7175 h,4.4171 h,9.5200 h
+DST-140-4,2024-05-19,import, shortage ,standard,32,1.3758 h,27.7920 h,3.3850 h,4.4158 h,397.33 min
+DST-141-1,2024-05-20,import,shortage,standard,22,9.2510 h,8.2043 h,7.4288 h,3.9470 h,20.4418 h
+DST-141-2,2024-05-20,import, normal ,standard,21,3.9155 h,2.0980 h,2.5550 h,4.5982 h,9.3842 h
+DST-141-3,20.05.2024,IMPORT,shortage,prebooked,45,10.1167 h,52.6372 h,25.7321 h,3.8932 h,874.87 min
+DST-141-4,2024-05-20,transit, normal ,prebooked,17,11.3157 h,2.7457 h,6.9640 h,327.02 min,14.5990 h
+DST-142-1,2024-05-21,transit,normal,standard,n/a,4.2327 h,2.1099 h,2.8086 h,6.4675 h,13.6792 h
+DST-142-2,2024-05-21,import, shortage ,standard,38,6.0491 h,12.9907 h,3.6216 h,6.2606 h,359.51 min
+DST-142-3,21.05.2024,IMPORT,shortage,prebooked,18,1.8548 h,13.4829 h,10.4317 h,300.54 min,7.3667 h
+DST-142-4,2024-05-21,transit, normal ,prebooked,30,4.4605 h,1.5081 h,107.91 min,2.6787 h,11.8735 h
+DST-143-1,2024-05-22,import,normal,standard,29,6.7049 h,3.6994 h,6.6629 h,1.8178 h,796.76 min
+DST-143-2,2024-05-22,import, normal ,prebooked,38,12.6755 h,2.4229 h,8.7429 h,216.33 min,22.2752 h
+DST-143-3,22.05.2024,TRANSIT,shortage,standard,47,7.2440 h,12.1153 h,930.58 min,7.4863 h,9.7388 h
+DST-143-4,2024-05-22,transit, shortage ,prebooked,42,4.2027 h,266.62 min,7.8650 h,3.4134 h,27.7196 h
+DST-144-1,2024-05-23,import,shortage,prebooked,35,6.2558 h,92.9012 h,11.7547 h,214.47 min,7.2697 h
+DST-144-2,2024-05-23,import, normal ,standard,22,5.8402 h,6.2185 h,501.7 min,2.9694 h,23.5940 h
+DST-144-3,23.05.2024,IMPORT,shortage,standard,13,7.9986 h,3309.48 min,14.1664 h,2.7039 h,24.4983 h
+DST-144-4,2024-05-23,import, normal ,prebooked,47,524.81 min,12.1225 h,15.5124 h,3.0984 h,21.7307 h
+DST-145-1,2024-05-24,transit,shortage,prebooked,14,4.6042 h,15.1089 h,396.7 min,3.0768 h,4.7971 h
+DST-145-2,2024-05-24,transit, normal ,standard,52,5.0261 h,74.62 min,1.3932 h,6.2361 h,30.9789 h
+DST-145-3,24.05.2024,IMPORT,shortage,standard,51,315.28 min,28.5639 h,1.7400 h,5.6184 h,6.3858 h
+DST-145-4,2024-05-24,transit, normal ,prebooked,24,3.1149 h,4.4645 h,9.2871 h,4.0714 h,18.0921 h
+DST-146-1,2024-05-25,transit,normal,prebooked,55,7.8024 h,418.11 min,7.3100 h,5.9534 h,20.1741 h
+DST-146-2,2024-05-25,transit, shortage ,prebooked,14,1000.29 min,48.4448 h,6.5696 h,7.6817 h,39.4524 h
+DST-146-3,25.05.2024,TRANSIT,shortage,standard,24,10.9440 h,12.0419 h,14.9274 h,7.1380 h,30.7545 h
+DST-146-4,2024-05-25,import, normal ,standard,39,8.8745 h,4.7896 h,27.8461 h,4.1312 h,29.5484 h
+DST-147-1,2024-05-26,import,normal,prebooked,32,1086.76 min,13.4012 h,20.2628 h,3.9907 h,15.4782 h
+DST-147-2,2024-05-26,transit, normal ,standard,23,13.0804 h,5.7890 h,25.0464 h,6.6988 h,54.6773 h
+DST-147-3,26.05.2024,IMPORT,shortage,standard,44,10.2020 h,47.6835 h,21.2187 h,3.6717 h,9.7254 h
+DST-147-4,2024-05-26,import, shortage ,prebooked,30,14.5762 h,52.0371 h,4.2446 h,4.4371 h,3820.22 min
+DST-148-1,2024-05-27,import,normal,prebooked,32,9.4259 h,5.7203 h,23.4168 h,3.8590 h,25.9714 h
+DST-148-2,2024-05-27,import, shortage ,standard,36,11.4082 h,23.9600 h,12.1759 h,3.8125 h,28.9674 h
+DST-148-3,27.05.2024,IMPORT,normal,standard,13,5.7055 h,1.9366 h,8.1678 h,5.1717 h,1270.74 min
+DST-148-4,2024-05-27,import, shortage ,prebooked,44,14.3932 h,17.9340 h,13.0120 h,213.59 min,10.5152 h
+DST-149-1,2024-05-28,import,normal,standard,55,5.3590 h,5.8519 h,17.8949 h,5.0041 h,18.5460 h
+DST-149-2,2024-05-28,import, shortage ,prebooked,19,5.7890 h,18.6071 h,3.7330 h,4.3533 h,534.45 min
+DST-149-3,28.05.2024,IMPORT,normal,prebooked,43,11.1989 h,2.3210 h,16.6002 h,196.08 min,27.3338 h
+DST-149-4,2024-05-28,import, shortage ,standard,34,3.1580 h,37.0049 h,999.98 min,2.5790 h,14.0889 h
+DST-150-1,2024-05-29,import,shortage,standard,38,5.2423 h,17.0972 h,6.1881 h,7.8586 h,771.57 min
+DST-150-2,2024-05-29,import, normal ,prebooked,50,2.1774 h,0.4535 h,11.9242 h,250.91 min,11.6262 h
+DST-150-3,29.05.2024,IMPORT,shortage,prebooked,28,3.5121 h,1.7764 h,442.68 min,4.2927 h,21.8519 h
+DST-150-4,2024-05-29,transit, normal ,standard,15,1.6534 h,93.2 min,6.1294 h,3.5988 h,13.8746 h
+DST-151-1,2024-05-30,import,shortage,prebooked,15,24.5759 h,38.6447 h,21.5118 h,283.44 min,33.4399 h
+DST-151-2,2024-05-30,import, normal ,standard,49,8.5636 h,4.6466 h,3176.36 min,5.5170 h,46.7687 h
+DST-151-3,30.05.2024,IMPORT,shortage,standard,45,13.6775 h,3098.2 min,50.8406 h,5.0392 h,50.6455 h
+DST-151-4,2024-05-30,import, normal ,prebooked,37,1420.35 min,16.0642 h,6.3336 h,5.6481 h,81.5505 h
+DST-152-1,2024-05-31,import,shortage,standard,52,17.7794 h,6.6566 h,293.32 min,3.7630 h,47.6397 h
+DST-152-2,2024-05-31,import, shortage ,prebooked,20,4.0057 h,1492.89 min,6.6958 h,5.3409 h,30.4895 h
+DST-152-3,31.05.2024,TRANSIT,normal,prebooked,48,1231.6 min,2.2216 h,7.7039 h,3.2769 h,18.2517 h
+DST-152-4,2024-05-31,import, normal ,standard,43,5.6882 h,4.0133 h,13.2616 h,1.8498 h,6.9931 h
+DST-153-1,2024-06-01,transit,shortage,standard,50,12.2047 h,1880.86 min,8.0662 h,5.8391 h,17.3640 h
+DST-153-2,2024-06-01,import, shortage ,prebooked,24,332.6 min,7.6273 h,3.0910 h,2.7678 h,5.6966 h
+DST-153-3,01.06.2024,IMPORT,normal,standard,54,13.3929 h,9.5325 h,26.0911 h,2.2145 h,51.6819 h
+DST-153-4,2024-06-01,transit, normal ,prebooked,19,11.7806 h,2.9861 h,10.9138 h,4.8050 h,18.4279 h
+DST-154-1,2024-06-02,import,shortage,prebooked,28,289.73 min,28.1929 h,17.4350 h,3.3814 h,49.6416 h
+DST-154-2,2024-06-02,transit, shortage ,standard,36,12.9046 h,24.4463 h,7.9808 h,5.5310 h,11.9541 h
+DST-154-3,02.06.2024,IMPORT,normal,standard,48,2.0519 h,2.1083 h,15.4916 h,3.7352 h,7.1699 h
+DST-154-4,2024-06-02,import, normal ,prebooked,40,7.3441 h,1.7698 h,6.0305 h,3.3061 h,1250.04 min
+DST-155-1,2024-06-03,import,shortage,standard,27,7.8498 h,27.2033 h,18.1687 h,3.7971 h,17.1603 h
+DST-155-2,2024-06-03,import, shortage ,prebooked,43,6.5343 h,49.1086 h,9.4331 h,2.2878 h,20.5201 h
+DST-155-3,03.06.2024,TRANSIT,normal,standard,15,12.0310 h,3.8160 h,12.5219 h,3.2571 h,545.17 min
+DST-155-4,2024-06-03,import, normal ,prebooked,13,18.2487 h,2.7497 h,11.4265 h,270.67 min,17.4369 h
+DST-156-1,2024-06-04,import,normal,standard,51,8.7979 h,5.3971 h,28.6243 h,3.8746 h,20.7587 h
+DST-156-2,2024-06-04,import, shortage ,standard,28,8.3600 h,55.4091 h,12.0952 h,5.3463 h,2456.53 min
+DST-156-3,04.06.2024,IMPORT,normal,prebooked,35,12.0654 h,7.6610 h,7.5677 h,458.43 min,38.2061 h
+DST-156-4,2024-06-04,transit, shortage ,prebooked,51,10.8863 h,30.1555 h,787.09 min,3.2655 h,29.2491 h
+DST-157-1,2024-06-05,transit,normal,prebooked,21,22.6764 h,13.6581 h,16.7869 h,3.2153 h,1117.45 min
+DST-157-2,2024-06-05,import, normal ,standard,43,12.5289 h,15.0936 h,12.6247 h,167.26 min,68.2311 h
+DST-157-3,05.06.2024,IMPORT,shortage,prebooked,40,16.4807 h,20.2584 h,534.72 min,4.2842 h,27.8282 h
+DST-157-4,2024-06-05,import, shortage ,standard,25,8.4876 h,3632.85 min,9.4725 h,6.9120 h,34.2254 h
+DST-158-1,2024-06-06,transit,shortage,prebooked,38,12.8618 h,17.1169 h,14.4271 h,253.19 min,17.7694 h
+DST-158-2,2024-06-06,import, normal ,prebooked,16,13.5236 h,9.2377 h,222.97 min,3.1591 h,23.2292 h
+DST-158-3,06.06.2024,IMPORT,shortage,standard,38,10.4356 h,2575.52 min,21.0701 h,4.4432 h,21.1723 h
+DST-158-4,2024-06-06,transit, normal ,standard,33,502.38 min,3.2320 h,4.1110 h,8.3207 h,38.3187 h
+DST-159-1,2024-06-07,transit,normal,standard,42,7.2089 h,5.1472 h,461.03 min,6.2653 h,35.7011 h
+DST-159-2,2024-06-07,transit, shortage ,standard,51,14.1243 h,2665.74 min,4.2707 h,2.8514 h,38.8556 h
+DST-159-3,07.06.2024,TRANSIT,normal,prebooked,42,933.89 min,14.7123 h,11.3053 h,4.4536 h,19.6714 h
+DST-159-4,2024-06-07,import, shortage ,prebooked,27,3.5056 h,12.5433 h,6.0954 h,3.7023 h,22.9437 h
+DST-160-1,2024-06-08,transit,normal,standard,41,9.9044 h,144.99 min,7.1275 h,6.9971 h,36.1805 h
+DST-160-2,2024-06-08,import, shortage ,standard,49,459.36 min,52.0178 h,3.8853 h,5.2134 h,19.0544 h
+DST-160-3,08.06.2024,IMPORT,shortage,prebooked,54,4.4463 h,23.6429 h,12.0256 h,5.0490 h,3.0484 h
+DST-160-4,2024-06-08,transit, normal ,prebooked,36,15.3453 h,3.1901 h,12.6708 h,4.9320 h,23.0767 h
+DST-161-1,2024-06-09,transit,normal,standard,43,398.42 min,1.5355 h,9.8848 h,2.9378 h,4.7318 h
+DST-161-2,2024-06-09,import, shortage ,standard,51,24.8424 h,6.9913 h,19.2792 h,4.7404 h,29.7911 h
+DST-161-3,09.06.2024,IMPORT,shortage,prebooked,39,8.2434 h,12.3106 h,3.9075 h,5.0516 h,27.7863 h
+DST-161-4,2024-06-09,transit, normal ,prebooked,14,16.6473 h,11.6762 h,6.4731 h,8.8514 h,1184.02 min
+DST-162-1,2024-06-10,import,shortage,prebooked,53,2.6528 h,10.0218 h,0.9170 h,2.4993 h,6.8621 h
+DST-162-2,2024-06-10,import, shortage ,standard,12,5.4774 h,12.2079 h,3.4297 h,3.6923 h,4.8851 h
+DST-162-3,10.06.2024,IMPORT,normal,standard,40,7.2841 h,0.9350 h,3.6616 h,4.2953 h,1079.79 min
+DST-162-4,2024-06-10,transit, normal ,prebooked,33,5.2872 h,1.8933 h,3.2365 h,149.82 min,3.7498 h
+DST-163-1,2024-06-11,import,shortage,prebooked,24,6.5497 h,18.2672 h,3.6378 h,4.3965 h,40.7786 h
+DST-163-2,2024-06-11,transit, normal ,prebooked,40,18.2113 h,5.4807 h,10.9706 h,3.7385 h,1300.48 min
+DST-163-3,11.06.2024,TRANSIT,normal,standard,27,10.1857 h,12.3388 h,17.2423 h,218.21 min,31.0806 h
+DST-163-4,2024-06-11,import, shortage ,standard,42,4.9225 h,30.8522 h,1299.94 min,3.5193 h,10.0927 h
+DST-164-1,2024-06-12,transit,normal,prebooked,18,13.3686 h,8.8777 h,24.0564 h,1.4328 h,1781.38 min
+DST-164-2,2024-06-12,transit, shortage ,standard,29,17.7169 h,31.5308 h,10.6697 h,188.12 min,32.4017 h
+DST-164-3,12.06.2024,IMPORT,shortage,prebooked,36,8.8710 h,49.0003 h,1340.06 min,2.4374 h,48.9350 h
+DST-164-4,2024-06-12,import, normal ,standard,53,21.1543 h,138.55 min,12.8752 h,4.0493 h,13.6093 h
+DST-165-1,2024-06-13,import,shortage,prebooked,12,3.7994 h,7.7983 h,12.6398 h,156.57 min,7.4995 h
+DST-165-2,2024-06-13,import, normal ,prebooked,31,12.0830 h,9.0701 h,410.33 min,3.1489 h,34.8809 h
+DST-165-3,13.06.2024,IMPORT,normal,standard,32,13.6719 h,137.08 min,20.6462 h,2.8790 h,14.5046 h
+DST-165-4,2024-06-13,import, shortage ,standard,47,442.37 min,31.1688 h,3.3627 h,3.6291 h,23.9560 h
+DST-166-1,2024-06-14,transit,shortage,standard,23,16.6911 h,23.8333 h,784.99 min,2.6959 h,11.5118 h
+DST-166-2,2024-06-14,transit, normal ,prebooked,12,7.0726 h,470.95 min,6.1783 h,1.5345 h,17.4545 h
+DST-166-3,14.06.2024,TRANSIT,normal,standard,19,545.52 min,4.1625 h,15.3727 h,4.9141 h,41.8349 h
+DST-166-4,2024-06-14,import, shortage ,prebooked,55,6.5972 h,44.4181 h,16.2519 h,4.2308 h,3.5584 h
+DST-167-1,2024-06-15,import,normal,standard,35,15.7209 h,399.32 min,5.5753 h,5.7978 h,23.8770 h
+DST-167-2,2024-06-15,transit, normal ,prebooked,53,424.44 min,7.1164 h,7.7266 h,5.7870 h,23.7043 h
+DST-167-3,15.06.2024,TRANSIT,shortage,standard,14,21.9666 h,40.4647 h,21.8120 h,5.0474 h,26.7585 h
+DST-167-4,2024-06-15,transit, shortage ,prebooked,23,3.0163 h,39.1078 h,14.8036 h,3.1976 h,47.9719 h
+DST-168-1,2024-06-16,import,normal,prebooked,15,420.17 min,1.1925 h,5.7331 h,6.6666 h,37.9310 h
+DST-168-2,2024-06-16,transit, shortage ,standard,28,5.4928 h,10.0676 h,13.0442 h,6.2908 h,20.7458 h
+DST-168-3,16.06.2024,IMPORT,shortage,prebooked,29,9.0789 h,27.8084 h,11.8852 h,3.6252 h,36.9963 h
+DST-168-4,2024-06-16,import, normal ,standard,53,7.5840 h,1.3818 h,1.7821 h,3.8399 h,639.38 min
+DST-169-1,2024-06-17,import,normal,standard,38,7.1976 h,3.3924 h,4.5617 h,4.0072 h,13.7678 h
+DST-169-2,2024-06-17,transit, shortage ,prebooked,48,8.2103 h,30.4617 h,15.3850 h,4.9574 h,38.0912 h
+DST-169-3,17.06.2024,IMPORT,normal,prebooked,16,1.9667 h,2.5960 h,6.9754 h,5.1980 h,475.5 min
+DST-169-4,2024-06-17,import, shortage ,standard,12,27.9256 h,11.6668 h,5.0203 h,228.19 min,7.3778 h
+DST-170-1,2024-06-18,transit,shortage,standard,43,5.7059 h,35.5745 h,8.6792 h,2.9976 h,17.3135 h
+DST-170-2,2024-06-18,transit, shortage ,prebooked,n/a,5.9076 h,15.5056 h,9.2716 h,5.4720 h,2203.43 min
+DST-170-3,18.06.2024,IMPORT,normal,prebooked,44,15.8734 h,2.6594 h,5.6123 h,286.88 min,21.4304 h
+DST-170-4,2024-06-18,import, normal ,standard,48,8.1034 h,3.1502 h,208.98 min,3.6516 h,13.8578 h
+DST-171-1,2024-06-19,transit,normal,prebooked,13,14.6022 h,2.3327 h,7.4638 h,2.4419 h,519.65 min
+DST-171-2,2024-06-19,transit, shortage ,prebooked,47,10.9640 h,30.7359 h,4.4129 h,311.05 min,20.1689 h
+DST-171-3,19.06.2024,TRANSIT,shortage,standard,49,6.4162 h,64.3601 h,1768.8 min,1.2682 h,17.9676 h
+DST-171-4,2024-06-19,import, normal ,standard,28,25.5960 h,571.64 min,13.5919 h,3.3552 h,50.2769 h
+DST-172-1,2024-06-20,import,normal,prebooked,44,6.9946 h,3.3573 h,4.9281 h,149.16 min,59.8443 h
+DST-172-2,2024-06-20,import, shortage ,prebooked,50,3.8348 h,42.3384 h,670.79 min,5.2739 h,4.7403 h
+DST-172-3,20.06.2024,IMPORT,normal,standard,33,6.7822 h,279.32 min,3.1698 h,5.4340 h,16.9490 h
+DST-172-4,2024-06-20,import, shortage ,standard,19,505.01 min,49.3902 h,8.9672 h,3.1981 h,33.9499 h
+DST-173-1,2024-06-21,import,normal,prebooked,22,4.8818 h,8.4290 h,404.4 min,3.5477 h,32.7330 h
+DST-173-2,2024-06-21,import, normal ,standard,51,4.7074 h,34.22 min,3.6119 h,3.6273 h,7.4503 h
+DST-173-3,21.06.2024,TRANSIT,shortage,prebooked,48,108.53 min,16.1863 h,8.2261 h,6.5040 h,18.3294 h
+DST-173-4,2024-06-21,import, shortage ,standard,45,3.8479 h,14.7879 h,6.0088 h,6.0529 h,6.6511 h
+DST-174-1,2024-06-22,transit,shortage,prebooked,29,2.1483 h,205.21 min,4.6639 h,5.0112 h,8.0212 h
+DST-174-2,2024-06-22,import, normal ,prebooked,24,341.28 min,3.1912 h,3.0318 h,4.9734 h,25.1127 h
+DST-174-3,22.06.2024,IMPORT,shortage,standard,32,6.6104 h,6.8345 h,6.3992 h,4.4932 h,20.9512 h
+DST-174-4,2024-06-22,import, normal ,standard,21,17.4776 h,1.5285 h,10.8475 h,4.3977 h,23.2441 h
+DST-175-1,2024-06-23,import,shortage,standard,45,417.71 min,9.9684 h,14.7781 h,3.5269 h,19.0332 h
+DST-175-2,2024-06-23,import, normal ,prebooked,48,7.1654 h,7.4677 h,1.6347 h,2.1296 h,13.3986 h
+DST-175-3,23.06.2024,TRANSIT,shortage,prebooked,22,2.3607 h,7.4472 h,9.9625 h,5.2748 h,16.1576 h
+DST-175-4,2024-06-23,transit, normal ,standard,32,9.6535 h,0.5825 h,7.3985 h,4.6987 h,1907.97 min
+DST-176-1,2024-06-24,transit,shortage,standard,41,4.5673 h,6.9456 h,11.9621 h,2.4483 h,15.0934 h
+DST-176-2,2024-06-24,transit, shortage ,prebooked,34,2.7376 h,5.5166 h,3.7095 h,2.5229 h,6.7093 h
+DST-176-3,24.06.2024,TRANSIT,normal,prebooked,32,0.7935 h,1.1905 h,3.6449 h,4.1206 h,530.52 min
+DST-176-4,2024-06-24,import, normal ,standard,20,3.7062 h,1.6602 h,3.7064 h,415.46 min,6.4476 h
+DST-177-1,2024-06-25,import,shortage,prebooked,38,16.2967 h,8.8885 h,21.2178 h,2.5148 h,20.9817 h
+DST-177-2,2024-06-25,transit, normal ,standard,24,20.6193 h,2.6864 h,14.2198 h,4.9358 h,939.93 min
+DST-177-3,25.06.2024,IMPORT,shortage,standard,39,10.1597 h,12.7402 h,37.5898 h,348.32 min,77.7410 h
+DST-177-4,2024-06-25,import, normal ,prebooked,13,23.7091 h,2.3020 h,305.96 min,2.6605 h,25.1008 h
+DST-178-1,2024-06-26,transit,normal,standard,26,2.1436 h,0.8496 h,8.5064 h,2.1581 h,701.7 min
+DST-178-2,2024-06-26,transit, normal ,prebooked,23,4.0517 h,4.0499 h,9.3385 h,229.68 min,10.5591 h
+DST-178-3,26.06.2024,TRANSIT,shortage,prebooked,31,10.7007 h,10.4511 h,279.77 min,3.8205 h,32.2985 h
+DST-178-4,2024-06-26,import, shortage ,standard,22,5.9872 h,994.98 min,2.3079 h,3.5916 h,10.2508 h
+DST-179-1,2024-06-27,transit,normal,prebooked,30,12.7082 h,6.4627 h,11.6098 h,242.08 min,43.3901 h
+DST-179-2,2024-06-27,import, shortage ,standard,33,7.1822 h,196.9858 h,1456.91 min,5.1204 h,28.1046 h
+DST-179-3,27.06.2024,IMPORT,normal,standard,15,12.1459 h,242.46 min,5.4361 h,5.3162 h,47.0172 h
+DST-179-4,2024-06-27,import, shortage ,prebooked,21,848.74 min,13.3781 h,13.0625 h,5.7635 h,13.3301 h
+DST-180-1,2024-06-28,import,shortage,standard,38,3.1106 h,16.9582 h,912.36 min,5.1164 h,5.6447 h
+DST-180-2,2024-06-28,transit, normal ,standard,19,3.0825 h,230.66 min,18.2657 h,4.6476 h,15.7489 h
+DST-180-3,28.06.2024,TRANSIT,normal,prebooked,42,152.45 min,6.3413 h,10.6653 h,5.3886 h,19.0349 h
+DST-180-4,2024-06-28,transit, shortage ,prebooked,51,4.5313 h,16.4985 h,7.6575 h,5.0533 h,24.2993 h
+DST-181-1,2024-06-29,transit,shortage,prebooked,47,10.9202 h,2005.55 min,32.4484 h,6.9897 h,27.6531 h
+DST-181-2,2024-06-29,transit, normal ,prebooked,12,1376.01 min,2.0130 h,3.8982 h,3.5505 h,50.1848 h
+DST-181-3,29.06.2024,TRANSIT,shortage,standard,32,13.8731 h,62.9584 h,18.0578 h,2.5927 h,47.7163 h
+DST-181-4,2024-06-29,transit, normal ,standard,43,16.4944 h,15.3289 h,20.5042 h,4.0968 h,46.9622 h
+DST-182-1,2024-06-30,transit,shortage,prebooked,38,249.35 min,28.1473 h,10.0233 h,2.2278 h,21.0913 h
+DST-182-2,2024-06-30,import, shortage ,standard,26,8.8736 h,1.9510 h,8.2190 h,4.9413 h,18.9269 h
+DST-182-3,30.06.2024,IMPORT,normal,prebooked,54,6.0679 h,1.3961 h,2.6587 h,5.6502 h,8.4764 h
+DST-182-4,2024-06-30,import, normal ,standard,42,0.7869 h,3.2166 h,1.0542 h,5.1498 h,413.23 min
+DST-183-1,2024-07-01,import,shortage,prebooked,54,3.9858 h,5.2720 h,5.3209 h,4.8245 h,15.5623 h
+DST-183-2,2024-07-01,import, normal ,standard,52,8.9177 h,4.7772 h,11.3080 h,4.7453 h,15.9488 h
+DST-183-3,01.07.2024,IMPORT,shortage,standard,53,8.2794 h,6.0989 h,12.2154 h,4.2305 h,794.57 min
+DST-183-4,2024-07-01,import, normal ,prebooked,37,8.9284 h,5.5087 h,4.9787 h,211.02 min,9.1873 h
+DST-184-1,2024-07-02,transit,normal,prebooked,47,7.9327 h,7.7632 h,3.8308 h,5.9805 h,20.2242 h
+DST-184-2,2024-07-02,import, normal ,standard,47,8.8835 h,2.5472 h,15.1195 h,3.2329 h,1567.77 min
+DST-184-3,02.07.2024,IMPORT,shortage,standard,45,5.5417 h,40.7771 h,17.1016 h,254.93 min,19.3407 h
+DST-184-4,2024-07-02,import, shortage ,prebooked,54,12.0202 h,26.6318 h,820.68 min,4.5483 h,18.6350 h
+DST-185-1,2024-07-03,import,shortage,standard,12,14.5445 h,98.6851 h,13.5237 h,3.8072 h,264.86 min
+DST-185-2,2024-07-03,import, normal ,standard,54,15.8486 h,17.5566 h,2.5039 h,315.63 min,19.2897 h
+DST-185-3,03.07.2024,IMPORT,normal,prebooked,39,10.0281 h,3.5025 h,207.04 min,5.6005 h,35.0119 h
+DST-185-4,2024-07-03,import, shortage ,prebooked,17,4.2490 h,342.54 min,2.5227 h,3.6157 h,26.2432 h
+DST-186-1,2024-07-04,import,shortage,prebooked,36,26.7368 h,5.2834 h,13.2593 h,152.83 min,30.0903 h
+DST-186-2,2024-07-04,import, normal ,standard,25,11.3089 h,0.4366 h,845.88 min,6.6729 h,39.0369 h
+DST-186-3,04.07.2024,TRANSIT,shortage,standard,35,16.4718 h,1856.42 min,10.0024 h,5.4593 h,28.2006 h
+DST-186-4,2024-07-04,transit, normal ,prebooked,19,179.96 min,5.0712 h,9.8327 h,4.2280 h,10.0870 h
+DST-187-1,2024-07-05,transit,shortage,standard,54,8.9334 h,31.0022 h,436.68 min,4.4624 h,15.6684 h
+DST-187-2,2024-07-05,transit, normal ,standard,50,4.6010 h,274.01 min,8.9187 h,4.5838 h,27.7472 h
+DST-187-3,05.07.2024,IMPORT,normal,prebooked,48,455.36 min,3.9794 h,6.3292 h,4.9163 h,35.4619 h
+DST-187-4,2024-07-05,import, shortage ,prebooked,18,5.9025 h,24.0484 h,1.1631 h,6.3240 h,9.3016 h
+DST-188-1,2024-07-06,import,shortage,standard,48,12.3111 h,3371.22 min,7.9124 h,5.1759 h,15.3943 h
+DST-188-2,2024-07-06,transit, shortage ,prebooked,34,194.88 min,22.4038 h,17.6661 h,2.0444 h,4.7004 h
+DST-188-3,06.07.2024,IMPORT,normal,prebooked,29,10.6106 h,3.4630 h,4.6168 h,4.2556 h,12.6894 h
+DST-188-4,2024-07-06,import, normal ,standard,52,4.4097 h,4.7153 h,7.8551 h,2.7575 h,25.9537 h
+DST-189-1,2024-07-07,import,shortage,standard,54,660.31 min,20.0287 h,6.3960 h,3.4942 h,29.0424 h
+DST-189-2,2024-07-07,import, shortage ,prebooked,25,5.2831 h,58.5974 h,5.6385 h,3.9014 h,30.5734 h
+DST-189-3,07.07.2024,TRANSIT,normal,prebooked,37,11.8579 h,5.5408 h,9.3799 h,6.0039 h,23.0070 h
+DST-189-4,2024-07-07,import, normal ,standard,17,51.5190 h,1.5130 h,8.4800 h,5.8348 h,2292.73 min
+DST-190-1,2024-07-08,import,normal,prebooked,54,6.0913 h,9.0623 h,9.1481 h,4.1611 h,11.8026 h
+DST-190-2,2024-07-08,transit, shortage ,standard,46,6.4966 h,78.5625 h,15.9400 h,6.2052 h,66.8664 h
+DST-190-3,08.07.2024,TRANSIT,normal,standard,40,4.7220 h,22.8464 h,10.4281 h,4.0038 h,1579.31 min
+DST-190-4,2024-07-08,transit, shortage ,prebooked,52,21.7525 h,23.8664 h,19.0569 h,343.02 min,12.5017 h
+DST-191-1,2024-07-09,import,normal,prebooked,30,13.0088 h,5.1116 h,11.5627 h,5.7062 h,56.0612 h
+DST-191-2,2024-07-09,transit, shortage ,standard,52,2.8834 h,70.9963 h,16.6701 h,5.8135 h,1724.18 min
+DST-191-3,09.07.2024,TRANSIT,normal,standard,23,2.3438 h,2.8356 h,11.1668 h,381.59 min,2.7511 h
+DST-191-4,2024-07-09,transit, shortage ,prebooked,23,19.0214 h,9.2162 h,1318.66 min,9.3330 h,53.3623 h
+DST-192-1,2024-07-10,transit,shortage,standard,25,10.7500 h,6.6126 h,20.8403 h,5.2275 h,1688.4 min
+DST-192-2,2024-07-10,import, normal ,standard,13,1.4298 h,2.1608 h,14.4712 h,328.0 min,22.1610 h
+DST-192-3,10.07.2024,TRANSIT,normal,prebooked,31,6.4564 h,12.5130 h,403.56 min,7.2058 h,23.6560 h
+DST-192-4,2024-07-10,import, shortage ,prebooked,42,11.4338 h,864.11 min,16.4832 h,6.1872 h,40.9470 h
+DST-193-1,2024-07-11,transit,shortage,prebooked,39,6.8232 h,13.5522 h,12.1008 h,262.9 min,26.2694 h
+DST-193-2,2024-07-11,import, normal ,standard,40,6.8088 h,3.5983 h,378.6 min,4.5432 h,60.0204 h
+DST-193-3,11.07.2024,IMPORT,normal,prebooked,44,14.0800 h,267.48 min,17.5967 h,2.7105 h,23.1775 h
+DST-193-4,2024-07-11,import, shortage ,standard,25,665.49 min,38.1424 h,7.8226 h,5.2239 h,23.3581 h
+DST-194-1,2024-07-12,import,normal,prebooked,16,13.4553 h,1.0663 h,394.95 min,1.8540 h,44.5754 h
+DST-194-2,2024-07-12,transit, shortage ,standard,54,2.2087 h,726.93 min,5.1920 h,3.8511 h,15.4629 h
+DST-194-3,12.07.2024,TRANSIT,shortage,prebooked,47,348.23 min,3.4227 h,10.4751 h,5.8995 h,11.2698 h
+DST-194-4,2024-07-12,transit, normal ,standard,13,7.4208 h,0.8153 h,8.9456 h,3.6989 h,9.8030 h
+DST-195-1,2024-07-13,import,shortage,prebooked,43,6.1985 h,1372.37 min,4.9782 h,3.1748 h,14.0026 h
+DST-195-2,2024-07-13,transit, normal ,prebooked,33,226.04 min,3.8973 h,2.2770 h,2.8625 h,32.9628 h
+DST-195-3,13.07.2024,TRANSIT,shortage,standard,38,2.1536 h,6.3516 h,0.8698 h,5.6482 h,14.2771 h
+DST-195-4,2024-07-13,import, normal ,standard,33,9.7308 h,7.9753 h,16.5558 h,4.8201 h,21.3328 h
+DST-196-1,2024-07-14,transit,shortage,standard,21,295.06 min,19.5375 h,2.3302 h,3.3132 h,20.1862 h
+DST-196-2,2024-07-14,import, shortage ,prebooked,21,7.7391 h,15.1280 h,5.8656 h,3.7197 h,32.7106 h
+DST-196-3,14.07.2024,TRANSIT,normal,standard,53,27.1667 h,2.0267 h,20.8830 h,5.1001 h,15.4696 h
+DST-196-4,2024-07-14,import, normal ,prebooked,20,3.6289 h,7.1231 h,12.0321 h,5.2629 h,612.4 min
+DST-197-1,2024-07-15,import,normal,prebooked,46,6.3314 h,2.3281 h,11.4398 h,5.1618 h,10.6825 h
+DST-197-2,2024-07-15,import, normal ,standard,42,5.9587 h,3.6936 h,14.7107 h,2.6380 h,24.6055 h
+DST-197-3,15.07.2024,IMPORT,shortage,prebooked,51,5.8811 h,27.2395 h,4.3751 h,5.9401 h,405.47 min
+DST-197-4,2024-07-15,import, shortage ,standard,31,5.8843 h,39.1839 h,5.0777 h,260.66 min,12.6293 h
+DST-198-1,2024-07-16,import,shortage,standard,24,2.9969 h,14.4137 h,9.2909 h,4.8551 h,32.4263 h
+DST-198-2,2024-07-16,transit, normal ,prebooked,34,15.6251 h,12.8283 h,9.4518 h,2.0460 h,741.96 min
+DST-198-3,16.07.2024,TRANSIT,shortage,prebooked,n/a,10.2615 h,7.2450 h,11.1177 h,287.78 min,30.5547 h
+DST-198-4,2024-07-16,transit, normal ,standard,27,4.0664 h,6.6695 h,807.58 min,3.8360 h,43.5175 h
+DST-199-1,2024-07-17,import,normal,prebooked,48,3.4696 h,6.0881 h,5.4360 h,4.6017 h,1154.2 min
+DST-199-2,2024-07-17,transit, normal ,standard,29,15.3483 h,2.1938 h,0.7814 h,247.5 min,13.7073 h
+DST-199-3,17.07.2024,IMPORT,shortage,prebooked,33,5.3512 h,35.9020 h,314.57 min,4.7605 h,7.6127 h
+DST-199-4,2024-07-17,transit, shortage ,standard,22,3.4622 h,1360.33 min,22.7558 h,3.0634 h,31.2435 h
+DST-200-1,2024-07-18,import,normal,prebooked,17,7.6536 h,15.3342 h,19.3698 h,284.81 min,22.0719 h
+DST-200-2,2024-07-18,import, shortage ,prebooked,14,7.0561 h,49.8293 h,253.19 min,3.6440 h,37.0546 h
+DST-200-3,18.07.2024,IMPORT,shortage,standard,48,3.6735 h,1630.98 min,29.5982 h,3.1131 h,74.8223 h
+DST-200-4,2024-07-18,import, normal ,standard,53,174.05 min,6.3023 h,19.4176 h,4.6858 h,32.0514 h
+DST-201-1,2024-07-19,transit,normal,prebooked,23,6.4133 h,6.7980 h,1638.8 min,6.6475 h,18.5064 h
+DST-201-2,2024-07-19,transit, shortage ,prebooked,14,12.2902 h,2275.73 min,3.2359 h,7.2785 h,28.1467 h
+DST-201-3,19.07.2024,IMPORT,normal,standard,20,576.14 min,3.0675 h,37.0851 h,4.6376 h,29.8677 h
+DST-201-4,2024-07-19,transit, shortage ,standard,35,5.9921 h,26.2406 h,11.3046 h,4.3336 h,41.4612 h
+DST-202-1,2024-07-20,transit,shortage,prebooked,39,24.5233 h,5933.69 min,19.7154 h,4.4576 h,21.0223 h
+DST-202-2,2024-07-20,import, shortage ,standard,18,510.27 min,8.0338 h,6.8403 h,3.9079 h,31.6230 h
+DST-202-3,20.07.2024,TRANSIT,normal,prebooked,50,12.6954 h,0.3109 h,3.9744 h,3.3320 h,30.9686 h
+DST-202-4,2024-07-20,transit, normal ,standard,31,4.1566 h,4.9090 h,15.6353 h,3.9822 h,11.0553 h
+DST-203-1,2024-07-21,transit,normal,standard,40,336.23 min,2.2565 h,20.5801 h,3.4140 h,27.6973 h
+DST-203-2,2024-07-21,import, shortage ,prebooked,45,2.7418 h,7.9888 h,4.2510 h,5.3266 h,8.8210 h
+DST-203-3,21.07.2024,IMPORT,shortage,standard,31,14.6460 h,57.1928 h,12.0202 h,5.1901 h,
+DST-203-4,2024-07-21,transit, normal ,prebooked,12,15.7632 h,3.7476 h,10.7137 h,2.5471 h,1927.69 min
+DST-204-1,2024-07-22,transit,normal,prebooked,17,23.4926 h,3.2948 h,2.3894 h,6.7466 h,17.3556 h
+DST-204-2,2024-07-22,import, shortage ,prebooked,16,30.4734 h,15.7901 h,2.4258 h,3.5001 h,60.5839 h
+DST-204-3,22.07.2024,IMPORT,normal,standard,40,11.4380 h,3.0985 h,4.0134 h,4.4001 h,2006.26 min
+DST-204-4,2024-07-22,import, shortage ,standard,44,7.6564 h,39.8644 h,2.6981 h,226.19 min,25.0229 h
+DST-205-1,2024-07-23,transit,shortage,prebooked,13,3.9821 h,12.4151 h,7.4592 h,1.3762 h,34.8327 h
+DST-205-2,2024-07-23,import, normal ,standard,39,13.4039 h,5.0162 h,31.8297 h,6.0825 h,926.04 min
+DST-205-3,23.07.2024,IMPORT,shortage,standard,23,10.7987 h,38.8528 h,23.5067 h,293.64 min,68.5558 h
+DST-205-4,2024-07-23,import, normal ,prebooked,33,33.1993 h,6.0645 h,570.77 min,5.1749 h,38.9293 h
+DST-206-1,2024-07-24,transit,normal,prebooked,27,3.9011 h,6.0871 h,2.8070 h,7.5920 h,1005.12 min
+DST-206-2,2024-07-24,import, shortage ,standard,20,8.8136 h,45.0894 h,2.2029 h,245.57 min,9.0697 h
+DST-206-3,24.07.2024,IMPORT,normal,standard,22,7.4374 h,2.6974 h,568.47 min,6.1422 h,9.4223 h
+DST-206-4,2024-07-24,transit, shortage ,prebooked,29,1.7912 h,573.47 min,1.2025 h,3.5570 h,21.4835 h
+DST-207-1,2024-07-25,import,shortage,standard,12,6.1114 h,35.3972 h,4.4062 h,314.7 min,29.0508 h
+DST-207-2,2024-07-25,transit, normal ,prebooked,45,13.0456 h,1.6808 h,408.22 min,9.1604 h,31.4088 h
+DST-207-3,25.07.2024,IMPORT,shortage,prebooked,55,8.0735 h,1568.98 min,0.6881 h,4.0566 h,27.9461 h
+DST-207-4,2024-07-25,import, normal ,standard,15,227.94 min,1.5285 h,17.2277 h,2.5611 h,25.6887 h
+DST-208-1,2024-07-26,import,normal,prebooked,14,7.7628 h,5.5983 h,400.79 min,4.1693 h,17.3065 h
+DST-208-2,2024-07-26,transit, normal ,standard,22,12.6659 h,374.2 min,3.2561 h,2.7824 h,44.7332 h
+DST-208-3,26.07.2024,IMPORT,shortage,prebooked,16,1330.65 min,28.1969 h,13.1382 h,5.8021 h,36.7514 h
+DST-208-4,2024-07-26,transit, shortage ,standard,36,8.3854 h,12.4729 h,11.1524 h,5.7736 h,7.3449 h
+DST-209-1,2024-07-27,import,normal,prebooked,15,1.7568 h,97.88 min,5.5037 h,3.7851 h,20.0345 h
+DST-209-2,2024-07-27,transit, shortage ,standard,36,213.7 min,10.4697 h,3.5796 h,3.9500 h,10.7364 h
+DST-209-3,27.07.2024,IMPORT,normal,standard,44,3.6895 h,0.8670 h,4.6414 h,2.8767 h,11.4018 h
+DST-209-4,2024-07-27,import, shortage ,prebooked,13,2.4629 h,3.6532 h,5.8298 h,3.5533 h,4.7755 h
+DST-210-1,2024-07-28,transit,shortage,standard,30,2667.24 min,70.5584 h,41.1537 h,5.2069 h,37.7702 h
+DST-210-2,2024-07-28,transit, normal ,standard,43,28.1919 h,14.0206 h,16.7238 h,2.6007 h,20.8768 h
+DST-210-3,28.07.2024,TRANSIT,normal,prebooked,55,22.5519 h,2.2196 h,6.4750 h,3.5824 h,26.7107 h
+DST-210-4,2024-07-28,import, shortage ,prebooked,52,5.6919 h,29.3732 h,25.7006 h,3.8812 h,1974.14 min
+DST-211-1,2024-07-29,import,normal,standard,37,7.3809 h,4.3159 h,12.7766 h,5.8857 h,17.5004 h
+DST-211-2,2024-07-29,import, shortage ,prebooked,24,20.2762 h,35.1220 h,8.9713 h,5.0216 h,37.1829 h
+DST-211-3,29.07.2024,IMPORT,normal,prebooked,39,6.8844 h,3.8756 h,0.7550 h,4.3321 h,695.48 min
+DST-211-4,2024-07-29,import, shortage ,standard,41,3.6133 h,7.7928 h,5.4225 h,213.8 min,28.6957 h
+DST-212-1,2024-07-30,import,normal,prebooked,28,19.0877 h,19.6031 h,7.9681 h,5.4784 h,9.7825 h
+DST-212-2,2024-07-30,transit, shortage ,prebooked,34,7.5936 h,3.7873 h,6.1933 h,4.6102 h,1049.33 min
+DST-212-3,30.07.2024,TRANSIT,shortage,standard,49,8.5298 h,44.7687 h,15.0387 h,308.05 min,35.7668 h
+DST-212-4,2024-07-30,transit, normal ,standard,24,15.4406 h,13.4936 h,294.76 min,6.7009 h,69.5521 h
+DST-213-1,2024-07-31,transit,normal,standard,52,5.6093 h,0.8770 h,4.0729 h,6.9369 h,656.66 min
+DST-213-2,2024-07-31,import, normal ,prebooked,28,5.3695 h,1.6992 h,1.8570 h,302.68 min,12.2057 h
+DST-213-3,31.07.2024,IMPORT,shortage,standard,22,6.9203 h,6.6842 h,117.77 min,6.8121 h,7.5052 h
+DST-213-4,2024-07-31,transit, shortage ,prebooked,49,3.6384 h,432.62 min,7.5546 h,3.1323 h,15.5382 h
+DST-214-1,2024-08-01,transit,normal,standard,31,2.9624 h,8.0161 h,6.5706 h,244.16 min,21.0455 h
+DST-214-2,2024-08-01,transit, shortage ,prebooked,14,12.3771 h,9.7339 h,1183.64 min,6.6540 h,37.7416 h
+DST-214-3,01.08.2024,TRANSIT,shortage,standard,17,9.5987 h,482.1 min,14.0883 h,5.6363 h,13.5778 h
+DST-214-4,2024-08-01,transit, normal ,prebooked,45,667.98 min,7.4915 h,9.6746 h,3.0204 h,38.8404 h
+DST-215-1,2024-08-02,transit,shortage,standard,52,10.9865 h,18.4310 h,569.33 min,5.6704 h,20.9047 h
+DST-215-2,2024-08-02,import, shortage ,prebooked,26,6.3513 h,2537.11 min,8.7133 h,5.6643 h,25.6033 h
+DST-215-3,02.08.2024,IMPORT,normal,standard,53,336.33 min,9.9289 h,8.3163 h,4.7224 h,22.2320 h
+DST-215-4,2024-08-02,import, normal ,prebooked,45,10.5312 h,2.0649 h,5.5283 h,4.8281 h,12.9020 h
+DST-216-1,2024-08-03,import,normal,standard,19,8.8819 h,39.62 min,11.9766 h,4.8102 h,17.0904 h
+DST-216-2,2024-08-03,import, normal ,prebooked,52,104.25 min,0.3609 h,4.7859 h,3.8335 h,30.7973 h
+DST-216-3,03.08.2024,IMPORT,shortage,standard,50,9.5451 h,7.5499 h,10.7618 h,6.6616 h,10.6524 h
+DST-216-4,2024-08-03,transit, shortage ,prebooked,12,6.8296 h,19.3993 h,3.5796 h,3.5359 h,20.5390 h
+DST-217-1,2024-08-04,import,normal,standard,37,429.44 min,5.2854 h,13.3269 h,3.5194 h,11.8306 h
+DST-217-2,2024-08-04,transit, shortage ,standard,45,17.3532 h,18.3621 h,7.8800 h,6.0590 h,20.9372 h
+DST-217-3,04.08.2024,TRANSIT,shortage,prebooked,43,1.5249 h,14.2850 h,12.6268 h,3.5577 h,17.0716 h
+DST-217-4,2024-08-04,import, normal ,prebooked,14,7.8294 h,1.8670 h,8.5675 h,3.8653 h,433.27 min
+DST-218-1,2024-08-05,transit,shortage,prebooked,36,4.9209 h,9.8854 h,13.7260 h,4.6213 h,26.0852 h
+DST-218-2,2024-08-05,import, normal ,standard,24,19.3416 h,1.7466 h,12.8920 h,4.5001 h,30.6957 h
+DST-218-3,05.08.2024,IMPORT,normal,prebooked,15,20.8653 h,9.6973 h,1.7064 h,4.1351 h,1634.69 min
+DST-218-4,2024-08-05,transit, shortage ,standard,43,21.9893 h,19.0246 h,11.8630 h,339.29 min,20.8239 h
+DST-219-1,2024-08-06,import,normal,prebooked,19,6.3525 h,0.7518 h,6.4891 h,6.2756 h,9.4949 h
+DST-219-2,2024-08-06,import, normal ,standard,30,4.8402 h,2.8640 h,20.8788 h,7.5220 h,563.78 min
+DST-219-3,06.08.2024,TRANSIT,shortage,prebooked,46,5.5261 h,1.9428 h,7.3487 h,155.21 min,10.9106 h
+DST-219-4,2024-08-06,transit, shortage ,standard,23,8.1038 h,13.3228 h,387.53 min,5.5763 h,17.8507 h
+DST-220-1,2024-08-07,import,normal,prebooked,15,2.3990 h,3.5000 h,3.4176 h,3.3316 h,489.63 min
+DST-220-2,2024-08-07,transit, normal ,standard,38,1.2752 h,0.8659 h,11.7232 h,136.58 min,4.7660 h
+DST-220-3,07.08.2024,IMPORT,shortage,prebooked,45,5.0465 h,6.8479 h,266.94 min,2.1636 h,13.0711 h
+DST-220-4,2024-08-07,import, shortage ,standard,30,1.0835 h,290.71 min,2.3024 h,6.4502 h,14.2752 h
+DST-221-1,2024-08-08,import,shortage,standard,25,14.7956 h,25.7058 h,15.6055 h,183.34 min,33.2733 h
+DST-221-2,2024-08-08,transit, normal ,standard,12,9.3270 h,7.2580 h,559.06 min,3.2399 h,24.4590 h
+DST-221-3,08.08.2024,IMPORT,shortage,prebooked,22,20.9187 h,2138.77 min,14.8230 h,3.9568 h,34.3783 h
+DST-221-4,2024-08-08,transit, normal ,prebooked,47,2074.66 min,14.5054 h,22.0261 h,7.0577 h,65.2527 h
+DST-222-1,2024-08-09,import,normal,prebooked,26,21.2962 h,12.1676 h,591.89 min,4.2145 h,44.3369 h
+DST-222-2,2024-08-09,transit, shortage ,standard,25,17.0783 h,4185.23 min,9.0684 h,6.6718 h,28.2751 h
+DST-222-3,09.08.2024,IMPORT,shortage,prebooked,39,367.72 min,23.9385 h,13.8121 h,4.4683 h,41.0032 h
+DST-222-4,2024-08-09,import, normal ,standard,43,19.2315 h,1.4405 h,10.4695 h,2.7482 h,34.3080 h
+DST-223-1,2024-08-10,transit,shortage,standard,12,21.2513 h,2822.53 min,25.1092 h,5.1554 h,18.0573 h
+DST-223-2,2024-08-10,import, normal ,prebooked,38,672.46 min,13.4631 h,16.7713 h,3.7033 h,16.0175 h
+DST-223-3,10.08.2024,TRANSIT,normal,standard,15,35.4010 h,2.7550 h,12.7535 h,9.4377 h,21.8135 h
+DST-223-4,2024-08-10,transit, shortage ,prebooked,32,12.1259 h,9.9522 h,4.3367 h,3.3835 h,70.5018 h
+DST-224-1,2024-08-11,import,shortage,standard,44,517.32 min,23.7817 h,6.4339 h,5.9047 h,15.9835 h
+DST-224-2,2024-08-11,import, shortage ,prebooked,42,9.7258 h,13.7619 h,4.6167 h,4.2166 h,22.7502 h
+DST-224-3,11.08.2024,TRANSIT,normal,prebooked,42,14.2120 h,4.1158 h,22.3387 h,4.8299 h,25.8905 h
+DST-224-4,2024-08-11,import, normal ,standard,49,2.2093 h,1.6618 h,3.6497 h,3.7951 h,1534.49 min
+DST-225-1,2024-08-12,transit,normal,prebooked,28,5.7060 h,3.7132 h,11.2319 h,2.9368 h,22.1117 h
+DST-225-2,2024-08-12,import, normal ,standard,12,4.1382 h,3.7532 h,12.4916 h,3.8603 h,15.1524 h
+DST-225-3,12.08.2024,IMPORT,shortage,standard,15,6.6912 h,22.7999 h,9.3353 h,4.6310 h,877.99 min
+DST-225-4,2024-08-12,import, shortage ,prebooked,18,11.0887 h,8.7110 h,4.6470 h,250.77 min,18.6341 h
+DST-226-1,2024-08-13,import,normal,prebooked,45,7.5476 h,4.7449 h,3.2521 h,4.6158 h,24.2299 h
+DST-226-2,2024-08-13,import, shortage ,prebooked,36,15.0824 h,17.6194 h,8.1929 h,5.4030 h,612.38 min
+DST-226-3,13.08.2024,TRANSIT,shortage,standard,18,15.9486 h,48.0281 h,9.4147 h,395.99 min,12.6626 h
+DST-226-4,2024-08-13,import, normal ,standard,n/a,8.3124 h,4.4600 h,411.03 min,3.7799 h,17.9648 h
+DST-227-1,2024-08-14,import,normal,standard,24,21.3322 h,0.6162 h,17.5362 h,4.1235 h,1305.15 min
+DST-227-2,2024-08-14,import, shortage ,standard,47,11.1890 h,22.3931 h,1.6244 h,158.9 min,37.2901 h
+DST-227-3,14.08.2024,TRANSIT,shortage,prebooked,13,16.8261 h,50.8619 h,658.26 min,3.2681 h,70.8465 h
+DST-227-4,2024-08-14,transit, normal ,prebooked,43,7.7134 h,392.34 min,6.6350 h,1.7104 h,10.2719 h
+DST-228-1,2024-08-15,import,normal,standard,36,20.7090 h,6.0400 h,3.5536 h,178.77 min,26.5591 h
+DST-228-2,2024-08-15,import, shortage ,prebooked,36,10.0726 h,50.1646 h,1672.73 min,2.0664 h,26.6876 h
+DST-228-3,15.08.2024,TRANSIT,shortage,standard,17,12.9149 h,1378.11 min,13.7107 h,3.8334 h,37.3513 h
+DST-228-4,2024-08-15,import, normal ,prebooked,38,377.7 min,5.8763 h,25.1456 h,5.6808 h,33.3602 h
+DST-229-1,2024-08-16,import,shortage,standard,27,12.3573 h,41.1665 h,748.12 min,7.2094 h,5.2718 h
+DST-229-2,2024-08-16,transit, normal ,standard,44,3.6116 h,254.07 min,1.4322 h,2.0798 h,9.2723 h
+DST-229-3,16.08.2024,IMPORT,normal,prebooked,12,429.27 min,8.1966 h,4.5594 h,2.4208 h,5.7069 h
+DST-229-4,2024-08-16,import, shortage ,prebooked,20,3.9337 h,9.0602 h,4.1911 h,7.4412 h,32.1681 h
+DST-230-1,2024-08-17,import,shortage,prebooked,16,6.4669 h,1435.18 min,21.5556 h,6.3663 h,14.4744 h
+DST-230-2,2024-08-17,import, normal ,prebooked,20,451.46 min,4.3277 h,18.7757 h,3.8230 h,15.1789 h
+DST-230-3,17.08.2024,TRANSIT,shortage,standard,46,2.4679 h,51.9821 h,6.6935 h,4.6761 h,10.8697 h
+DST-230-4,2024-08-17,transit, normal ,standard,38,8.6646 h,4.5230 h,12.5965 h,6.1171 h,13.5093 h
+DST-231-1,2024-08-18,transit,shortage,standard,51,602.96 min,29.2333 h,4.3556 h,3.5804 h,49.3595 h
+DST-231-2,2024-08-18,import, normal ,standard,40,5.7757 h,7.3223 h,9.3972 h,2.5535 h,22.0226 h
+DST-231-3,18.08.2024,IMPORT,normal,prebooked,17,8.6044 h,6.3838 h,12.8606 h,3.5347 h,8.3849 h
+DST-231-4,2024-08-18,import, shortage ,prebooked,30,8.2361 h,11.2947 h,10.1343 h,4.6993 h,490.24 min
+DST-232-1,2024-08-19,import,shortage,prebooked,19,5.3892 h,8.2520 h,4.5288 h,2.2884 h,16.5304 h
+DST-232-2,2024-08-19,transit, shortage ,standard,47,7.2491 h,42.8832 h,5.0477 h,5.0068 h,15.6020 h
+DST-232-3,19.08.2024,IMPORT,normal,prebooked,39,5.5411 h,2.3308 h,10.4184 h,3.3198 h,183.24 min
+DST-232-4,2024-08-19,import, normal ,standard,20,6.7519 h,5.0825 h,8.2108 h,229.76 min,13.0837 h
+DST-233-1,2024-08-20,import,normal,prebooked,38,6.8068 h,6.9669 h,19.7229 h,4.3426 h,10.4874 h
+DST-233-2,2024-08-20,transit, shortage ,standard,47,10.0191 h,9.5534 h,9.8571 h,6.6637 h,842.53 min
+DST-233-3,20.08.2024,IMPORT,shortage,prebooked,20,0.0713 h,9.5319 h,6.5962 h,317.29 min,19.7965 h
+DST-233-4,2024-08-20,import, normal ,standard,15,7.3664 h,2.4733 h,223.13 min,5.1927 h,8.5587 h
+DST-234-1,2024-08-21,import,normal,standard,42,11.4540 h,5.7399 h,8.5137 h,4.8023 h,1371.97 min
+DST-234-2,2024-08-21,transit, shortage ,standard,37,16.0631 h,9.7748 h,8.4276 h,360.39 min,15.4696 h
+DST-234-3,21.08.2024,IMPORT,shortage,prebooked,17,18.8040 h,17.2980 h,1158.3 min,4.4978 h,33.4164 h
+DST-234-4,2024-08-21,transit, normal ,prebooked,25,11.8563 h,556.7 min,17.5816 h,4.7656 h,11.3669 h
+DST-235-1,2024-08-22,transit,shortage,standard,26,39.9227 h,25.0826 h,7.0966 h,262.5 min,53.5143 h
+DST-235-2,2024-08-22,transit, normal ,prebooked,51,29.9956 h,2.4351 h,1582.63 min,3.0362 h,33.5866 h
+DST-235-3,22.08.2024,TRANSIT,normal,standard,31,9.1457 h,564.9 min,15.5312 h,3.8431 h,38.3062 h
+DST-235-4,2024-08-22,transit, shortage ,prebooked,51,1078.82 min,31.9405 h,11.0519 h,5.8481 h,11.0581 h
+DST-236-1,2024-08-23,import,shortage,prebooked,35,4.2941 h,8.5545 h,256.48 min,6.2090 h,30.7289 h
+DST-236-2,2024-08-23,transit, normal ,standard,38,10.3903 h,95.47 min,11.2965 h,6.1817 h,35.0306 h
+DST-236-3,23.08.2024,TRANSIT,normal,prebooked,21,458.53 min,3.2212 h,7.2344 h,5.2983 h,11.7058 h
+DST-236-4,2024-08-23,transit, shortage ,standard,14,8.0695 h,18.7561 h,3.8224 h,3.4970 h,32.1214 h
+DST-237-1,2024-08-24,import,normal,standard,55,9.0716 h,123.24 min,7.3522 h,4.6217 h,14.3478 h
+DST-237-2,2024-08-24,import, shortage ,standard,30,474.92 min,12.6568 h,13.3189 h,5.6214 h,11.3930 h
+DST-237-3,24.08.2024,TRANSIT,shortage,prebooked,12,5.3745 h,18.5799 h,3.1746 h,2.9357 h,7.9584 h
+DST-237-4,2024-08-24,transit, normal ,prebooked,42,2.8710 h,2.6835 h,1.9131 h,2.9858 h,8.7158 h
+DST-238-1,2024-08-25,import,normal,standard,50,460.48 min,1.5069 h,7.7282 h,2.5871 h,2.4841 h
+DST-238-2,2024-08-25,transit, shortage ,standard,14,7.4013 h,9.6628 h,5.6626 h,3.1312 h,11.3214 h
+DST-238-3,25.08.2024,IMPORT,shortage,prebooked,49,2.2643 h,13.4958 h,0.8552 h,4.0342 h,26.3349 h
+DST-238-4,2024-08-25,transit, normal ,prebooked,53,5.7798 h,2.9788 h,4.4122 h,4.3891 h,530.11 min
+DST-239-1,2024-08-26,import,shortage,standard,38,20.8463 h,29.8003 h,10.3739 h,3.3227 h,29.9621 h
+DST-239-2,2024-08-26,transit, normal ,prebooked,13,1.2611 h,6.1943 h,9.8163 h,7.2779 h,7.7352 h
+DST-239-3,26.08.2024,IMPORT,shortage,prebooked,45,5.5035 h,8.0006 h,2.3033 h,4.8835 h,2243.77 min
+DST-239-4,2024-08-26,import, normal ,standard,17,22.6658 h,4.3813 h,3.5726 h,171.41 min,24.0421 h
+DST-240-1,2024-08-27,transit,normal,prebooked,42,9.0326 h,3.5862 h,14.0356 h,2.2127 h,15.5544 h
+DST-240-2,2024-08-27,import, shortage ,standard,28,7.7531 h,15.7905 h,4.2391 h,3.7848 h,449.19 min
+DST-240-3,27.08.2024,IMPORT,normal,standard,31,8.3225 h,1.0878 h,4.0746 h,162.57 min,14.2733 h
+DST-240-4,2024-08-27,import, shortage ,prebooked,30,5.4189 h,18.2709 h,516.19 min,4.6060 h,25.2680 h
+DST-241-1,2024-08-28,import,shortage,standard,37,2.8480 h,4.0282 h,7.5743 h,4.7514 h,321.48 min
+DST-241-2,2024-08-28,import, normal ,standard,22,1.1225 h,1.6856 h,5.6944 h,412.36 min,7.7287 h
+DST-241-3,28.08.2024,TRANSIT,shortage,prebooked,49,0.6751 h,4.6219 h,196.54 min,3.0599 h,5.5689 h
+DST-241-4,2024-08-28,import, normal ,prebooked,41,4.1215 h,195.25 min,2.0493 h,2.4042 h,6.4473 h
+DST-242-1,2024-08-29,import,normal,prebooked,52,9.5644 h,2.5525 h,31.8923 h,138.98 min,32.1468 h
+DST-242-2,2024-08-29,import, shortage ,standard,25,13.1635 h,15.9998 h,891.36 min,4.5932 h,21.0774 h
+DST-242-3,29.08.2024,TRANSIT,shortage,prebooked,19,16.9896 h,2253.54 min,21.4982 h,4.4536 h,42.8612 h
+DST-242-4,2024-08-29,transit, normal ,standard,21,701.08 min,2.9003 h,9.3065 h,4.6254 h,25.7509 h
+DST-243-1,2024-08-30,import,shortage,standard,14,10.4228 h,16.5182 h,397.35 min,4.5411 h,29.7970 h
+DST-243-2,2024-08-30,import, normal ,prebooked,45,3.8007 h,335.21 min,9.1329 h,6.0890 h,7.7606 h
+DST-243-3,30.08.2024,TRANSIT,shortage,prebooked,14,511.9 min,18.7439 h,12.6344 h,5.3987 h,21.0800 h
+DST-243-4,2024-08-30,transit, normal ,standard,54,8.2029 h,5.8165 h,22.5297 h,6.1474 h,27.2681 h
+DST-244-1,2024-08-31,import,normal,standard,17,6.5785 h,546.03 min,4.7364 h,4.8514 h,57.5696 h
+DST-244-2,2024-08-31,import, shortage ,prebooked,55,579.95 min,52.9115 h,7.4711 h,3.8828 h,13.0830 h
+DST-244-3,31.08.2024,TRANSIT,normal,prebooked,46,17.7876 h,3.5898 h,7.4925 h,4.8126 h,18.3047 h
+DST-244-4,2024-08-31,import, shortage ,standard,12,9.2564 h,26.6019 h,18.5606 h,3.2063 h,73.7109 h
+DST-245-1,2024-09-01,import,normal,prebooked,37,341.26 min,4.1588 h,4.7649 h,5.6369 h,9.4162 h
+DST-245-2,2024-09-01,import, shortage ,standard,29,1.0742 h,6.0253 h,6.1368 h,2.5358 h,1.6045 h
+DST-245-3,01.09.2024,IMPORT,normal,standard,16,7.4389 h,2.5257 h,5.7212 h,3.8838 h,12.1580 h
+DST-245-4,2024-09-01,import, shortage ,prebooked,28,6.4549 h,16.0612 h,7.3619 h,4.5862 h,349.88 min
+DST-246-1,2024-09-02,import,normal,standard,28,10.1697 h,7.2366 h,6.3248 h,3.0516 h,11.2864 h
+DST-246-2,2024-09-02,transit, shortage ,standard,40,12.0311 h,62.4801 h,17.6926 h,7.2248 h,51.0863 h
+DST-246-3,02.09.2024,IMPORT,normal,prebooked,26,10.3033 h,13.1361 h,3.0111 h,2.7974 h,1527.73 min
+DST-246-4,2024-09-02,import, shortage ,prebooked,25,1.8554 h,7.5204 h,20.7065 h,347.27 min,11.1553 h
+DST-247-1,2024-09-03,transit,normal,prebooked,47,5.0249 h,4.4212 h,14.9371 h,5.1885 h,16.2240 h
+DST-247-2,2024-09-03,import, shortage ,standard,16,3.8180 h,14.4572 h,15.8817 h,4.9503 h,2000.68 min
+DST-247-3,03.09.2024,IMPORT,shortage,prebooked,34,7.6820 h,12.0758 h,4.7049 h,261.76 min,18.4043 h
+DST-247-4,2024-09-03,import, normal ,standard,33,6.0907 h,4.4151 h,611.66 min,3.9597 h,15.8021 h
+DST-248-1,2024-09-04,import,normal,prebooked,22,13.4940 h,6.4482 h,19.1483 h,2.8222 h,3112.14 min
+DST-248-2,2024-09-04,import, shortage ,prebooked,39,5.0761 h,11.5558 h,8.9475 h,343.14 min,33.7813 h
+DST-248-3,04.09.2024,IMPORT,normal,standard,32,1.5909 h,2.7142 h,299.39 min,5.3007 h,3.8313 h
+DST-248-4,2024-09-04,import, shortage ,standard,51,7.7798 h,920.92 min,6.4398 h,3.3385 h,15.8295 h
+DST-249-1,2024-09-05,import,normal,standard,20,4.4037 h,3.0907 h,18.1395 h,415.44 min,11.6355 h
+DST-249-2,2024-09-05,import, shortage ,prebooked,36,3.0990 h,54.1244 h,600.98 min,2.9279 h,12.4658 h
+DST-249-3,05.09.2024,IMPORT,normal,prebooked,41,11.1999 h,88.6 min,4.7660 h,3.4650 h,22.6217 h
+DST-249-4,2024-09-05,import, shortage ,standard,46,486.28 min,25.4557 h,21.4475 h,2.9462 h,14.7398 h
+DST-250-1,2024-09-06,import,shortage,prebooked,31,6.1146 h,20.7728 h,417.81 min,2.5426 h,18.2914 h
+DST-250-2,2024-09-06,import, normal ,prebooked,14,6.7332 h,85.52 min,5.0172 h,2.6869 h,24.9966 h
+DST-250-3,06.09.2024,IMPORT,shortage,standard,26,70.29 min,21.7564 h,6.0548 h,3.9177 h,33.7450 h
+DST-250-4,2024-09-06,transit, normal ,standard,44,8.7939 h,8.3410 h,9.8775 h,3.9982 h,40.6434 h
+DST-251-1,2024-09-07,import,normal,prebooked,53,6.6452 h,158.56 min,8.2898 h,4.5466 h,9.6217 h
+DST-251-2,2024-09-07,import, normal ,standard,48,549.17 min,2.4641 h,2.3626 h,4.0567 h,6.0590 h
+DST-251-3,07.09.2024,TRANSIT,shortage,prebooked,29,4.7753 h,7.1505 h,10.6219 h,4.7933 h,31.0087 h
+DST-251-4,2024-09-07,transit, shortage ,standard,34,16.6933 h,17.3361 h,17.8128 h,4.8365 h,32.9316 h
+DST-252-1,2024-09-08,import,shortage,prebooked,46,334.73 min,25.2006 h,9.7975 h,4.4125 h,28.7030 h
+DST-252-2,2024-09-08,import, shortage ,standard,38,1.0944 h,23.3880 h,8.6905 h,4.2803 h,20.3911 h
+DST-252-3,08.09.2024,IMPORT,normal,standard,28,12.7381 h,3.9791 h,25.7927 h,7.2025 h,13.0284 h
+DST-252-4,2024-09-08,transit, normal ,prebooked,44,6.8909 h,9.7078 h,5.9397 h,1.5819 h,508.55 min
+DST-253-1,2024-09-09,transit,normal,prebooked,49,9.1292 h,4.0363 h,7.9314 h,2.1641 h,17.3954 h
+DST-253-2,2024-09-09,transit, shortage ,prebooked,41,8.9757 h,21.6154 h,12.9641 h,4.8172 h,19.0643 h
+DST-253-3,09.09.2024,IMPORT,shortage,standard,27,8.8761 h,24.0584 h,8.4823 h,4.0732 h,1256.22 min
+DST-253-4,2024-09-09,import, normal ,standard,42,12.1867 h,3.6249 h,10.9032 h,279.77 min,26.1513 h
+DST-254-1,2024-09-10,import,normal,standard,54,14.4085 h,5.3770 h,15.7466 h,6.4683 h,27.2019 h
+DST-254-2,2024-09-10,import, shortage ,prebooked,30,3.8997 h,21.1734 h,4.0481 h,5.3250 h,3387.31 min
+DST-254-3,10.09.2024,IMPORT,shortage,standard,29,10.7517 h,34.6878 h,12.0944 h,243.94 min,8.6303 h
+DST-254-4,2024-09-10,import, normal ,prebooked,12,7.7148 h,9.8626 h,585.29 min,2.8807 h,16.5719 h
+DST-255-1,2024-09-11,transit,shortage,standard,n/a,3.9565 h,18.9147 h,5.1225 h,3.0506 h,565.08 min
+DST-255-2,2024-09-11,transit, normal ,standard,13,9.8033 h,1.2578 h,2.4458 h,136.25 min,18.0564 h
+DST-255-3,11.09.2024,TRANSIT,shortage,prebooked,52,9.8796 h,4.1619 h,529.57 min,4.9297 h,6.1166 h
+DST-255-4,2024-09-11,transit, normal ,prebooked,20,2.2727 h,252.99 min,5.4344 h,3.7305 h,16.2645 h
+DST-256-1,2024-09-12,import,normal,standard,33,16.4571 h,3.1103 h,6.9977 h,272.86 min,9.9013 h
+DST-256-2,2024-09-12,import, shortage ,prebooked,19,35.3790 h,18.1013 h,710.05 min,6.0581 h,53.2283 h
+DST-256-3,12.09.2024,IMPORT,normal,prebooked,43,5.9896 h,625.29 min,1.7747 h,4.1435 h,68.1175 h
+DST-256-4,2024-09-12,transit, shortage ,standard,53,1004.92 min,36.1983 h,13.2811 h,5.7935 h,27.5959 h
+DST-257-1,2024-09-13,transit,normal,standard,47,13.7939 h,2.9569 h,30.55 min,5.3368 h,21.3549 h
+DST-257-2,2024-09-13,transit, shortage ,prebooked,53,4.7637 h,1298.75 min,2.1311 h,4.7949 h,13.4323 h
+DST-257-3,13.09.2024,TRANSIT,normal,prebooked,21,239.25 min,2.8044 h,2.1637 h,3.7629 h,15.2983 h
+DST-257-4,2024-09-13,transit, shortage ,standard,36,5.2508 h,28.7645 h,8.4365 h,3.9285 h,13.7693 h
+DST-258-1,2024-09-14,import,normal,prebooked,53,9.0554 h,396.24 min,14.5456 h,4.7840 h,19.5898 h
+DST-258-2,2024-09-14,transit, shortage ,prebooked,32,822.05 min,26.4590 h,10.8565 h,4.5771 h,21.8082 h
+DST-258-3,14.09.2024,IMPORT,normal,standard,25,12.3493 h,4.8538 h,18.2799 h,2.6998 h,5.0153 h
+DST-258-4,2024-09-14,transit, shortage ,standard,33,7.6327 h,13.7897 h,8.3265 h,4.2169 h,4.2327 h
+DST-259-1,2024-09-15,transit,normal,prebooked,40,269.03 min,4.4494 h,7.7666 h,2.2343 h,8.0765 h
+DST-259-2,2024-09-15,import, shortage ,standard,15,8.4257 h,9.2988 h,4.9742 h,5.0815 h,12.7817 h
+DST-259-3,15.09.2024,IMPORT,normal,standard,24,5.9161 h,4.4525 h,8.2459 h,3.9541 h,18.6325 h
+DST-259-4,2024-09-15,import, shortage ,prebooked,47,3.5666 h,6.3832 h,1.5937 h,2.2560 h,614.99 min
+DST-260-1,2024-09-16,import,shortage,prebooked,46,3.3579 h,22.5592 h,1.2752 h,3.4237 h,14.7414 h
+DST-260-2,2024-09-16,import, normal ,prebooked,48,9.5729 h,16.4541 h,11.1937 h,7.2502 h,3.6100 h
+DST-260-3,16.09.2024,IMPORT,shortage,standard,34,17.4352 h,38.7768 h,6.5212 h,5.3670 h,803.85 min
+DST-260-4,2024-09-16,import, normal ,standard,54,6.4208 h,7.3730 h,11.5980 h,250.51 min,33.1713 h
+DST-261-1,2024-09-17,transit,normal,prebooked,13,10.1481 h,8.1960 h,7.6398 h,2.9110 h,13.8463 h
+DST-261-2,2024-09-17,import, shortage ,standard,54,3.3347 h,26.2118 h,12.2971 h,3.4403 h,2237.22 min
+DST-261-3,17.09.2024,IMPORT,shortage,prebooked,34,35.9461 h,14.3529 h,14.4453 h,343.53 min,36.3513 h
+DST-261-4,2024-09-17,import, normal ,standard,47,2.2449 h,8.1609 h,1501.62 min,5.1134 h,37.4398 h
+DST-262-1,2024-09-18,transit,normal,prebooked,23,11.5017 h,2.8493 h,16.1582 h,3.4989 h,2297.01 min
+DST-262-2,2024-09-18,transit, normal ,standard,19,5.3853 h,9.1031 h,9.8908 h,363.08 min,17.3884 h
+DST-262-3,18.09.2024,IMPORT,shortage,prebooked,32,5.8161 h,19.2408 h,385.25 min,1.3340 h,7.6923 h
+DST-262-4,2024-09-18,import, shortage ,standard,32,6.8017 h,2590.11 min,33.8121 h,2.1254 h,38.5852 h
+DST-263-1,2024-09-19,import,normal,standard,14,3.6732 h,0.9867 h,6.1819 h,236.72 min,7.5725 h
+DST-263-2,2024-09-19,transit, shortage ,prebooked,26,9.0653 h,10.1493 h,454.69 min,4.5141 h,15.7045 h
+DST-263-3,19.09.2024,TRANSIT,normal,prebooked,37,2.6227 h,207.66 min,11.5128 h,5.7903 h,6.7260 h
+DST-263-4,2024-09-19,transit, shortage ,standard,20,200.37 min,23.5415 h,2.1715 h,3.7949 h,22.2749 h
+DST-264-1,2024-09-20,import,shortage,prebooked,31,3.2742 h,17.7905 h,847.22 min,5.6673 h,20.2998 h
+DST-264-2,2024-09-20,import, normal ,prebooked,17,8.6903 h,99.06 min,6.8033 h,6.4777 h,29.1349 h
+DST-264-3,20.09.2024,TRANSIT,shortage,standard,53,440.83 min,49.5873 h,3.9044 h,7.7569 h,30.0124 h
+DST-264-4,2024-09-20,import, normal ,standard,46,14.0179 h,6.2137 h,11.2797 h,3.1603 h,15.7562 h
+DST-265-1,2024-09-21,transit,normal,standard,49,2.7860 h,123.01 min,9.3428 h,6.2569 h,32.6529 h
+DST-265-2,2024-09-21,import, shortage ,prebooked,51,1022.89 min,23.0295 h,27.8124 h,3.5791 h,8.5632 h
+DST-265-3,21.09.2024,TRANSIT,shortage,standard,27,10.6012 h,51.9588 h,4.9336 h,6.2742 h,30.6582 h
+DST-265-4,2024-09-21,transit, normal ,prebooked,15,7.2323 h,6.6569 h,4.2382 h,3.2427 h,9.3068 h
+DST-266-1,2024-09-22,import,shortage,standard,42,684.13 min,34.3382 h,9.8035 h,2.2493 h,27.7301 h
+DST-266-2,2024-09-22,transit, normal ,standard,14,9.2799 h,1.5239 h,5.7753 h,4.2778 h,18.7177 h
+DST-266-3,22.09.2024,IMPORT,normal,prebooked,36,5.9375 h,1.5572 h,6.2644 h,3.8924 h,10.0321 h
+DST-266-4,2024-09-22,import, shortage ,prebooked,36,9.0252 h,30.3041 h,5.2556 h,5.3886 h,730.32 min
+DST-267-1,2024-09-23,transit,shortage,standard,35,11.0353 h,18.8791 h,5.0915 h,2.2595 h,39.7966 h
+DST-267-2,2024-09-23,transit, normal ,standard,39,14.2565 h,7.7994 h,13.3353 h,5.3619 h,18.6366 h
+DST-267-3,23.09.2024,IMPORT,normal,prebooked,18,3.8072 h,3.5850 h,9.4246 h,4.9361 h,1252.43 min
+DST-267-4,2024-09-23,transit, shortage ,prebooked,23,15.9556 h,65.1256 h,39.3289 h,309.46 min,49.3378 h
+DST-268-1,2024-09-24,transit,normal,prebooked,46,16.8701 h,9.7957 h,24.2930 h,3.4063 h,44.5339 h
+DST-268-2,2024-09-24,import, normal ,standard,46,10.9306 h,8.1174 h,12.2897 h,8.4421 h,2153.75 min
+DST-268-3,24.09.2024,IMPORT,shortage,standard,45,8.4094 h,64.1492 h,26.1669 h,219.14 min,46.8653 h
+DST-268-4,2024-09-24,import, shortage ,prebooked,33,20.0955 h,55.1240 h,928.92 min,6.5801 h,27.3464 h
+DST-269-1,2024-09-25,transit,shortage,standard,23,2.1971 h,64.5435 h,10.0945 h,4.7645 h,689.57 min
+DST-269-2,2024-09-25,transit, normal ,standard,29,2.8942 h,7.7902 h,6.3676 h,247.8 min,55.6366 h
+DST-269-3,25.09.2024,IMPORT,normal,prebooked,16,3.4879 h,8.8437 h,287.67 min,4.8139 h,15.0926 h
+DST-269-4,2024-09-25,transit, shortage ,prebooked,34,6.6473 h,1887.4 min,21.6088 h,5.4616 h,44.5827 h
+DST-270-1,2024-09-26,import,shortage,standard,52,23.2209 h,63.8809 h,15.1915 h,236.59 min,38.3420 h
+DST-270-2,2024-09-26,transit, shortage ,prebooked,32,10.2596 h,50.1791 h,723.19 min,3.6333 h,10.0341 h
+DST-270-3,26.09.2024,IMPORT,normal,prebooked,44,18.2364 h,478.83 min,6.1418 h,6.0251 h,20.7170 h
+DST-270-4,2024-09-26,transit, normal ,standard,28,859.42 min,7.1534 h,19.6410 h,1.3210 h,9.6322 h
+DST-271-1,2024-09-27,transit,shortage,standard,33,4.6986 h,15.4037 h,259.25 min,4.8484 h,19.8648 h
+DST-271-2,2024-09-27,transit, shortage ,prebooked,40,3.7422 h,1095.83 min,5.2753 h,3.8649 h,7.2337 h
+DST-271-3,27.09.2024,IMPORT,normal,standard,27,138.36 min,2.5839 h,2.4796 h,5.5702 h,9.9657 h
+DST-271-4,2024-09-27,import, normal ,prebooked,36,1.1074 h,6.6594 h,5.3571 h,2.9951 h,8.8158 h
+DST-272-1,2024-09-28,transit,normal,standard,25,5.4672 h,352.9 min,4.2989 h,3.1888 h,17.0042 h
+DST-272-2,2024-09-28,transit, shortage ,prebooked,53,225.25 min,37.4998 h,30.1418 h,4.1698 h,21.0524 h
+DST-272-3,28.09.2024,IMPORT,normal,prebooked,54,3.3321 h,6.5021 h,5.9275 h,3.2225 h,9.6450 h
+DST-272-4,2024-09-28,transit, shortage ,standard,21,18.3403 h,3.8458 h,7.9063 h,1.9899 h,14.8822 h
+DST-273-1,2024-09-29,transit,shortage,standard,20,472.66 min,29.5447 h,10.5218 h,5.0368 h,7.0481 h
+DST-273-2,2024-09-29,import, normal ,prebooked,55,6.5799 h,6.2052 h,4.4028 h,4.8140 h,22.2184 h
+DST-273-3,29.09.2024,IMPORT,normal,standard,27,4.3106 h,3.4678 h,11.7060 h,3.4410 h,38.2784 h
+DST-273-4,2024-09-29,transit, shortage ,prebooked,14,13.5952 h,34.3181 h,20.0999 h,3.9983 h,208.5 min
+DST-274-1,2024-09-30,transit,shortage,standard,30,9.6611 h,32.7287 h,13.4322 h,2.9856 h,20.8886 h
+DST-274-2,2024-09-30,transit, normal ,standard,29,22.7024 h,3.1615 h,10.5824 h,5.5289 h,39.2645 h
+DST-274-3,30.09.2024,TRANSIT,shortage,prebooked,40,2.1218 h,50.6836 h,10.4999 h,5.8015 h,1667.46 min
+DST-274-4,2024-09-30,import, normal ,prebooked,18,22.5780 h,20.6268 h,10.9414 h,294.94 min,19.5950 h
+DST-275-1,2024-10-01,import,shortage,standard,53,8.6829 h,35.2290 h,6.8529 h,5.6394 h,7.8899 h
+DST-275-2,2024-10-01,transit, normal ,standard,32,9.1363 h,7.6443 h,6.3614 h,5.7196 h,1558.96 min
+DST-275-3,01.10.2024,IMPORT,normal,prebooked,34,1.3916 h,7.6215 h,8.1753 h,220.33 min,13.5112 h
+DST-275-4,2024-10-01,import, shortage ,prebooked,14,10.5660 h,7.9626 h,620.25 min,2.2502 h,28.5898 h
+DST-276-1,2024-10-02,import,shortage,prebooked,16,15.1993 h,76.8584 h,15.0192 h,2.3042 h,2822.36 min
+DST-276-2,2024-10-02,import, shortage ,standard,51,17.9139 h,26.7208 h,15.0837 h,293.81 min,47.4578 h
+DST-276-3,02.10.2024,IMPORT,normal,standard,38,15.3863 h,8.5004 h,1077.31 min,4.1588 h,49.9422 h
+DST-276-4,2024-10-02,import, normal ,prebooked,16,14.8744 h,190.24 min,19.6152 h,4.5670 h,57.4136 h
+DST-277-1,2024-10-03,transit,shortage,prebooked,33,23.9402 h,19.0537 h,30.1454 h,500.96 min,45.6078 h
+DST-277-2,2024-10-03,import, shortage ,standard,47,4.6487 h,40.1892 h,2654.35 min,3.2883 h,20.1327 h
+DST-277-3,03.10.2024,IMPORT,normal,standard,51,17.0992 h,1058.78 min,30.6739 h,3.8252 h,42.5094 h
+DST-277-4,2024-10-03,transit, normal ,prebooked,23,605.09 min,4.4945 h,8.8739 h,6.0382 h,40.0577 h
+DST-278-1,2024-10-04,import,normal,prebooked,31,5.2807 h,2.6389 h,629.96 min,4.6180 h,31.0219 h
+DST-278-2,2024-10-04,import, shortage ,standard,28,11.5545 h,669.76 min,4.0398 h,2.7226 h,16.0707 h
+DST-278-3,04.10.2024,IMPORT,normal,standard,44,129.91 min,2.6915 h,10.5126 h,3.6821 h,21.5962 h
+DST-278-4,2024-10-04,import, shortage ,prebooked,47,8.3770 h,13.5913 h,10.3860 h,4.4718 h,18.0769 h
+DST-279-1,2024-10-05,transit,shortage,standard,51,12.3568 h,7514.18 min,14.7009 h,3.6102 h,18.7663 h
+DST-279-2,2024-10-05,import, normal ,standard,50,567.57 min,5.1317 h,8.4064 h,6.4476 h,30.0683 h
+DST-279-3,05.10.2024,TRANSIT,shortage,prebooked,50,8.9096 h,31.9232 h,9.4674 h,4.4425 h,25.5605 h
+DST-279-4,2024-10-05,transit, normal ,prebooked,26,3.3796 h,13.0405 h,10.3917 h,5.1999 h,36.7850 h
+DST-280-1,2024-10-06,transit,shortage,prebooked,47,963.99 min,59.7433 h,14.4327 h,4.1509 h,15.1422 h
+DST-280-2,2024-10-06,import, normal ,standard,54,6.0776 h,6.8377 h,6.4403 h,6.9385 h,8.0734 h
+DST-280-3,06.10.2024,TRANSIT,shortage,standard,52,9.6055 h,13.3165 h,22.6252 h,4.3763 h,44.3003 h
+DST-280-4,2024-10-06,import, normal ,prebooked,25,17.9551 h,6.2294 h,15.0631 h,7.7273 h,841.44 min
+DST-281-1,2024-10-07,import,shortage,prebooked,53,8.2253 h,17.9190 h,12.2451 h,4.7064 h,2.1192 h
+DST-281-2,2024-10-07,import, normal ,standard,45,8.2815 h,1.2891 h,2.8172 h,4.8197 h,21.7879 h
+DST-281-3,07.10.2024,IMPORT,normal,prebooked,17,2.4990 h,1.3438 h,4.2028 h,3.7543 h,582.31 min
+DST-281-4,2024-10-07,transit, shortage ,standard,53,1.4126 h,13.4514 h,11.2170 h,363.83 min,4.4170 h
+DST-282-1,2024-10-08,import,shortage,prebooked,32,11.9156 h,62.7558 h,8.7543 h,6.6786 h,45.8061 h
+DST-282-2,2024-10-08,import, normal ,standard,23,13.2798 h,3.5532 h,23.9444 h,5.0663 h,5264.45 min
+DST-282-3,08.10.2024,IMPORT,shortage,standard,36,20.9059 h,36.6878 h,4.5061 h,329.41 min,58.1828 h
+DST-282-4,2024-10-08,transit, normal ,prebooked,23,9.5960 h,7.1320 h,1749.56 min,6.2694 h,61.3085 h
+DST-283-1,2024-10-09,transit,normal,standard,31,6.1945 h,3.2716 h,22.0655 h,4.8947 h,2375.28 min
+DST-283-2,2024-10-09,import, normal ,prebooked,n/a,5.7884 h,5.8288 h,7.1563 h,133.12 min,60.4728 h
+DST-283-3,09.10.2024,TRANSIT,shortage,standard,52,8.9500 h,69.6131 h,908.82 min,4.3410 h,19.5309 h
+DST-283-4,2024-10-09,import, shortage ,prebooked,49,12.7732 h,1399.87 min,11.3734 h,3.1724 h,40.6639 h
+DST-284-1,2024-10-10,transit,shortage,prebooked,27,6.5287 h,10.3269 h,3.0730 h,270.25 min,11.3100 h
+DST-284-2,2024-10-10,import, shortage ,standard,50,6.7374 h,47.0242 h,1466.74 min,1.8916 h,10.4097 h
+DST-284-3,10.10.2024,IMPORT,normal,standard,24,13.8023 h,52.75 min,8.5607 h,3.9333 h,6.8835 h
+DST-284-4,2024-10-10,import, normal ,prebooked,40,305.69 min,3.0411 h,2.7330 h,2.8708 h,7.9778 h
+DST-285-1,2024-10-11,transit,shortage,standard,54,8.6375 h,8.1762 h,570.3 min,3.6996 h,20.6682 h
+DST-285-2,2024-10-11,import, shortage ,prebooked,27,4.1182 h,235.3 min,6.1965 h,4.0461 h,16.5938 h
+DST-285-3,11.10.2024,IMPORT,normal,prebooked,27,281.18 min,6.0058 h,4.2410 h,3.4245 h,11.4589 h
+DST-285-4,2024-10-11,import, normal ,standard,39,5.2389 h,1.9999 h,4.4254 h,2.7539 h,13.2818 h
+DST-286-1,2024-10-12,import,shortage,standard,42,1.4843 h,941.69 min,11.5767 h,6.6517 h,24.9313 h
+DST-286-2,2024-10-12,transit, normal ,standard,20,195.63 min,13.8339 h,9.3544 h,4.1142 h,7.1756 h
+DST-286-3,12.10.2024,IMPORT,normal,prebooked,41,10.0323 h,2.3211 h,6.2267 h,3.0624 h,18.5387 h
+DST-286-4,2024-10-12,import, shortage ,prebooked,17,4.5925 h,19.6458 h,8.8113 h,4.2781 h,22.4005 h
+DST-287-1,2024-10-13,import,normal,standard,54,479.2 min,1.8560 h,4.5594 h,2.5766 h,8.2701 h
+DST-287-2,2024-10-13,import, shortage ,prebooked,40,5.7547 h,12.6263 h,8.1017 h,2.7338 h,17.2153 h
+DST-287-3,13.10.2024,IMPORT,shortage,standard,27,2.4001 h,49.8973 h,7.8587 h,5.2060 h,13.3322 h
+DST-287-4,2024-10-13,transit, normal ,prebooked,45,1.2356 h,8.3739 h,7.5371 h,3.2867 h,1019.51 min
+DST-288-1,2024-10-14,import,normal,prebooked,54,22.8062 h,5.3249 h,3.8240 h,2.9006 h,16.2548 h
+DST-288-2,2024-10-14,transit, normal ,standard,43,7.6454 h,2.1118 h,14.2608 h,6.1627 h,11.5220 h
+DST-288-3,14.10.2024,IMPORT,shortage,prebooked,23,9.5572 h,54.1122 h,8.5089 h,5.5816 h,1113.55 min
+DST-288-4,2024-10-14,import, shortage ,standard,36,5.6788 h,108.9756 h,9.7223 h,378.84 min,8.0088 h
+DST-289-1,2024-10-15,import,normal,standard,49,14.0980 h,3.3215 h,3.6185 h,5.8751 h,58.6641 h
+DST-289-2,2024-10-15,import, normal ,prebooked,53,9.8773 h,1.2066 h,28.8574 h,4.1429 h,2196.93 min
+DST-289-3,15.10.2024,IMPORT,shortage,standard,41,5.0609 h,27.1010 h,16.1881 h,356.7 min,25.1662 h
+DST-289-4,2024-10-15,import, shortage ,prebooked,35,15.1613 h,22.3539 h,848.4 min,4.6887 h,25.2371 h
+DST-290-1,2024-10-16,transit,shortage,prebooked,50,7.8069 h,69.1196 h,43.8869 h,3.2633 h,1287.65 min
+DST-290-2,2024-10-16,transit, normal ,prebooked,55,5.4289 h,1.7590 h,12.6826 h,221.64 min,14.8722 h
+DST-290-3,16.10.2024,TRANSIT,shortage,standard,17,6.9172 h,16.9900 h,769.03 min,2.3054 h,14.8362 h
+DST-290-4,2024-10-16,transit, normal ,standard,51,19.3314 h,514.18 min,2.8182 h,3.7736 h,36.9031 h
+DST-291-1,2024-10-17,transit,shortage,standard,41,27.9916 h,75.4999 h,4.4648 h,122.96 min,48.6799 h
+DST-291-2,2024-10-17,import, shortage ,prebooked,48,32.3874 h,6.7261 h,987.1 min,2.6652 h,62.3093 h
+DST-291-3,17.10.2024,IMPORT,normal,prebooked,24,15.5511 h,54.11 min,6.8636 h,2.7116 h,15.7651 h
+DST-291-4,2024-10-17,import, normal ,standard,25,194.44 min,8.0862 h,8.5610 h,3.7186 h,18.9759 h
+DST-292-1,2024-10-18,import,normal,prebooked,26,2.1200 h,5.6959 h,658.84 min,2.9629 h,20.6150 h
+DST-292-2,2024-10-18,import, normal ,standard,26,18.0163 h,132.12 min,17.9505 h,2.6672 h,8.3943 h
+DST-292-3,18.10.2024,TRANSIT,shortage,standard,25,579.56 min,20.3887 h,9.3943 h,5.9943 h,12.6379 h
+DST-292-4,2024-10-18,import, shortage ,prebooked,55,12.6913 h,16.4922 h,6.1140 h,3.5476 h,15.4722 h
+DST-293-1,2024-10-19,transit,normal,standard,46,8.7957 h,374.52 min,15.2005 h,5.5180 h,28.5478 h
+DST-293-2,2024-10-19,import, normal ,prebooked,20,553.79 min,5.9468 h,22.7435 h,2.7198 h,24.5380 h
+DST-293-3,19.10.2024,TRANSIT,shortage,standard,14,7.6853 h,22.9831 h,10.6137 h,5.6207 h,25.4764 h
+DST-293-4,2024-10-19,import, shortage ,prebooked,26,9.1895 h,27.6023 h,23.0106 h,6.3020 h,30.7456 h
+DST-294-1,2024-10-20,import,shortage,standard,26,629.77 min,39.6618 h,15.1981 h,4.0113 h,36.6644 h
+DST-294-2,2024-10-20,import, normal ,prebooked,12,10.8860 h,5.6359 h,14.3800 h,6.6251 h,23.9447 h
+DST-294-3,20.10.2024,IMPORT,shortage,prebooked,28,13.3435 h,17.5558 h,26.4285 h,3.2400 h,28.1342 h
+DST-294-4,2024-10-20,import, normal ,standard,44,7.3819 h,1.1842 h,1.4807 h,5.8442 h,1647.18 min
+DST-295-1,2024-10-21,transit,shortage,prebooked,36,15.0322 h,22.3204 h,15.0174 h,3.0941 h,26.3005 h
+DST-295-2,2024-10-21,transit, normal ,prebooked,44,3.5855 h,6.5874 h,28.5925 h,5.8249 h,28.0062 h
+DST-295-3,21.10.2024,TRANSIT,normal,standard,45,14.5488 h,4.2607 h,13.1630 h,4.4823 h,1737.01 min
+DST-295-4,2024-10-21,import, shortage ,standard,18,12.3046 h,87.7254 h,10.9364 h,105.87 min,24.0213 h
+DST-296-1,2024-10-22,transit,shortage,prebooked,21,4.6385 h,24.0936 h,5.0193 h,5.0954 h,8.7634 h
+DST-296-2,2024-10-22,import, shortage ,standard,25,3.2865 h,8.6298 h,8.1754 h,4.8730 h,1306.04 min
+DST-296-3,22.10.2024,IMPORT,normal,standard,38,6.5594 h,5.1521 h,12.0166 h,244.89 min,10.7119 h
+DST-296-4,2024-10-22,transit, normal ,prebooked,45,6.1158 h,3.5772 h,834.77 min,6.5467 h,23.0278 h
+DST-297-1,2024-10-23,transit,shortage,prebooked,40,16.6421 h,12.5227 h,24.8186 h,5.6288 h,2221.42 min
+DST-297-2,2024-10-23,transit, normal ,prebooked,54,20.9478 h,5.6733 h,68.9418 h,228.44 min,29.5680 h
+DST-297-3,23.10.2024,TRANSIT,normal,standard,51,4.5155 h,4.8570 h,353.4 min,5.5031 h,8.1432 h
+DST-297-4,2024-10-23,import, shortage ,standard,25,16.3265 h,1423.22 min,15.2887 h,3.4527 h,41.5443 h
+DST-298-1,2024-10-24,transit,normal,prebooked,41,6.3836 h,6.6792 h,11.4549 h,183.22 min,16.3877 h
+DST-298-2,2024-10-24,import, shortage ,prebooked,16,14.2300 h,5.0114 h,960.03 min,2.1950 h,58.6057 h
+DST-298-3,24.10.2024,TRANSIT,shortage,standard,54,9.6022 h,2787.82 min,10.7684 h,7.3133 h,30.5410 h
+DST-298-4,2024-10-24,import, normal ,standard,12,377.86 min,3.7348 h,6.1352 h,3.3918 h,68.7385 h
+DST-299-1,2024-10-25,transit,shortage,prebooked,39,14.2274 h,45.8637 h,433.42 min,5.0231 h,19.6496 h
+DST-299-2,2024-10-25,transit, normal ,standard,30,13.9790 h,370.55 min,12.8258 h,6.1379 h,20.8105 h
+DST-299-3,25.10.2024,TRANSIT,normal,prebooked,41,651.61 min,5.6008 h,10.4289 h,4.0879 h,10.2245 h
+DST-299-4,2024-10-25,import, shortage ,standard,15,5.4685 h,13.4457 h,16.2694 h,4.1197 h,35.6199 h
+DST-300-1,2024-10-26,import,normal,standard,27,25.2652 h,213.37 min,22.3057 h,4.5842 h,28.1469 h
+DST-300-2,2024-10-26,import, shortage ,standard,55,948.85 min,73.3732 h,29.1007 h,3.9476 h,48.8921 h
+DST-300-3,26.10.2024,IMPORT,shortage,prebooked,20,40.5700 h,17.1926 h,18.6487 h,3.4553 h,24.1660 h
+DST-300-4,2024-10-26,import, normal ,prebooked,13,25.8839 h,9.0960 h,25.1381 h,4.5910 h,20.7679 h
+DST-301-1,2024-10-27,transit,shortage,standard,38,312.1 min,24.8218 h,6.4110 h,6.0084 h,22.3103 h
+DST-301-2,2024-10-27,import, normal ,standard,29,8.5873 h,2.9659 h,15.3910 h,4.2980 h,45.7998 h
+DST-301-3,27.10.2024,IMPORT,shortage,prebooked,22,13.0101 h,31.8064 h,20.9516 h,7.0163 h,37.4398 h
+DST-301-4,2024-10-27,import, normal ,prebooked,33,6.2687 h,0.1527 h,14.3770 h,4.7978 h,835.66 min
+DST-302-1,2024-10-28,transit,shortage,prebooked,29,6.0701 h,12.8419 h,4.2406 h,3.1023 h,35.4044 h
+DST-302-2,2024-10-28,import, shortage ,standard,37,4.3036 h,33.9114 h,15.2735 h,4.1183 h,22.2208 h
+DST-302-3,28.10.2024,TRANSIT,normal,standard,17,8.4391 h,2.0881 h,29.0553 h,3.4887 h,1331.35 min
+DST-302-4,2024-10-28,import, normal ,prebooked,23,15.6029 h,2.0343 h,10.6974 h,307.56 min,21.1474 h
+DST-303-1,2024-10-29,import,normal,standard,54,8.5288 h,11.2141 h,8.1889 h,6.6178 h,32.6351 h
+DST-303-2,2024-10-29,import, normal ,prebooked,39,19.2614 h,6.1821 h,18.2676 h,4.3538 h,3491.86 min
+DST-303-3,29.10.2024,IMPORT,shortage,prebooked,16,10.0530 h,29.5874 h,11.7693 h,208.9 min,24.4829 h
+DST-303-4,2024-10-29,import, shortage ,standard,41,10.7564 h,45.0963 h,839.15 min,2.8795 h,28.2589 h
+DST-304-1,2024-10-30,import,shortage,prebooked,53,8.3409 h,7.5904 h,1.7503 h,3.1206 h,1190.72 min
+DST-304-2,2024-10-30,transit, normal ,standard,33,4.6495 h,1.1750 h,8.0591 h,187.0 min,19.0383 h
+DST-304-3,30.10.2024,IMPORT,shortage,standard,23,7.4378 h,25.3625 h,755.33 min,4.3058 h,11.2986 h
+DST-304-4,2024-10-30,import, normal ,prebooked,18,7.2081 h,249.28 min,13.1978 h,5.9572 h,44.1116 h
+DST-305-1,2024-10-31,transit,shortage,standard,36,7.4216 h,11.3877 h,25.3780 h,331.69 min,35.9005 h
+DST-305-2,2024-10-31,transit, normal ,standard,14,14.6142 h,13.6906 h,2089.81 min,6.4203 h,22.2973 h
+DST-305-3,31.10.2024,TRANSIT,shortage,prebooked,17,8.0377 h,466.31 min,11.0569 h,3.3743 h,16.0621 h
+DST-305-4,2024-10-31,import, normal ,prebooked,47,-25 min,17.6567 h,18.0454 h,4.1266 h,12.3525 h
+DST-306-1,2024-11-01,transit,normal,standard,32,1.5418 h,2.7275 h,580.14 min,6.9017 h,21.0811 h
+DST-306-2,2024-11-01,transit, normal ,prebooked,21,7.6575 h,317.02 min,11.1915 h,5.6702 h,35.3374 h
+DST-306-3,01.11.2024,IMPORT,shortage,standard,16,333.76 min,42.1929 h,16.6456 h,4.9137 h,14.3059 h
+DST-306-4,2024-11-01,import, shortage ,prebooked,20,4.1030 h,25.1583 h,13.9650 h,3.6010 h,25.5774 h
+DST-307-1,2024-11-02,import,shortage,prebooked,18,7.9135 h,1299.26 min,7.1871 h,6.1515 h,17.0037 h
+DST-307-2,2024-11-02,transit, shortage ,standard,43,401.37 min,24.3703 h,4.2465 h,3.4167 h,9.8275 h
+DST-307-3,02.11.2024,IMPORT,normal,standard,54,7.5429 h,6.1923 h,7.0345 h,5.0927 h,17.8153 h
+DST-307-4,2024-11-02,transit, normal ,prebooked,45,22.2952 h,2.6873 h,5.9889 h,5.5574 h,33.2541 h
+DST-308-1,2024-11-03,transit,shortage,standard,12,371.7 min,14.8281 h,6.1768 h,3.9717 h,12.3106 h
+DST-308-2,2024-11-03,import, normal ,standard,29,5.6860 h,0.9856 h,2.7289 h,4.7018 h,12.1670 h
+DST-308-3,03.11.2024,TRANSIT,normal,prebooked,32,3.6641 h,1.0708 h,5.0861 h,5.0812 h,7.3580 h
+DST-308-4,2024-11-03,import, shortage ,prebooked,18,4.0460 h,12.3293 h,4.9765 h,5.3488 h,796.92 min
+DST-309-1,2024-11-04,import,shortage,prebooked,49,10.2479 h,6.8434 h,2.5189 h,4.6612 h,18.0594 h
+DST-309-2,2024-11-04,import, normal ,standard,37,1.6999 h,6.3455 h,5.4579 h,7.8188 h,17.9364 h
+DST-309-3,04.11.2024,TRANSIT,normal,prebooked,17,1.2360 h,6.7446 h,6.9330 h,1.6218 h,1011.71 min
+DST-309-4,2024-11-04,transit, shortage ,standard,23,8.9600 h,44.5392 h,18.0002 h,178.83 min,13.9447 h
+DST-310-1,2024-11-05,transit,shortage,prebooked,42,1.5214 h,7.7112 h,3.9660 h,5.4317 h,16.4105 h
+DST-310-2,2024-11-05,import, shortage ,standard,38,6.0194 h,7.6880 h,8.0356 h,3.9421 h,1373.28 min
+DST-310-3,05.11.2024,TRANSIT,normal,standard,28,8.4188 h,5.0330 h,5.7124 h,334.27 min,36.8093 h
+DST-310-4,2024-11-05,transit, normal ,prebooked,34,4.8825 h,5.3282 h,174.4 min,8.2319 h,5.4543 h
+DST-311-1,2024-11-06,import,normal,standard,17,11.7415 h,2.8630 h,5.4301 h,5.1318 h,1201.11 min
+DST-311-2,2024-11-06,transit, shortage ,standard,36,6.6188 h,17.4400 h,7.6756 h,201.85 min,31.7186 h
+DST-311-3,06.11.2024,IMPORT,shortage,prebooked,n/a,3.1036 h,3.1695 h,556.66 min,3.4784 h,12.0878 h
+DST-311-4,2024-11-06,import, normal ,prebooked,25,2.5197 h,202.8 min,17.5470 h,2.4038 h,10.4642 h
+DST-312-1,2024-11-07,import,shortage,standard,15,12.1756 h,78.7439 h,26.7012 h,192.67 min,29.8340 h
+DST-312-2,2024-11-07,import, normal ,prebooked,43,6.3842 h,6.6805 h,608.53 min,5.0270 h,38.0212 h
+DST-312-3,07.11.2024,IMPORT,shortage,prebooked,33,11.4624 h,4379.45 min,15.9015 h,5.2394 h,48.8218 h
+DST-312-4,2024-11-07,import, normal ,standard,41,142.48 min,16.9394 h,21.4437 h,9.7837 h,45.7038 h
+DST-313-1,2024-11-08,transit,normal,prebooked,12,12.2749 h,3.6451 h,1245.19 min,2.9576 h,14.7198 h
+DST-313-2,2024-11-08,transit, shortage ,standard,12,14.4472 h,4502.27 min,17.2169 h,2.4468 h,9.8767 h
+DST-313-3,08.11.2024,TRANSIT,normal,standard,51,470.38 min,5.7207 h,9.3834 h,3.8601 h,42.1919 h
+DST-313-4,2024-11-08,transit, shortage ,prebooked,29,8.5583 h,3.9775 h,11.2785 h,4.2319 h,36.8726 h
+DST-314-1,2024-11-09,import,normal,standard,48,23.3962 h,480.0 min,9.5272 h,2.7434 h,59.2657 h
+DST-314-2,2024-11-09,transit, normal ,prebooked,21,224.65 min,11.2183 h,32.3611 h,2.9712 h,46.5272 h
+DST-314-3,09.11.2024,TRANSIT,shortage,standard,50,19.8902 h,70.1530 h,4.2270 h,4.6053 h,54.6909 h
+DST-314-4,2024-11-09,transit, shortage ,prebooked,44,22.7855 h,22.2871 h,15.7378 h,5.0092 h,36.7503 h
+DST-315-1,2024-11-10,import,normal,prebooked,36,496.57 min,6.0831 h,19.1666 h,2.7025 h,41.1959 h
+DST-315-2,2024-11-10,import, normal ,standard,25,9.6510 h,17.7768 h,12.0005 h,4.5488 h,25.8273 h
+DST-315-3,10.11.2024,IMPORT,shortage,prebooked,13,6.6830 h,11.6938 h,11.4459 h,3.9336 h,13.4485 h
+DST-315-4,2024-11-10,import, shortage ,standard,28,6.6264 h,33.9763 h,12.1696 h,4.5436 h,2285.35 min
+DST-316-1,2024-11-11,import,normal,prebooked,55,6.6707 h,3.4427 h,7.6252 h,3.9869 h,22.8153 h
+DST-316-2,2024-11-11,import, normal ,standard,55,14.2892 h,9.0853 h,7.2294 h,3.9279 h,38.3290 h
+DST-316-3,11.11.2024,IMPORT,shortage,prebooked,23,3.5531 h,24.6777 h,12.7260 h,5.8531 h,1376.84 min
+DST-316-4,2024-11-11,transit, shortage ,standard,26,4.2577 h,43.3434 h,5.1593 h,364.12 min,39.8202 h
+DST-317-1,2024-11-12,import,shortage,prebooked,52,2.0128 h,20.4297 h,28.3693 h,5.2459 h,43.6908 h
+DST-317-2,2024-11-12,transit, normal ,standard,54,19.1441 h,7.2955 h,9.5249 h,5.3962 h,2240.28 min
+DST-317-3,12.11.2024,IMPORT,shortage,standard,33,9.5208 h,115.6794 h,12.1326 h,263.99 min,24.9570 h
+DST-317-4,2024-11-12,transit, normal ,prebooked,35,7.6040 h,2.3986 h,219.75 min,6.6097 h,28.4169 h
+DST-318-1,2024-11-13,import,normal,prebooked,40,18.4399 h,9.4102 h,32.1367 h,5.3578 h,1045.71 min
+DST-318-2,2024-11-13,import, shortage ,prebooked,51,25.3336 h,6.7570 h,33.7379 h,280.7 min,29.9862 h
+DST-318-3,13.11.2024,TRANSIT,normal,standard,15,20.7968 h,6.7866 h,896.06 min,5.4355 h,27.7387 h
+DST-318-4,2024-11-13,transit, shortage ,standard,50,17.4841 h,2217.43 min,13.3922 h,3.3784 h,37.5143 h
+DST-319-1,2024-11-14,transit,normal,standard,49,3.7341 h,1.5840 h,25.3031 h,573.6 min,31.2418 h
+DST-319-2,2024-11-14,import, normal ,prebooked,33,14.5971 h,14.3650 h,404.71 min,2.6446 h,3.8556 h
+DST-319-3,14.11.2024,TRANSIT,shortage,standard,44,3.3004 h,3967.97 min,18.3648 h,3.2920 h,8.2591 h
+DST-319-4,2024-11-14,import, shortage ,prebooked,37,462.8 min,31.2618 h,5.2399 h,4.3494 h,25.8616 h
+DST-320-1,2024-11-15,import,shortage,prebooked,37,21.5134 h,12.9545 h,264.63 min,5.4344 h,6.4607 h
+DST-320-2,2024-11-15,transit, normal ,prebooked,39,10.7985 h,229.02 min,23.8218 h,1.9730 h,23.4455 h
+DST-320-3,15.11.2024,TRANSIT,normal,standard,33,469.87 min,3.9191 h,8.9166 h,4.5383 h,42.0947 h
+DST-320-4,2024-11-15,import, shortage ,standard,36,13.7769 h,12.8257 h,17.5921 h,3.4956 h,11.7140 h
+DST-321-1,2024-11-16,transit,normal,prebooked,14,0.5213 h,19.71 min,8.0220 h,3.8535 h,13.9946 h
+DST-321-2,2024-11-16,transit, shortage ,standard,21,337.63 min,4.9112 h,7.1403 h,3.0648 h,6.2149 h
+DST-321-3,16.11.2024,TRANSIT,normal,standard,50,0.9976 h,3.7613 h,9.0562 h,3.7083 h,10.3215 h
+DST-321-4,2024-11-16,import, shortage ,prebooked,30,3.3398 h,17.9973 h,7.1212 h,3.6150 h,11.5462 h
+DST-322-1,2024-11-17,import,shortage,standard,28,1095.62 min,54.8031 h,13.9812 h,7.6191 h,94.9054 h
+DST-322-2,2024-11-17,import, normal ,prebooked,49,14.9132 h,6.5876 h,30.6189 h,3.8479 h,28.1752 h
+DST-322-3,17.11.2024,TRANSIT,normal,standard,49,16.3822 h,20.5966 h,9.0498 h,5.8763 h,18.2584 h
+DST-322-4,2024-11-17,import, shortage ,prebooked,33,4.2349 h,58.2035 h,8.9124 h,3.5376 h,3174.83 min
+DST-323-1,2024-11-18,transit,normal,prebooked,24,16.1398 h,18.6955 h,7.2227 h,5.8593 h,12.7293 h
+DST-323-2,2024-11-18,import, normal ,standard,55,3.9296 h,4.9984 h,8.5045 h,3.1753 h,11.0276 h
+DST-323-3,18.11.2024,IMPORT,shortage,prebooked,36,12.4513 h,23.4325 h,14.6900 h,5.7147 h,1731.44 min
+DST-323-4,2024-11-18,transit, shortage ,standard,41,3.4416 h,56.0871 h,2.1382 h,267.11 min,39.2617 h
+DST-324-1,2024-11-19,transit,shortage,standard,12,10.5199 h,20.5804 h,28.8883 h,6.0611 h,34.0347 h
+DST-324-2,2024-11-19,import, normal ,prebooked,21,4.1773 h,14.4321 h,11.9311 h,4.3583 h,3420.1 min
+DST-324-3,19.11.2024,IMPORT,normal,standard,17,27.0855 h,7.9901 h,19.0735 h,543.75 min,16.4683 h
+DST-324-4,2024-11-19,transit, shortage ,prebooked,52,4.4215 h,21.2706 h,856.2 min,7.5113 h,44.7809 h
+DST-325-1,2024-11-20,import,normal,standard,24,9.6146 h,3.3407 h,4.3298 h,6.9405 h,722.79 min
+DST-325-2,2024-11-20,transit, normal ,prebooked,41,8.2016 h,2.7956 h,5.7493 h,266.86 min,19.2515 h
+DST-325-3,20.11.2024,IMPORT,shortage,standard,49,12.4383 h,5.2995 h,307.42 min,4.8485 h,13.5029 h
+DST-325-4,2024-11-20,transit, shortage ,prebooked,32,4.4008 h,708.7 min,14.0469 h,2.0385 h,6.3885 h
+DST-326-1,2024-11-21,import,shortage,prebooked,36,4.5884 h,23.9823 h,8.3800 h,240.97 min,7.4257 h
+DST-326-2,2024-11-21,import, normal ,standard,52,20.1185 h,2.8506 h,266.26 min,5.8533 h,22.6989 h
+DST-326-3,21.11.2024,TRANSIT,shortage,standard,46,7.5145 h,772.07 min,20.0330 h,3.2011 h,20.0565 h
+DST-326-4,2024-11-21,import, normal ,prebooked,23,223.34 min,4.8545 h,2.0425 h,4.7080 h,28.8327 h
+DST-327-1,2024-11-22,transit,normal,standard,27,9.4130 h,3.6381 h,1481.14 min,3.0449 h,20.8060 h
+DST-327-2,2024-11-22,import, shortage ,standard,38,11.5710 h,738.72 min,11.3562 h,3.6605 h,20.8894 h
+DST-327-3,22.11.2024,TRANSIT,shortage,prebooked,45,150.19 min,35.4272 h,5.7399 h,7.9085 h,25.1596 h
+DST-327-4,2024-11-22,import, normal ,prebooked,36,4.4722 h,2.5815 h,5.0934 h,2.6710 h,31.5175 h
+DST-328-1,2024-11-23,import,normal,prebooked,53,18.9956 h,204.69 min,6.5934 h,5.4802 h,21.9736 h
+DST-328-2,2024-11-23,import, shortage ,prebooked,51,246.57 min,17.3861 h,8.2491 h,4.1622 h,20.6104 h
+DST-328-3,23.11.2024,IMPORT,shortage,standard,48,8.5831 h,31.2095 h,16.5194 h,4.6705 h,6.7217 h
+DST-328-4,2024-11-23,transit, normal ,standard,22,7.2921 h,2.8781 h,11.5004 h,4.1180 h,16.0405 h
+DST-329-1,2024-11-24,import,normal,prebooked,51,568.09 min,11.1826 h,4.2101 h,10.7606 h,23.8309 h
+DST-329-2,2024-11-24,import, shortage ,prebooked,24,4.6370 h,28.6634 h,19.5227 h,5.1664 h,16.1854 h
+DST-329-3,24.11.2024,IMPORT,normal,standard,21,3.5099 h,4.8568 h,18.4093 h,2.1728 h,36.3347 h
+DST-329-4,2024-11-24,import, shortage ,standard,45,6.0142 h,52.2325 h,16.2465 h,5.4011 h,678.37 min
+DST-330-1,2024-11-25,import,normal,standard,48,3.6980 h,2.9132 h,6.4778 h,6.4439 h,31.6825 h
+DST-330-2,2024-11-25,import, normal ,prebooked,50,9.2696 h,6.4910 h,8.5830 h,4.7798 h,29.3913 h
+DST-330-3,25.11.2024,IMPORT,shortage,prebooked,47,5.9123 h,6.2774 h,8.8289 h,3.1278 h,1784.4 min
+DST-330-4,2024-11-25,import, shortage ,standard,46,16.3747 h,39.0971 h,4.5969 h,253.34 min,33.4965 h
+DST-331-1,2024-11-26,transit,normal,prebooked,34,2.0289 h,1.6808 h,11.8729 h,6.3067 h,12.0334 h
+DST-331-2,2024-11-26,transit, shortage ,standard,20,12.4871 h,12.5236 h,8.4333 h,5.1175 h,1258.42 min
+DST-331-3,26.11.2024,IMPORT,shortage,prebooked,30,6.2714 h,29.7919 h,10.8859 h,169.58 min,10.7984 h
+DST-331-4,2024-11-26,import, normal ,standard,15,2.8670 h,4.9800 h,335.05 min,3.3732 h,5.0120 h
+DST-332-1,2024-11-27,transit,normal,standard,49,12.1632 h,5.1216 h,8.9609 h,3.0711 h,910.64 min
+DST-332-2,2024-11-27,import, shortage ,prebooked,42,3.1919 h,22.1255 h,13.7374 h,329.48 min,9.4390 h
+DST-332-3,27.11.2024,IMPORT,shortage,standard,20,12.2285 h,84.5345 h,705.07 min,2.9937 h,29.6953 h
+DST-332-4,2024-11-27,transit, normal ,prebooked,13,10.1815 h,749.0 min,8.7266 h,3.1453 h,17.6796 h
+DST-333-1,2024-11-28,import,normal,prebooked,27,18.5424 h,27.3655 h,2.5718 h,218.94 min,47.1360 h
+DST-333-2,2024-11-28,transit, shortage ,standard,22,10.8328 h,13.8560 h,837.09 min,3.1176 h,21.9241 h
+DST-333-3,28.11.2024,IMPORT,shortage,prebooked,12,6.7770 h,687.1 min,22.9273 h,4.5276 h,54.8223 h
+DST-333-4,2024-11-28,import, normal ,standard,45,693.22 min,1.7081 h,13.3072 h,7.1160 h,30.6659 h
+DST-334-1,2024-11-29,import,shortage,standard,30,4.7760 h,33.5920 h,1297.6 min,5.0883 h,44.9361 h
+DST-334-2,2024-11-29,transit, normal ,prebooked,34,23.7624 h,182.19 min,4.0949 h,3.7489 h,35.3556 h
+DST-334-3,29.11.2024,IMPORT,shortage,prebooked,28,530.73 min,19.5850 h,10.3553 h,3.6266 h,16.3290 h
+DST-334-4,2024-11-29,import, normal ,standard,52,7.2081 h,4.4172 h,7.4601 h,5.4212 h,39.9113 h
+DST-335-1,2024-11-30,import,normal,standard,43,16.5289 h,163.37 min,17.9475 h,4.3845 h,24.6386 h
+DST-335-2,2024-11-30,import, shortage ,standard,54,1169.68 min,22.3297 h,22.5593 h,4.4798 h,9.0977 h
+DST-335-3,30.11.2024,TRANSIT,normal,prebooked,50,15.1210 h,4.2934 h,18.4634 h,4.0150 h,21.6363 h
+DST-335-4,2024-11-30,transit, shortage ,prebooked,51,30.9316 h,83.5925 h,53.7503 h,4.3887 h,22.1729 h
+DST-336-1,2024-12-01,transit,normal,standard,55,926.44 min,21.4825 h,15.0667 h,6.0456 h,30.7396 h
+DST-336-2,2024-12-01,import, normal ,prebooked,17,10.9031 h,10.7363 h,13.1953 h,3.6083 h,8.7321 h
+DST-336-3,01.12.2024,TRANSIT,shortage,prebooked,47,3.0952 h,36.6008 h,7.4999 h,2.7423 h,19.6368 h
+DST-336-4,2024-12-01,transit, shortage ,standard,33,5.1473 h,58.4906 h,17.0321 h,5.4371 h,2013.38 min
+DST-337-1,2024-12-02,import,shortage,standard,21,4.8364 h,13.5122 h,4.0502 h,8.0823 h,28.7460 h
+DST-337-2,2024-12-02,import, shortage ,prebooked,34,5.5873 h,21.8038 h,5.3394 h,3.7985 h,5.5211 h
+DST-337-3,02.12.2024,TRANSIT,normal,standard,31,3.7471 h,5.5231 h,8.5650 h,8.3084 h,1435.85 min
+DST-337-4,2024-12-02,transit, normal ,prebooked,50,8.2247 h,2.5465 h,7.4441 h,202.22 min,9.3279 h
+DST-338-1,2024-12-03,transit,normal,standard,37,5.3450 h,3.0132 h,11.3049 h,3.9035 h,54.8234 h
+DST-338-2,2024-12-03,import, normal ,prebooked,41,10.6608 h,8.4299 h,12.2144 h,2.6438 h,2074.24 min
+DST-338-3,03.12.2024,TRANSIT,shortage,prebooked,28,19.7264 h,35.8241 h,10.1214 h,338.12 min,18.4419 h
+DST-338-4,2024-12-03,import, shortage ,standard,18,7.6303 h,25.1325 h,1046.39 min,2.2883 h,9.5886 h
+DST-339-1,2024-12-04,import,normal,prebooked,23,13.2756 h,10.4207 h,4.1711 h,6.0025 h,1366.1 min
+DST-339-2,2024-12-04,import, shortage ,prebooked,37,2.8980 h,25.1982 h,5.8993 h,202.19 min,17.2373 h
+DST-339-3,04.12.2024,IMPORT,normal,standard,27,7.7209 h,2.3162 h,517.13 min,2.8567 h,9.7363 h
+DST-339-4,2024-12-04,import, shortage ,standard,n/a,13.4777 h,1240.6 min,5.7039 h,4.2774 h,7.0052 h
+DST-340-1,2024-12-05,transit,normal,prebooked,22,5.4817 h,3.1106 h,15.4396 h,148.37 min,15.2805 h
+DST-340-2,2024-12-05,import, shortage ,prebooked,19,11.4010 h,28.3317 h,69.88 min,4.0588 h,39.1736 h
+DST-340-3,05.12.2024,TRANSIT,normal,standard,35,4.4071 h,173.68 min,11.8899 h,2.4575 h,6.5163 h
+DST-340-4,2024-12-05,import, shortage ,standard,31,324.21 min,10.1334 h,9.2700 h,3.1157 h,21.2767 h
+DST-341-1,2024-12-06,transit,normal,prebooked,39,13.9505 h,2.0545 h,840.41 min,5.2962 h,18.9387 h
+DST-341-2,2024-12-06,import, normal ,standard,37,2.8931 h,93.57 min,11.7495 h,3.4961 h,15.7363 h
+DST-341-3,06.12.2024,IMPORT,shortage,prebooked,27,298.45 min,4.9774 h,9.5149 h,4.0587 h,16.5226 h
+DST-341-4,2024-12-06,import, shortage ,standard,53,8.0242 h,29.9037 h,4.3815 h,5.6237 h,15.1278 h
+DST-342-1,2024-12-07,import,shortage,prebooked,20,2.7185 h,201.76 min,6.8034 h,4.2057 h,13.5786 h
+DST-342-2,2024-12-07,import, normal ,standard,20,251.6 min,0.2991 h,4.0967 h,2.9866 h,7.4905 h
+DST-342-3,07.12.2024,IMPORT,shortage,standard,28,7.6486 h,7.4363 h,4.3871 h,5.5102 h,9.1636 h
+DST-342-4,2024-12-07,import, normal ,prebooked,47,3.0689 h,1.2197 h,3.2873 h,3.9392 h,35.0656 h
+DST-343-1,2024-12-08,transit,normal,standard,33,118.69 min,3.6629 h,7.6207 h,6.8978 h,21.8680 h
+DST-343-2,2024-12-08,import, shortage ,prebooked,20,3.4179 h,27.6594 h,4.0767 h,5.3143 h,30.7274 h
+DST-343-3,08.12.2024,IMPORT,shortage,standard,23,20.4765 h,34.6079 h,4.5614 h,2.6336 h,38.6180 h
+DST-343-4,2024-12-08,import, normal ,prebooked,24,2.4388 h,0.4498 h,8.0859 h,4.5789 h,896.32 min
+DST-344-1,2024-12-09,import,normal,prebooked,45,2.8466 h,1.4825 h,8.5642 h,5.1975 h,21.9936 h
+DST-344-2,2024-12-09,transit, shortage ,standard,15,4.9973 h,9.3367 h,6.9861 h,4.0792 h,23.3094 h
+DST-344-3,09.12.2024,TRANSIT,normal,standard,53,3.4378 h,5.1758 h,12.1278 h,5.6415 h,2304.2 min
+DST-344-4,2024-12-09,transit, shortage ,prebooked,28,1.6210 h,19.1259 h,20.6717 h,278.91 min,19.6628 h
+DST-345-1,2024-12-10,import,normal,prebooked,49,9.1088 h,2.6095 h,4.7965 h,2.0408 h,12.5326 h
+DST-345-2,2024-12-10,import, shortage ,standard,47,9.2371 h,33.8195 h,6.6422 h,1.6709 h,1855.63 min
+DST-345-3,10.12.2024,IMPORT,shortage,prebooked,21,5.0235 h,14.7662 h,6.6827 h,406.92 min,34.4796 h
+DST-345-4,2024-12-10,import, normal ,standard,50,4.5192 h,1.2009 h,537.59 min,5.3610 h,19.5655 h
+DST-346-1,2024-12-11,transit,shortage,standard,54,7.8677 h,1.8027 h,11.0993 h,3.4621 h,1409.24 min
+DST-346-2,2024-12-11,import, normal ,prebooked,37,6.2742 h,4.1892 h,11.7506 h,235.63 min,11.5249 h
+DST-346-3,11.12.2024,TRANSIT,normal,standard,55,0.5594 h,5.0506 h,263.69 min,5.7036 h,25.1330 h
+DST-346-4,2024-12-11,transit, shortage ,prebooked,21,5.2482 h,1543.09 min,3.5420 h,8.1717 h,29.0016 h
+DST-347-1,2024-12-12,import,shortage,standard,32,5.1572 h,65.8324 h,15.3800 h,239.3 min,29.9934 h
+DST-347-2,2024-12-12,import, normal ,prebooked,41,19.3117 h,3.2736 h,604.39 min,7.4889 h,41.1408 h
+DST-347-3,12.12.2024,TRANSIT,normal,standard,32,6.9524 h,655.56 min,2.4762 h,3.7521 h,30.4455 h
+DST-347-4,2024-12-12,import, shortage ,prebooked,47,428.87 min,11.7766 h,21.5370 h,5.4609 h,13.0081 h
+DST-348-1,2024-12-13,transit,shortage,prebooked,51,14.8724 h,31.9733 h,953.3 min,3.7488 h,34.3533 h
+DST-348-2,2024-12-13,import, normal ,standard,12,3.5906 h,195.12 min,23.2880 h,2.8108 h,57.0778 h
+DST-348-3,13.12.2024,TRANSIT,normal,prebooked,50,1282.01 min,3.1523 h,9.1090 h,7.4430 h,40.1553 h
+DST-348-4,2024-12-13,import, shortage ,standard,43,22.3785 h,32.8739 h,2.8845 h,3.0365 h,32.3220 h
+DST-349-1,2024-12-14,import,normal,prebooked,15,6.4851 h,208.82 min,9.7667 h,1.1293 h,11.0853 h
+DST-349-2,2024-12-14,import, normal ,standard,42,387.45 min,4.9320 h,21.5687 h,7.9348 h,25.8045 h
+DST-349-3,14.12.2024,IMPORT,shortage,prebooked,22,6.9576 h,28.9383 h,8.3846 h,4.9284 h,26.6311 h
+DST-349-4,2024-12-14,import, shortage ,standard,54,14.3664 h,50.7411 h,17.6497 h,4.6885 h,23.2075 h
+DST-350-1,2024-12-15,import,normal,standard,34,288.99 min,6.6469 h,13.5325 h,4.0427 h,7.8485 h
+DST-350-2,2024-12-15,import, normal ,prebooked,44,0.7045 h,1.1503 h,12.0532 h,3.2008 h,22.7739 h
+DST-350-3,15.12.2024,IMPORT,shortage,prebooked,39,8.3605 h,17.0569 h,6.8994 h,5.2281 h,4.7885 h
+DST-350-4,2024-12-15,import, shortage ,standard,44,6.3501 h,22.4857 h,4.5325 h,1.9429 h,623.94 min
+DST-351-1,2024-12-16,import,normal,standard,15,9.5266 h,6.4493 h,13.5111 h,3.2951 h,7.4285 h
+DST-351-2,2024-12-16,import, shortage ,standard,18,2.6365 h,28.2215 h,4.6017 h,5.5148 h,21.2800 h
+DST-351-3,16.12.2024,IMPORT,normal,prebooked,16,4.8717 h,1.8440 h,3.8410 h,3.8538 h,1734.21 min
+DST-351-4,2024-12-16,import, shortage ,prebooked,29,13.0169 h,23.9258 h,10.6891 h,396.18 min,54.6758 h
+DST-352-1,2024-12-17,import,normal,standard,47,0.5732 h,1.5468 h,5.8911 h,3.2673 h,14.2900 h
+DST-352-2,2024-12-17,import, shortage ,prebooked,34,3.3420 h,14.3419 h,21.0562 h,5.2402 h,1094.44 min
+DST-352-3,17.12.2024,IMPORT,normal,prebooked,47,21.1786 h,4.7267 h,14.6698 h,256.18 min,18.0762 h
+DST-352-4,2024-12-17,transit, shortage ,standard,17,11.1099 h,23.8324 h,401.88 min,4.0252 h,26.6131 h
+DST-353-1,2024-12-18,transit,shortage,prebooked,34,9.2041 h,16.8453 h,15.8502 h,5.0395 h,1564.33 min
+DST-353-2,2024-12-18,import, normal ,prebooked,19,3.3051 h,0.4231 h,12.1868 h,249.91 min,16.7056 h
+DST-353-3,18.12.2024,TRANSIT,shortage,standard,14,12.0059 h,13.4231 h,701.43 min,5.3859 h,9.2118 h
+DST-353-4,2024-12-18,import, normal ,standard,38,6.3408 h,139.79 min,2.9375 h,8.5678 h,31.5897 h
+DST-354-1,2024-12-19,transit,normal,prebooked,36,5.4873 h,9.4744 h,7.3743 h,175.83 min,18.4332 h
+DST-354-2,2024-12-19,transit, normal ,standard,33,7.1279 h,6.5611 h,284.48 min,2.8012 h,12.0653 h
+DST-354-3,19.12.2024,TRANSIT,shortage,prebooked,52,2.5587 h,1579.71 min,13.1490 h,5.0298 h,25.1721 h
+DST-354-4,2024-12-19,transit, shortage ,standard,15,572.05 min,25.6841 h,8.2308 h,6.8316 h,17.8845 h
+DST-355-1,2024-12-20,transit,shortage,standard,38,2.0218 h,40.4034 h,919.99 min,3.6321 h,36.8023 h
+DST-355-2,2024-12-20,import, normal ,standard,36,13.0724 h,269.86 min,3.5425 h,3.9310 h,14.9123 h
+DST-355-3,20.12.2024,TRANSIT,shortage,prebooked,19,257.47 min,29.8405 h,5.7643 h,4.5240 h,13.8979 h
+DST-355-4,2024-12-20,import, normal ,prebooked,43,7.5578 h,2.9799 h,17.4211 h,6.2171 h,15.2354 h
+DST-356-1,2024-12-21,import,normal,prebooked,48,0.9071 h,305.6 min,5.5521 h,5.2652 h,7.7016 h
+DST-356-2,2024-12-21,import, shortage ,standard,47,277.57 min,28.8193 h,4.2020 h,3.6322 h,21.0759 h
+DST-356-3,21.12.2024,IMPORT,shortage,prebooked,26,2.5964 h,8.2300 h,5.6475 h,8.1826 h,3.0603 h
+DST-356-4,2024-12-21,import, normal ,standard,23,6.2489 h,2.3961 h,1.0289 h,7.6177 h,10.2146 h
+DST-357-1,2024-12-22,transit,shortage,prebooked,15,458.77 min,16.9792 h,7.9206 h,4.2477 h,26.4039 h
+DST-357-2,2024-12-22,import, normal ,prebooked,36,6.3667 h,4.3493 h,10.4325 h,4.6745 h,44.8599 h
+DST-357-3,22.12.2024,IMPORT,normal,standard,16,12.2180 h,5.1086 h,5.3923 h,4.5638 h,36.5970 h
+DST-357-4,2024-12-22,import, shortage ,standard,17,8.3617 h,5.2072 h,7.3192 h,4.8394 h,1746.12 min
+DST-358-1,2024-12-23,import,shortage,standard,29,6.5261 h,79.4479 h,7.1624 h,8.3853 h,15.4434 h
+DST-358-2,2024-12-23,import, normal ,standard,54,6.5263 h,14.6283 h,10.6867 h,3.7444 h,6.1820 h
+DST-358-3,23.12.2024,TRANSIT,normal,prebooked,31,7.0965 h,3.8977 h,3.1825 h,5.0703 h,2099.94 min
+DST-358-4,2024-12-23,import, shortage ,prebooked,22,12.8942 h,36.4432 h,13.9074 h,146.61 min,39.7058 h
+DST-359-1,2024-12-24,transit,normal,prebooked,32,7.8401 h,5.7022 h,13.6004 h,3.2625 h,40.6921 h
+DST-359-2,2024-12-24,transit, normal ,standard,35,17.2372 h,2.1170 h,8.0245 h,3.2406 h,549.18 min
+DST-359-3,24.12.2024,IMPORT,shortage,standard,44,8.9886 h,50.9562 h,11.4632 h,248.84 min,21.4688 h
+DST-359-4,2024-12-24,transit, shortage ,prebooked,35,12.6333 h,5.6397 h,1071.77 min,3.1223 h,17.0620 h
+DST-360-1,2024-12-25,import,normal,standard,13,13.0896 h,8.1787 h,28.6783 h,2.2316 h,2406.75 min
+DST-360-2,2024-12-25,import, shortage ,standard,43,8.4423 h,37.5611 h,7.3047 h,493.94 min,23.8850 h
+DST-360-3,25.12.2024,TRANSIT,shortage,prebooked,28,17.0736 h,22.4063 h,1386.46 min,3.3633 h,11.3445 h
+DST-360-4,2024-12-25,import, normal ,prebooked,32,16.8976 h,238.75 min,8.5902 h,2.6012 h,53.1751 h
+DST-361-1,2024-12-26,import,shortage,standard,23,3.2026 h,21.9610 h,10.3065 h,226.19 min,15.3029 h
+DST-361-2,2024-12-26,import, normal ,standard,21,10.0578 h,13.3849 h,558.24 min,2.8374 h,23.1437 h
+DST-361-3,26.12.2024,IMPORT,normal,prebooked,40,7.2386 h,240.56 min,15.5299 h,6.3286 h,25.2163 h
+DST-361-4,2024-12-26,import, shortage ,prebooked,43,487.81 min,20.7793 h,19.5131 h,3.3379 h,14.6960 h
+DST-362-1,2024-12-27,import,shortage,standard,22,6.0401 h,47.6934 h,233.25 min,2.6554 h,15.7496 h
+DST-362-2,2024-12-27,import, normal ,prebooked,26,10.8783 h,176.84 min,14.1994 h,2.9735 h,3.9453 h
+DST-362-3,27.12.2024,TRANSIT,normal,standard,18,609.63 min,2.8182 h,14.6364 h,6.2020 h,17.0908 h
+DST-362-4,2024-12-27,import, shortage ,prebooked,33,8.1818 h,6.5469 h,11.4804 h,6.2204 h,22.1111 h
+DST-363-1,2024-12-28,transit,normal,standard,46,9.6038 h,412.64 min,44.8598 h,7.1664 h,29.3736 h
+DST-363-2,2024-12-28,transit, shortage ,standard,13,944.18 min,18.8730 h,46.5531 h,4.2217 h,25.6067 h
+DST-363-3,28.12.2024,IMPORT,shortage,prebooked,40,20.5110 h,35.7907 h,13.5490 h,3.1858 h,11.2965 h
+DST-363-4,2024-12-28,import, normal ,prebooked,47,10.4701 h,3.3794 h,13.9847 h,7.2395 h,27.7824 h
+DST-364-1,2024-12-29,import,shortage,standard,23,984.71 min,24.3303 h,19.0533 h,3.4804 h,34.3149 h
+DST-364-2,2024-12-29,import, shortage ,prebooked,50,8.5414 h,47.2356 h,16.7108 h,3.1492 h,26.7958 h
+DST-364-3,29.12.2024,IMPORT,normal,standard,39,18.1193 h,8.8085 h,16.2195 h,3.2644 h,19.4849 h
+DST-364-4,2024-12-29,transit, normal ,prebooked,36,6.3764 h,9.2394 h,32.6614 h,7.2825 h,2162.97 min
+DST-365-1,2024-12-30,import,normal,prebooked,46,5.6294 h,1.5184 h,3.1524 h,3.5635 h,11.4772 h
+DST-365-2,2024-12-30,import, shortage ,prebooked,34,4.2076 h,14.3461 h,3.5694 h,3.9617 h,16.6957 h
+DST-365-3,30.12.2024,TRANSIT,shortage,standard,30,9.4577 h,100.4393 h,7.8734 h,5.0401 h,1332.07 min
+DST-365-4,2024-12-30,import, normal ,standard,23,2.3328 h,1.2699 h,9.6020 h,432.42 min,41.9352 h
+DST-366-1,2024-12-31,import,shortage,prebooked,14,9.9079 h,3.7143 h,4.2563 h,3.2433 h,17.0901 h
+DST-366-2,2024-12-31,transit, normal ,standard,52,7.1729 h,2.7835 h,18.6536 h,3.7012 h,903.39 min
+DST-366-3,31.12.2024,IMPORT,shortage,standard,31,4.7622 h,30.5720 h,15.7114 h,330.7 min,33.4252 h
+DST-366-4,2024-12-31,import, normal ,prebooked,53,6.5954 h,5.0919 h,452.39 min,3.7935 h,23.7861 h
+DST-002-2,2024-01-02,transit, shortage ,standard,38,9.7771 h,59.5888 h,7.7640 h,2.0431 h,1064.71 min
+DST-004-4,2024-01-04,transit, shortage ,prebooked,44,439.82 min,87.1128 h,3.7924 h,4.9465 h,51.5383 h
+DST-007-2,2024-01-07,transit, normal ,standard,54,8.9445 h,3.3305 h,3.1647 h,4.3215 h,17.4358 h
+DST-009-4,2024-01-09,import, shortage ,standard,44,4.7441 h,17.0136 h,513.01 min,5.4389 h,25.7434 h
+DST-012-2,2024-01-12,import, normal ,prebooked,40,2.9759 h,226.57 min,9.0078 h,5.1546 h,17.1875 h
+DST-014-4,2024-01-14,import, shortage ,standard,14,3.9555 h,12.0984 h,12.7490 h,4.0607 h,1439.98 min
+DST-017-2,2024-01-17,transit, shortage ,standard,26,3.5367 h,12.1758 h,9.2330 h,236.63 min,6.7801 h
+DST-019-4,2024-01-19,transit, shortage ,standard,42,4.6194 h,65.2020 h,18.0543 h,3.6568 h,52.8835 h
+DST-022-2,2024-01-22,import, normal ,prebooked,37,2.8721 h,0.7841 h,4.2826 h,3.6095 h,3.0993 h
+DST-024-4,2024-01-24,import, shortage ,standard,52,10.0508 h,2323.53 min,18.9601 h,3.1553 h,22.8698 h
+DST-027-2,2024-01-27,import, normal ,prebooked,48,849.68 min,7.0736 h,11.4460 h,5.6720 h,30.5480 h
+DST-029-4,2024-01-29,transit, normal ,prebooked,44,10.5791 h,4.7338 h,37.9581 h,275.71 min,21.4531 h

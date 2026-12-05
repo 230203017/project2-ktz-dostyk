@@ -1,0 +1,14 @@
+column,meaning,type,unit,allowed_range,missing_code
+lot_id,Synthetic container lot key,string,none,DST-DDD-J with DDD 001-366 and J 1-4,not allowed
+arrival_date,Local calendar date of arrival,date ISO 8601,day,2024-01-01 through 2024-12-31,not allowed
+cargo_flow,Whether the lot is imported or transits Kazakhstan,category,none,import or transit,not allowed
+wagon_risk,Ex-ante simulated receiving-wagon shortage condition,category,none,normal or shortage,not allowed
+booking,Whether wagons were reserved in advance in the model,category,none,standard or prebooked,not allowed
+containers,Number of containers in the simulated lot,integer,containers,12-55 inclusive,empty cell
+intake_docs_h,Time from arrival until intake clearance,float,hours,finite and nonnegative,not allowed
+wagon_ready_h,Time after intake until a suitable receiving wagon is ready,float,hours,finite and nonnegative,not allowed
+crane_ready_h,Time after intake until a staffed crane slot is ready,float,hours,finite and nonnegative,not allowed
+queue_h,Maximum of concurrent readiness waits and target for A,float,hours,finite and nonnegative,not allowed
+transfer_h,Time from start to end of physical transshipment,float,hours,finite and nonnegative,not allowed
+dispatch_h,Time from transfer completion to departure,float,hours,finite and nonnegative,not allowed
+dwell_h,Intake plus queue plus transfer plus dispatch; target for B,float,hours,finite and nonnegative,not allowed
